@@ -1,0 +1,5 @@
+type: panel
+title: Filter
+path: filter
+cards:
+  - type: custom:aquael-ultramax-card

@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UltraMax BT · Offline tests</title>
+<style>body{background:#122030;color:#e3ffff;font:15px/1.6 system-ui;margin:1rem auto;max-width:920px}#tests{padding:1rem}</style>
+<main><aquael-ultramax-card></aquael-ultramax-card></main>
+<script type="module">
+import { TAG, names, keys, dictionaries, domain, suffixes, PHOTO } from "../www/aquael-bt/aquael-card.js";
+const demo={"filtration": "on", "feeding_enabled": "on", "day_night": "day_night", "wave_mode": "straight", "day_min": "50", "day_max": "75.88", "night_min": "50", "night_max": "51.17", "wave_period": "29", "transition": "10", "feeding_power": "30", "sunrise_start": "08:00:00", "sunset_end": "21:20:00", "timer_1": "off", "time_1": "05:00:00", "timer_2": "off", "time_2": "07:00:00", "timer_3": "off", "time_3": "09:00:00", "timer_4": "off", "time_4": "11:00:00"};
+
+const card=document.querySelector(TAG);
+const selector={};
+selector.value='sk';
+selector.onchange=()=>update();
+const example = {...demo};
+const sent=[];
+let handler=async(type,service,data,target)=>{
+  const key=keys.find(k=>card.ids[k]===target.entity_id);
+  example[key]=type==='switch'?(service==='turn_on'?'on':'off'):String(data.value??data.option??data.time);
+  update();
+};
+const update=()=>{const states={};for(const [k,v] of Object.entries(example)){
+  const [type,name]=names[k].split('.');
+  states[type+'.ultramax_bt_aa_bb_'+name]={state:v};
+}card.hass={states,locale:{language:selector.value},connected:true,callService:async(...a)=>{sent.push(a);return handler(...a)}}};
+card.setConfig({});update();
+const params=new URLSearchParams('tests');
+if(params.has('width'))document.querySelector('main').style.maxWidth=Number(params.get('width'))+'px';
+if(params.has('tests')){
+  const checks=[];
+  const test=(label, pass)=>checks.push((pass?'OK ':'FAIL ')+label);
+  const el=card.el;
+  test('21 states',keys.length===21&&el.warning.hidden);
+  test('day power',el.day_max.textContent==='75,88');
+  test('night power',el.night_max.textContent==='51,17');
+  test('mode',el.mode.textContent==='Konštantné prúdenie');
+  test('schedule',!el.timeline.hidden&&el.from_night.textContent==='od 21:20');
+  test('timer 4',el.time_4.textContent==='11:00'&&el.flag_4.textContent==='Vypnutý');
+  example.filtration='off';example.day_max='0';example.timer_1='on';example.wave_mode='square';example.day_night='fixed';update();
+  test('off',el.filter.dataset.state==='no'&&el.day_max.textContent==='0');
+  test('fixed',el.timeline.hidden&&el.schedule.textContent==='FIXED');
+  test('timer 1',el.count.textContent==='Zapnuté 1 / 4');
+  test('mode change',el.mode.textContent==='Pulzné prúdenie');
+  example.night_max='unavailable';update();
+  test('partial outage',!el.warning.hidden&&el.night_max.textContent==='—');
+  card.setConfig({prefix:'absent'});update();
+  test('no filter',el.filter.dataset.state==='missing'&&!el.warning.hidden&&el.feeding_power.textContent==='—');
+  card.setConfig({});Object.assign(example,demo);update();
+  test('restore',el.warning.hidden&&el.filter.dataset.state==='yes');
+  const log=document.createElement('div');log.id='tests';log.textContent=checks.join(' / ');document.body.append(log);
+}
+if(params.has("missing")){card.hass={states:{}}}
+if(params.has('full'))card.shadowRoot.querySelector('details').open=true;
+if(params.has('mode')){example.wave_mode=params.get('mode');update()}
+if(params.has('tests')){
+  const result=document.querySelector('#tests');
+  const log=(msg,ok)=>{result.textContent+=' / '+(ok?'OK ':'FAIL ')+msg};
+  const el=card.el;
+  const choose=x=>{const btn=el.fields.querySelector('[data-choice="'+x+'"]');if(btn)btn.click();else{
+    const inp=el.fields.querySelector('input');inp.value=x;inp.dispatchEvent(new Event('input'));
+  }};
+  const reset=()=>{Object.assign(example,demo);update()};
+  try{
+    const registry=Object.fromEntries(keys.map(k=>[card.ids[k],{platform:'aquael_bt',device_id:'A',translation_key:k}]));
+    const live=card._ha;
+    const setRegistry=()=>{card.hass={...live,entities:registry}};
+    setRegistry();log('one device',card.ready);
+    registry[card.ids.time_1].device_id='B';setRegistry();log('mixed devices rejected',!card.ready);
+    registry[card.ids.time_1].device_id='A';registry[card.ids.filtration].translation_key='timer_1';setRegistry();log('swapped switches rejected',!card.ready);
+    registry[card.ids.filtration].translation_key='filtration';registry[card.ids.filtration].platform='other';setRegistry();log('foreign integration rejected',!card.ready);
+    update();
+    for(const [id,label] of Object.entries({"straight": "Konštantné prúdenie", "square": "Pulzné prúdenie", "sine": "Plynulé vlnenie", "dashed": "Prerušované prúdenie"})){
+      example.wave_mode=id;update();card.show('wave_mode');
+      const selected=el.fields.querySelector('[aria-pressed=true]');
+      log('label '+id,el.mode.textContent===label&&selected.textContent===label&&selected.dataset.choice===id&&!sent.length);
+    }
+    reset();
+    card.show();log('21 controls' ,card.ui.groups.flatMap(g=>g[1]).length===21&&card.ready);
+    el.entries.querySelector('[data-key="day_max"]').click();
+    choose("70");el.back.click();
+    log('no write or optimistic update',!sent.length&&el.day_max.textContent==='75,88');
+    card.show("filtration");choose("off");el.save.click();log('stop blocked',!sent.length&&el.save.disabled&&!el.caution.hidden);
+    el.ack.click();log('stop needs acknowledgement',!el.save.disabled);
+    choose('on');choose('off');log('reset stop',el.save.disabled&&!el.ack.checked);
+    el.back.click();
+    for(const mode of ['straight','square','dashed','sine']){
+      example.wave_mode=mode;update();card.menu(0);
+      let disabled=Array.from(el.entries.querySelectorAll('button:disabled'),b=>b.dataset.key).join();
+      log('limits '+mode,disabled===({straight:'day_min,night_min,wave_period',square:'',dashed:'day_max,day_min,night_max,night_min',sine:'day_max,day_min,night_max,night_min,wave_period'})[mode])
+    }
+    example.wave_mode='square';update();card.show('day_min');choose(80);
+    log('min <= max',el.save.disabled&&!!el.validation.textContent);
+    card.show('wave_period');choose(61);log('period blocked',el.save.disabled);
+    card.show('transition');choose(10.5);log('whole minutes',el.save.disabled);
+    card.show('time_4');choose('11:01');example.timer_4='on';update();
+    log('stale refused',el.save.disabled&&!sent.length);reset();
+    card.show('time_4');choose('11:01');example.wave_mode='unavailable';update();
+    log('outage refused',el.save.disabled&&!sent.length);reset();
+    const cases=[
+      ['filtration','off','switch','turn_off',{}],['wave_mode','square','select','select_option',{option:'square'}],
+      ['day_max',80,'number','set_value',{value:80}],['night_max',70,'number','set_value',{value:70}],
+      ['day_min',60,'number','set_value',{value:60}],['night_min',52,'number','set_value',{value:52}],
+      ['wave_period',25,'number','set_value',{value:25}],['day_night','fixed','select','select_option',{option:'fixed'}],
+      ['transition',15,'number','set_value',{value:15}],['sunrise_start','09:00','time','set_value',{time:'09:00:00'}],
+      ['sunset_end','22:00','time','set_value',{time:'22:00:00'}],
+      ['feeding_enabled','off','switch','turn_off',{}],['feeding_power',40,'number','set_value',{value:40}],
+      ...[1,2,3,4].flatMap(i=>[['timer_'+i,'on','switch','turn_on',{}],['time_'+i,'11:01','time','set_value',{time:'11:01:00'}]])
+    ];
+    for(const [key,value,d,s,data] of cases){
+      card.show(key);choose(value);
+      if(key==='filtration')el.ack.click();
+      const count=sent.length;
+      const wait=card.submitSetting();el.save.click();await wait;
+      const target=card.ids[key];
+      log(key,el.feedback.dataset.kind==='ok'&&sent.length===count+1&&JSON.stringify(sent.at(-1))===JSON.stringify([d,s,data,{entity_id:target}]));
+    }
+    reset();const previous=handler;
+    handler=async()=>{throw new Error('test odmietnutia')};
+    card.show('day_max');choose(60);await card.submitSetting();
+    log('rejection',el.feedback.dataset.kind==='warn'&&el.day_max.textContent==='75,88'&&!card.busy);
+    handler=async()=>{example.day_max='unavailable';update()};
+    card.show('day_max');choose(60);await card.submitSetting();
+    log('lost response',el.feedback.dataset.kind==='warn'&&el.day_max.textContent==='—');
+    handler=previous;reset();el.panel.close();card.editing=null;
+    const sentBefore=sent.length;
+    const standardIDs={...card.ids};
+    const defaults={...card._ha};
+    for (const [lang,t] of Object.entries(dictionaries)) {
+      card.hass={...defaults,locale:{language:lang+'-XX'}};
+      const elem=card.el;
+      log(lang+' profile',card.language===lang && elem.mode.textContent===t.waveNames.straight && elem.pump.textContent===t.pumpOn && card.ready && keys.every(k=>card.ids[k]===standardIDs[k]));
+      card.show('wave_mode');
+      log(lang+' choices',Array.from(elem.fields.children).every(b=>b.textContent===t.waveNames[b.dataset.choice])&&elem.fields.children.length===4);
+      card.show('filtration');elem.fields.querySelector('[data-choice=off]').click();
+      log(lang+' confirm',!elem.caution.hidden&&elem.caution.textContent.includes(t.ack)&&elem.save.disabled&&elem.save.textContent===t.stop);
+      card.show('time_4');
+      log(lang+' timer',elem.heading.textContent===t.labels.time_4&&elem.fields.querySelector('input').value==='11:00'&&elem.fields.querySelector('.other').textContent.includes(t.timer));
+      card.show('day_max');
+      const input=elem.fields.querySelector('input');
+      input.value=45;input.dispatchEvent(new Event('input'));
+      log(lang+' validation',elem.save.disabled&&elem.validation.textContent.startsWith(t.value));
+      card.menu(0);
+      let complete=true;
+      for(let i=0;i<4;i++){
+        card.menu(i);
+        for(const row of elem.entries.children)complete&&=!!row.firstElementChild.textContent && !row.textContent.includes('undefined');
+      }
+      log(lang+' menus',complete&&elem.close.getAttribute('aria-label')===t.close);
+      elem.panel.close();
+      const translatedStates=Object.fromEntries(keys.map(k=>[domain(k)+'.ultramax_bt_aa_bb_'+suffixes[lang][k],defaults.states[standardIDs[k]]]));
+      card.hass={...defaults,states:translatedStates,locale:{language:'sk'}};
+      log(lang+' entity IDs',card.ready&&keys.every(k=>card.values[k]===demo[k]));
+      card.hass=defaults;
+    }
+    card.setConfig({language:'pl'});card.hass={...defaults,locale:{language:'de'}};
+    log('override',card.language==='pl'&&card.ready);
+    card.setConfig({});card.hass={...defaults,locale:{language:'es'}};
+    log('fallback',card.language==='en');
+    card.hass={...defaults,states:{...defaults.states,'switch.ultramax_bt_11_22_filtration':{state:'on'}}};
+    log('ambiguous',!card.ready);
+    update();
+    log('no language writes',sentBefore===sent.length&&card.ready);
+    card.hass={...defaults,locale:undefined,language:'de-AT'};
+    log('older language field',card.language==='de');
+    card.hass={...defaults,locale:{language:'cs'},language:'en'};
+    log('profile priority',card.language==='cs');
+    card.show('day_max');card.el.fields.querySelector('input').value=80;card.el.fields.querySelector('input').dispatchEvent(new Event('input'));
+    update();
+    log('cancel on language change',card.language==='sk'&&!card.editing&&!card.el.panel.open&&sent.length===sentBefore);
+    card.setConfig({image:'https://example.invalid/photo.jpg'});
+    log('external photo rejected',card.image===PHOTO);
+    card.setConfig({image:'/local/aquael-bt/photo.jpg'});
+    log('local photo accepted',card.image==='/local/aquael-bt/photo.jpg');
+    card.setConfig({});
+    await card.shadowRoot.querySelector('img').decode();
+    log('bundled icon',card.image===PHOTO && card.shadowRoot.querySelector('img').naturalWidth===512);
+    result.textContent+=' • DONE';
+  }catch(e){result.textContent+=' FAIL '+String(e)+' '+e.stack}
+}
+if(params.has('lang')){selector.value=params.get('lang');update()}
+if(params.has('edit'))card.show(params.get('edit')||null);
+</script></html>

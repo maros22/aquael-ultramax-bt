@@ -1,4 +1,4 @@
-/** AquaEL UltraMax BT • Lovelace card 1.2.1 • explicit controls and verified updates. */
+/** AquaEL UltraMax BT • Lovelace card 1.2.2 • explicit controls and verified updates. */
 const PHOTO = "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI1MTIiIGhlaWdodD0iNTEyIiB2aWV3Qm94PSIwIDAgNTEyIDUxMiI+CjxkZWZzPgo8bGluZWFyR3JhZGllbnQgaWQ9InNoZWxsIiB4MT0iMCIgeDI9IjEiIHkxPSIwIiB5Mj0iMCI+PHN0b3Agc3RvcC1jb2xvcj0iIzExMzA0YSIvPjxzdG9wIG9mZnNldD0iLjIiIHN0b3AtY29sb3I9IiMyOTUyNmEiLz48c3RvcCBvZmZzZXQ9Ii40NCIgc3RvcC1jb2xvcj0iIzE0Mzg0ZSIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzA4MWMzMCIvPjwvbGluZWFyR3JhZGllbnQ+CjxsaW5lYXJHcmFkaWVudCBpZD0idGVhbCIgeDE9IjAiIHgyPSIxIiB5MT0iMCIgeTI9IjEiPjxzdG9wIHN0b3AtY29sb3I9IiM5OGY5ZGIiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMwZGI5YzgiLz48L2xpbmVhckdyYWRpZW50Pgo8bGluZWFyR3JhZGllbnQgaWQ9InNlYSIgeDE9IjAiIHgyPSIuOCIgeTE9IjAiIHkyPSIxIj48c3RvcCBzdG9wLWNvbG9yPSIjZTBmZmY2Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjNjNkNWRjIi8+PC9saW5lYXJHcmFkaWVudD4KPC9kZWZzPgo8Y2lyY2xlIGN4PSIyNTYiIGN5PSIyNTYiIHI9IjI0OCIgZmlsbD0idXJsKCNzZWEpIi8+CjxlbGxpcHNlIGN4PSIyNTYiIGN5PSI0MzkiIHJ4PSIxMTkiIHJ5PSIxMyIgZmlsbD0iIzE4NDU1YSIgb3BhY2l0eT0iLjE4Ii8+CjxnIHN0cm9rZT0iIzBjMjUzYSIgc3Ryb2tlLXdpZHRoPSIyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTk3IDE0M1Y5NlExOTcgNjkgMTY4IDY5aC0zM20xODAgNzRWOTZRMzE1IDY5IDM0NCA2OWgzMyIvPjwvZz4KPHBhdGggZD0iTTE0NyA2OWgtMTVtMjMzIDBoMTUiIHN0cm9rZT0iIzIyNjA3NiIgc3Ryb2tlLXdpZHRoPSIzNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CjxnIGZpbGw9IiMxMzJkNDEiPjxyZWN0IHg9IjE2NiIgeT0iOTUiIHdpZHRoPSI2MCIgaGVpZ2h0PSI0MiIgcng9IjkiLz48cmVjdCB4PSIyODYiIHk9Ijk1IiB3aWR0aD0iNjAiIGhlaWdodD0iNDIiIHJ4PSI5Ii8+PC9nPgo8cGF0aCBkPSJNMTY5IDExMGg1NG02NiAwaDU0IiBzdHJva2U9IiMzMWRhY2EiIHN0cm9rZS13aWR0aD0iMTAiLz4KPHBhdGggZD0iTTEyMiAxNzhoMjY4bC0xOSAyMjhjLTEgMjYtNDAgMzMtMTE1IDMzcy0xMTQtNy0xMTUtMzN6IiBmaWxsPSJ1cmwoI3NoZWxsKSIvPgo8cGF0aCBkPSJNMTQ4IDIxOWwxMyAxNzdtMjAzLTE3Ny0xMyAxNzciIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzcyOTZhYiIgc3Ryb2tlLXdpZHRoPSI3IiBzdHJva2UtbGluZWNhcD0icm91bmQiIG9wYWNpdHk9Ii40Ii8+CjxyZWN0IHg9IjEwNyIgeT0iMTI1IiB3aWR0aD0iMjk4IiBoZWlnaHQ9IjgwIiByeD0iMzEiIGZpbGw9IiMwYjIzMzgiLz4KPHJlY3QgeD0iMTE5IiB5PSIxMzMiIHdpZHRoPSIyNzQiIGhlaWdodD0iNDIiIHJ4PSIyMCIgZmlsbD0iIzMxNTk3NiIvPgo8cGF0aCBkPSJNMTE0IDE5MGgyODQiIHN0cm9rZT0iIzJhY2NiZCIgc3Ryb2tlLXdpZHRoPSI3Ii8+CjxyZWN0IHg9IjIxOCIgeT0iMTM4IiB3aWR0aD0iNzYiIGhlaWdodD0iMjgiIHJ4PSIxNCIgZmlsbD0iIzA3MWYzNCIvPgo8Y2lyY2xlIGN4PSIyNTYiIGN5PSIxNTIiIHI9IjciIGZpbGw9IiM3OGZmY2UiLz4KPGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ1cmwoI3RlYWwpIiBzdHJva2Utd2lkdGg9IjE1IiBzdHJva2UtbGluZWNhcD0icm91bmQiPgo8cGF0aCBkPSJNMTg5IDI5MnEzMS0yOSA2NyAwdDY3IDBtLTEzNCA0MHEzMS0yOSA2NyAwdDY3IDAiLz4KPC9nPjwvc3ZnPgo=";
 const TAG = "aquael-ultramax-card";
 const names = {
@@ -127,6 +127,8 @@ const dictionaries = {
     "timeError": "Vyber platný čas.",
     "choose": "Vyber možnosť.",
     "limitsError": "Pred zmenou režimu skontroluj hranice výkonu.",
+    "btOnline": "Filter je dostupný",
+    "btOffline": "Filter je nedostupný",
     "offline": "Ovládanie nie je dostupné. Skontroluj pripojenie a dostupnosť entít v HA.",
     "localTime": "V režime D&N sa používajú miestne časy filtra.",
     "feedSeparate": "Režim kŕmenia a časovače sa nastavujú samostatne.",
@@ -239,6 +241,8 @@ const dictionaries = {
     "timeError": "Select a valid time.",
     "choose": "Select an option.",
     "limitsError": "Check the power limits before changing modes.",
+    "btOnline": "Filter online",
+    "btOffline": "Filter offline",
     "offline": "Controls unavailable. Check the connection and entity availability in HA.",
     "localTime": "D&N uses the filter’s local time.",
     "feedSeparate": "Set feeding mode and timers separately.",
@@ -351,6 +355,8 @@ const dictionaries = {
     "timeError": "Vyber platný čas.",
     "choose": "Vyber možnost.",
     "limitsError": "Před změnou režimu zkontroluj meze výkonu.",
+    "btOnline": "Filtr je dostupný",
+    "btOffline": "Filtr je nedostupný",
     "offline": "Ovládání není dostupné. Zkontroluj připojení a dostupnost entit v HA.",
     "localTime": "Režim D&N používá místní čas filtru.",
     "feedSeparate": "Režim krmení a časovače se nastavují zvlášť.",
@@ -463,6 +469,8 @@ const dictionaries = {
     "timeError": "Wähle eine gültige Uhrzeit.",
     "choose": "Wähle eine Option.",
     "limitsError": "Prüfe vor dem Moduswechsel die Leistungsgrenzen.",
+    "btOnline": "Filter online",
+    "btOffline": "Filter offline",
     "offline": "Steuerung nicht verfügbar. Prüfe Verbindung und Entitäten in HA.",
     "localTime": "D&N verwendet die Ortszeit des Filters.",
     "feedSeparate": "Fütterungsmodus und Timer werden getrennt eingestellt.",
@@ -575,6 +583,8 @@ const dictionaries = {
     "timeError": "Sélectionnez une heure valide.",
     "choose": "Sélectionnez une option.",
     "limitsError": "Vérifiez les limites de puissance avant de changer de mode.",
+    "btOnline": "Filtre en ligne",
+    "btOffline": "Filtre hors ligne",
     "offline": "Commandes indisponibles. Vérifiez la connexion et les entités dans HA.",
     "localTime": "Le mode D&N utilise l’heure locale du filtre.",
     "feedSeparate": "Le mode nourrissage et les minuteries se règlent séparément.",
@@ -687,6 +697,8 @@ const dictionaries = {
     "timeError": "Wybierz prawidłową godzinę.",
     "choose": "Wybierz opcję.",
     "limitsError": "Przed zmianą trybu sprawdź limity mocy.",
+    "btOnline": "Filtr dostępny",
+    "btOffline": "Filtr niedostępny",
     "offline": "Sterowanie niedostępne. Sprawdź połączenie i dostępność encji w HA.",
     "localTime": "Tryb D&N korzysta z czasu lokalnego filtra.",
     "feedSeparate": "Tryb karmienia i programatory ustawia się osobno.",
@@ -799,6 +811,8 @@ const dictionaries = {
     "timeError": "Válassz érvényes időpontot.",
     "choose": "Válassz egy lehetőséget.",
     "limitsError": "Módváltás előtt ellenőrizd a teljesítményhatárokat.",
+    "btOnline": "A szűrő elérhető",
+    "btOffline": "A szűrő nem érhető el",
     "offline": "A vezérlés nem érhető el. Ellenőrizd a kapcsolatot és az entitásokat a HA-ban.",
     "localTime": "A D&N mód a szűrő helyi idejét használja.",
     "feedSeparate": "Az etetési mód és az időzítők külön állíthatók be.",
@@ -1099,7 +1113,7 @@ const markup=`
       ${lines()}
       <div class="portrait"><div class="disc"><img alt="${t.filter}" /></div></div>
       <div class="identity">
-        <div class="brand">AQUAEL <i></i>${icon('bt')}<span>Bluetooth</span></div>
+        <div class="brand">AQUAEL <i></i>${icon('bt')}<span>Bluetooth</span><b id="btStatus" role="img"></b></div>
         <h1>UltraMax BT <b>2000</b></h1>
         <div class="summary"><span class="status" id="filter"><i></i><span id="pump"></span></span><span class="pattern">${icon('flow')}<span id="mode"></span></span></div>
       </div>
@@ -1154,6 +1168,8 @@ img{display:block;width:100%;height:100%;object-fit:contain;mix-blend-mode:multi
 .brand,.summary,.pattern,.status,h2,summary,.transition,.row{display:flex;align-items:center}
 .brand{font-size:13px;font-weight:800;letter-spacing:3.2px;color:var(--aqua)}
 .brand i{width:1px;height:13px;background:#a9dce466;margin:0 12px 0 10px}
+#btStatus{display:block;flex:0 0 8px;height:8px;margin-left:8px;border-radius:50%;background:#ff5869;box-shadow:0 0 0 3px #ff58691f,0 0 10px #ff58698c}
+#btStatus[data-state=online]{background:#51f59c;box-shadow:0 0 0 3px #51f59c1f,0 0 10px #51f59c8c}
 .brand .icon{color:#93caff;width:16px;height:18px}
 .brand span{color:#c1d9ec;margin-left:4px;letter-spacing:.1px;font-weight:500;font-size:13px}
 h1,h2,p{margin:0;font:inherit}
@@ -1626,7 +1642,14 @@ class UltraMax extends HTMLElement{
           && (!registry?.platform||registry.platform==='aquael_bt')
           && (!registry?.translation_key||registry.translation_key===k);
       });
-    const signature=JSON.stringify([values,ids,ready,prefix]);
+    // The coordinator reads all settings together and disconnects between polls.
+    // The filtration switch stays available even when the pump is turned off.
+    const source=this._ha.entities?.[ids.filtration];
+    const online=this._ha.connected!==false && ids.filtration.startsWith('switch.') &&
+      (!source?.platform||source.platform==='aquael_bt') &&
+      (!source?.translation_key||source.translation_key==='filtration') &&
+      ['on','off'].includes(values.filtration);
+    const signature=JSON.stringify([values,ids,ready,prefix,online]);
     if(this._last===signature)return;
     this._last=signature;
     this.ids=ids;
@@ -1644,6 +1667,9 @@ class UltraMax extends HTMLElement{
     put('warning',missing.length===keys.length?
       (prefix||this.config.entities?t.missing:t.prefixTip) :
       t.partial);
+    el.btStatus.dataset.state=online?'online':'offline';
+    el.btStatus.title='Bluetooth · '+(online?t.btOnline:t.btOffline);
+    el.btStatus.setAttribute('aria-label',el.btStatus.title);
     el.filter.dataset.state=flag(v.filtration);
     put('pump',v.filtration==='on'?t.pumpOn:v.filtration==='off'?t.pumpOff:t.unknown);
     put('mode',Object.hasOwn(waveNames,mode)?waveNames[mode]:t.unknownFlow);

@@ -1,4 +1,4 @@
-/** AquaEL UltraMax BT • Lovelace card 1.2.2 • explicit controls and verified updates. */
+/** AquaEL UltraMax BT • Lovelace card 1.3.0 • explicit controls and verified updates. */
 const PHOTO = "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI1MTIiIGhlaWdodD0iNTEyIiB2aWV3Qm94PSIwIDAgNTEyIDUxMiI+CjxkZWZzPgo8bGluZWFyR3JhZGllbnQgaWQ9InNoZWxsIiB4MT0iMCIgeDI9IjEiIHkxPSIwIiB5Mj0iMCI+PHN0b3Agc3RvcC1jb2xvcj0iIzExMzA0YSIvPjxzdG9wIG9mZnNldD0iLjIiIHN0b3AtY29sb3I9IiMyOTUyNmEiLz48c3RvcCBvZmZzZXQ9Ii40NCIgc3RvcC1jb2xvcj0iIzE0Mzg0ZSIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzA4MWMzMCIvPjwvbGluZWFyR3JhZGllbnQ+CjxsaW5lYXJHcmFkaWVudCBpZD0idGVhbCIgeDE9IjAiIHgyPSIxIiB5MT0iMCIgeTI9IjEiPjxzdG9wIHN0b3AtY29sb3I9IiM5OGY5ZGIiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMwZGI5YzgiLz48L2xpbmVhckdyYWRpZW50Pgo8bGluZWFyR3JhZGllbnQgaWQ9InNlYSIgeDE9IjAiIHgyPSIuOCIgeTE9IjAiIHkyPSIxIj48c3RvcCBzdG9wLWNvbG9yPSIjZTBmZmY2Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjNjNkNWRjIi8+PC9saW5lYXJHcmFkaWVudD4KPC9kZWZzPgo8Y2lyY2xlIGN4PSIyNTYiIGN5PSIyNTYiIHI9IjI0OCIgZmlsbD0idXJsKCNzZWEpIi8+CjxlbGxpcHNlIGN4PSIyNTYiIGN5PSI0MzkiIHJ4PSIxMTkiIHJ5PSIxMyIgZmlsbD0iIzE4NDU1YSIgb3BhY2l0eT0iLjE4Ii8+CjxnIHN0cm9rZT0iIzBjMjUzYSIgc3Ryb2tlLXdpZHRoPSIyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTk3IDE0M1Y5NlExOTcgNjkgMTY4IDY5aC0zM20xODAgNzRWOTZRMzE1IDY5IDM0NCA2OWgzMyIvPjwvZz4KPHBhdGggZD0iTTE0NyA2OWgtMTVtMjMzIDBoMTUiIHN0cm9rZT0iIzIyNjA3NiIgc3Ryb2tlLXdpZHRoPSIzNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CjxnIGZpbGw9IiMxMzJkNDEiPjxyZWN0IHg9IjE2NiIgeT0iOTUiIHdpZHRoPSI2MCIgaGVpZ2h0PSI0MiIgcng9IjkiLz48cmVjdCB4PSIyODYiIHk9Ijk1IiB3aWR0aD0iNjAiIGhlaWdodD0iNDIiIHJ4PSI5Ii8+PC9nPgo8cGF0aCBkPSJNMTY5IDExMGg1NG02NiAwaDU0IiBzdHJva2U9IiMzMWRhY2EiIHN0cm9rZS13aWR0aD0iMTAiLz4KPHBhdGggZD0iTTEyMiAxNzhoMjY4bC0xOSAyMjhjLTEgMjYtNDAgMzMtMTE1IDMzcy0xMTQtNy0xMTUtMzN6IiBmaWxsPSJ1cmwoI3NoZWxsKSIvPgo8cGF0aCBkPSJNMTQ4IDIxOWwxMyAxNzdtMjAzLTE3Ny0xMyAxNzciIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzcyOTZhYiIgc3Ryb2tlLXdpZHRoPSI3IiBzdHJva2UtbGluZWNhcD0icm91bmQiIG9wYWNpdHk9Ii40Ii8+CjxyZWN0IHg9IjEwNyIgeT0iMTI1IiB3aWR0aD0iMjk4IiBoZWlnaHQ9IjgwIiByeD0iMzEiIGZpbGw9IiMwYjIzMzgiLz4KPHJlY3QgeD0iMTE5IiB5PSIxMzMiIHdpZHRoPSIyNzQiIGhlaWdodD0iNDIiIHJ4PSIyMCIgZmlsbD0iIzMxNTk3NiIvPgo8cGF0aCBkPSJNMTE0IDE5MGgyODQiIHN0cm9rZT0iIzJhY2NiZCIgc3Ryb2tlLXdpZHRoPSI3Ii8+CjxyZWN0IHg9IjIxOCIgeT0iMTM4IiB3aWR0aD0iNzYiIGhlaWdodD0iMjgiIHJ4PSIxNCIgZmlsbD0iIzA3MWYzNCIvPgo8Y2lyY2xlIGN4PSIyNTYiIGN5PSIxNTIiIHI9IjciIGZpbGw9IiM3OGZmY2UiLz4KPGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ1cmwoI3RlYWwpIiBzdHJva2Utd2lkdGg9IjE1IiBzdHJva2UtbGluZWNhcD0icm91bmQiPgo8cGF0aCBkPSJNMTg5IDI5MnEzMS0yOSA2NyAwdDY3IDBtLTEzNCA0MHEzMS0yOSA2NyAwdDY3IDAiLz4KPC9nPjwvc3ZnPgo=";
 const TAG = "aquael-ultramax-card";
 const names = {
@@ -143,7 +143,7 @@ const dictionaries = {
     "failed": "Zmenu sa nepodarilo overiť. Pred ďalším pokusom skontroluj aktuálny stav filtra.",
     "rejected": "Príkaz nebol potvrdený. Skontroluj stav filtra a povolenie ovládania v HA.",
     "missing": "Údaje filtra sú nedostupné. Skontroluj spojenie Bluetooth a entity.",
-    "prefixTip": "Vyber filter v konfigurácii karty pomocou položky prefix.",
+    "prefixTip": "Pre každý filter pridaj samostatnú kartu a v jej editore vyber zariadenie.",
     "partial": "Niektoré údaje sú nedostupné. Chýbajúce hodnoty sú označené pomlčkou.",
     "constantNote": "Pri konštantnom prúdení sú minimá a perióda iba uložené hodnoty.",
     "pulseNote": "Ukazovatele zobrazujú maximá pulzného prúdenia.",
@@ -181,7 +181,13 @@ const dictionaries = {
       "fixed": "FIXED · stály výkon",
       "day_night": "D&N · deň a noc"
     },
-    "description": "Ovládanie filtra · Výkon filtrácie, harmonogram, kŕmenie"
+    "description": "Ovládanie filtra · Výkon filtrácie, harmonogram, kŕmenie",
+    "addName": "Pridať názov",
+    "rename": "Názov filtra",
+    "example": "Napr. Ľavý filter",
+    "nameHint": "Názov zariadenia uvidia všetci v Home Assistante. Prázdne pole obnoví pôvodný názov.",
+    "nameError": "Názov sa nepodarilo uložiť. Skontroluj pripojenie a oprávnenia.",
+    "autoFilter": "Automaticky pri jednom filtri"
   },
   "en": {
     "flow": "Flow",
@@ -257,7 +263,7 @@ const dictionaries = {
     "failed": "Change not verified. Check the current filter state before retrying.",
     "rejected": "Command not confirmed. Check the filter and control permissions in HA.",
     "missing": "Filter data unavailable. Check Bluetooth and the entities.",
-    "prefixTip": "Choose the filter using prefix in the card configuration.",
+    "prefixTip": "Add a separate card for each filter and select its device in the card editor.",
     "partial": "A dash marks each unavailable value.",
     "constantNote": "Constant flow ignores the stored minimums and period.",
     "pulseNote": "Gauges show the pulsed flow maximums.",
@@ -295,7 +301,13 @@ const dictionaries = {
       "fixed": "FIXED · constant",
       "day_night": "D&N · day and night"
     },
-    "description": "Filter controls · Filter power, schedule, feeding"
+    "description": "Filter controls · Filter power, schedule, feeding",
+    "addName": "Add a name",
+    "rename": "Filter name",
+    "example": "e.g. Left filter",
+    "nameHint": "Everyone in Home Assistant will see this device name. Leave it blank to restore the original name.",
+    "nameError": "Could not save the name. Check your connection and permissions.",
+    "autoFilter": "Automatic for one filter"
   },
   "cs": {
     "flow": "Proudění",
@@ -371,7 +383,7 @@ const dictionaries = {
     "failed": "Změnu se nepodařilo ověřit. Před dalším pokusem zkontroluj stav filtru.",
     "rejected": "Příkaz nebyl potvrzen. Zkontroluj stav filtru a povolení ovládání v HA.",
     "missing": "Údaje filtru nejsou dostupné. Zkontroluj připojení Bluetooth a entity.",
-    "prefixTip": "Vyber filtr pomocí položky prefix v konfiguraci karty.",
+    "prefixTip": "Pro každý filtr přidejte samostatnou kartu a v jejím editoru vyberte zařízení.",
     "partial": "Některé údaje nejsou dostupné. Chybějící hodnoty označuje pomlčka.",
     "constantNote": "Při konstantním proudění se uložená minima a perioda nepoužívají.",
     "pulseNote": "Ukazatele zobrazují maxima pulzního proudění.",
@@ -409,7 +421,13 @@ const dictionaries = {
       "fixed": "FIXED · stálý výkon",
       "day_night": "D&N · den a noc"
     },
-    "description": "Ovládání filtru · Výkon filtrace, rozvrh, krmení"
+    "description": "Ovládání filtru · Výkon filtrace, rozvrh, krmení",
+    "addName": "Přidat název",
+    "rename": "Název filtru",
+    "example": "Např. Levý filtr",
+    "nameHint": "Název zařízení uvidí všichni v Home Assistantu. Prázdné pole obnoví původní název.",
+    "nameError": "Název se nepodařilo uložit. Zkontrolujte připojení a oprávnění.",
+    "autoFilter": "Automaticky při jednom filtru"
   },
   "de": {
     "flow": "Strömung",
@@ -485,7 +503,7 @@ const dictionaries = {
     "failed": "Änderung nicht bestätigt. Prüfe vor dem nächsten Versuch den Filterstatus.",
     "rejected": "Befehl nicht bestätigt. Prüfe Filterstatus und Berechtigungen in HA.",
     "missing": "Filterdaten nicht verfügbar. Prüfe Bluetooth-Verbindung und Entitäten.",
-    "prefixTip": "Wähle den Filter über die Option prefix in der Kartenkonfiguration.",
+    "prefixTip": "Für jeden Filter eine eigene Karte hinzufügen und das Gerät im Karteneditor auswählen.",
     "partial": "Ein Strich kennzeichnet nicht verfügbare Werte.",
     "constantNote": "Bei konstanter Strömung bleiben Minima und Periode gespeichert, aber inaktiv.",
     "pulseNote": "Die Anzeigen zeigen die Höchstwerte der pulsierenden Strömung.",
@@ -523,7 +541,13 @@ const dictionaries = {
       "fixed": "FIXED · konstante Leistung",
       "day_night": "D&N · Tag und Nacht"
     },
-    "description": "Filtersteuerung · Filterleistung, zeitplan, fütterung"
+    "description": "Filtersteuerung · Filterleistung, zeitplan, fütterung",
+    "addName": "Namen hinzufügen",
+    "rename": "Filtername",
+    "example": "z. B. Linker Filter",
+    "nameHint": "Alle in Home Assistant sehen diesen Gerätenamen. Leer lassen, um den ursprünglichen Namen wiederherzustellen.",
+    "nameError": "Name konnte nicht gespeichert werden. Verbindung und Berechtigungen prüfen.",
+    "autoFilter": "Automatisch bei einem Filter"
   },
   "fr": {
     "flow": "Circulation",
@@ -599,7 +623,7 @@ const dictionaries = {
     "failed": "Modification non confirmée. Vérifiez l’état du filtre avant de réessayer.",
     "rejected": "Commande non confirmée. Vérifiez le filtre et les droits de commande dans HA.",
     "missing": "Données du filtre indisponibles. Vérifiez le Bluetooth et les entités.",
-    "prefixTip": "Choisissez le filtre avec le paramètre prefix dans la configuration de la carte.",
+    "prefixTip": "Ajoutez une carte par filtre et sélectionnez son appareil dans l’éditeur de carte.",
     "partial": "Un tiret indique les valeurs indisponibles.",
     "constantNote": "En flux constant, les minimums et la période enregistrés ne sont pas utilisés.",
     "pulseNote": "Les indicateurs affichent les maximums du flux pulsé.",
@@ -637,7 +661,13 @@ const dictionaries = {
       "fixed": "FIXED · puissance constante",
       "day_night": "D&N · jour et nuit"
     },
-    "description": "Commande du filtre · Puissance du filtre, programme, nourrissage"
+    "description": "Commande du filtre · Puissance du filtre, programme, nourrissage",
+    "addName": "Ajouter un nom",
+    "rename": "Nom du filtre",
+    "example": "Ex. Filtre gauche",
+    "nameHint": "Ce nom sera visible par tous dans Home Assistant. Laissez le champ vide pour rétablir le nom initial.",
+    "nameError": "Enregistrement impossible. Vérifiez la connexion et les autorisations.",
+    "autoFilter": "Automatique pour un seul filtre"
   },
   "pl": {
     "flow": "Przepływ",
@@ -713,7 +743,7 @@ const dictionaries = {
     "failed": "Nie potwierdzono zmiany. Przed kolejną próbą sprawdź stan filtra.",
     "rejected": "Nie potwierdzono polecenia. Sprawdź filtr i uprawnienia do sterowania w HA.",
     "missing": "Dane filtra są niedostępne. Sprawdź połączenie Bluetooth i encje.",
-    "prefixTip": "Wybierz filtr za pomocą opcji prefix w konfiguracji karty.",
+    "prefixTip": "Dodaj osobną kartę dla każdego filtra i wybierz urządzenie w edytorze karty.",
     "partial": "Kreska oznacza niedostępne wartości.",
     "constantNote": "Przy stałym przepływie zapisane minima i okres nie są używane.",
     "pulseNote": "Wskaźniki pokazują maksima przepływu pulsacyjnego.",
@@ -751,7 +781,13 @@ const dictionaries = {
       "fixed": "FIXED · stała moc",
       "day_night": "D&N · dzień i noc"
     },
-    "description": "Sterowanie filtrem · Moc filtra, harmonogram, karmienie"
+    "description": "Sterowanie filtrem · Moc filtra, harmonogram, karmienie",
+    "addName": "Dodaj nazwę",
+    "rename": "Nazwa filtra",
+    "example": "Np. Lewy filtr",
+    "nameHint": "Nazwa urządzenia będzie widoczna dla wszystkich w Home Assistant. Puste pole przywraca pierwotną nazwę.",
+    "nameError": "Nie udało się zapisać nazwy. Sprawdź połączenie i uprawnienia.",
+    "autoFilter": "Automatycznie dla jednego filtra"
   },
   "hu": {
     "flow": "Áramlás",
@@ -827,7 +863,7 @@ const dictionaries = {
     "failed": "A módosítást nem sikerült ellenőrizni. Újabb próbálkozás előtt ellenőrizd a szűrő állapotát.",
     "rejected": "A parancs nincs visszaigazolva. Ellenőrizd a szűrőt és a vezérlési jogosultságot a HA-ban.",
     "missing": "A szűrő adatai nem érhetők el. Ellenőrizd a Bluetooth-kapcsolatot és az entitásokat.",
-    "prefixTip": "Válaszd ki a szűrőt a kártya prefix beállításával.",
+    "prefixTip": "Minden szűrőhöz külön kártyát adj hozzá, és válaszd ki az eszközt a kártyaszerkesztőben.",
     "partial": "A nem elérhető értékeket gondolatjel jelöli.",
     "constantNote": "Állandó áramlásnál a mentett minimumok és a periódus nem érvényesülnek.",
     "pulseNote": "A kijelzők a pulzáló áramlás maximumait mutatják.",
@@ -865,7 +901,13 @@ const dictionaries = {
       "fixed": "FIXED · állandó teljesítmény",
       "day_night": "D&N · nappal és éjszaka"
     },
-    "description": "Szűrővezérlés · Szűrőteljesítmény, ütemezés, etetés"
+    "description": "Szűrővezérlés · Szűrőteljesítmény, ütemezés, etetés",
+    "addName": "Név hozzáadása",
+    "rename": "Szűrő neve",
+    "example": "Pl. Bal szűrő",
+    "nameHint": "Az eszköz nevét mindenki látja a Home Assistantban. Hagyd üresen az eredeti név visszaállításához.",
+    "nameError": "A mentés sikertelen. Ellenőrizd a kapcsolatot és a jogosultságokat.",
+    "autoFilter": "Automatikus egy szűrő esetén"
   }
 };
 const suffixes = {
@@ -1080,7 +1122,7 @@ function validate(k,x,v){
 const dialogMarkup=`
 <dialog lang="${language}" aria-labelledby="heading" id="panel">
   <div class="top">
-    <div><div class="eyebrow">AQUAEL · ULTRAMAX BT</div><h2 id="heading">${t.panel}</h2></div>
+    <div><div class="eyebrow" id="deviceCaption">AQUAEL · ULTRAMAX BT</div><h2 id="heading">${t.panel}</h2></div>
     <button class="close" id="close" aria-label="${t.close}">×</button>
   </div>
   <div class="drawer">
@@ -1103,7 +1145,19 @@ const dialogMarkup=`
     </div>
     <div id="feedback" aria-live="polite" role="status"></div>
   </div>
-</dialog>`;
+</dialog>
+<dialog lang="${language}" aria-labelledby="nameHeading" id="renamePanel">
+  <form id="nameForm">
+    <div class="top"><div><div class="eyebrow" id="nameTarget"></div><h2 id="nameHeading"><label for="nameInput">${t.rename}</label></h2></div></div>
+    <div class="drawer">
+      <input id="nameInput" type="text" autocomplete="off" aria-describedby="nameHint" placeholder="${t.example}">
+      <div class="tip" id="nameHint">${t.nameHint}</div>
+      <div id="nameError" role="alert"></div>
+      <div class="actions"><button type="button" id="nameCancel">${t.cancel}</button><button type="submit" id="nameSave" disabled>${t.save}</button></div>
+    </div>
+  </form>
+</dialog>
+`;
 
 const controlButton='<svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 7h3m6 0h9M3 17h9m6 0h3"/><circle cx="9" cy="7" r="3"/><circle cx="15" cy="17" r="3"/></svg>' + t.controls;
 const markup=`
@@ -1115,6 +1169,7 @@ const markup=`
       <div class="identity">
         <div class="brand">AQUAEL <i></i>${icon('bt')}<span>Bluetooth</span><b id="btStatus" role="img"></b></div>
         <h1>UltraMax BT <b>2000</b></h1>
+        <button id="alias" aria-haspopup="dialog" hidden><span id="aliasText"></span><svg id="pen" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l4 4M4 20l5-1L21 7a2.83 2.83 0 0 0-4-4L5 15z"/></svg></button>
         <div class="summary"><span class="status" id="filter"><i></i><span id="pump"></span></span><span class="pattern">${icon('flow')}<span id="mode"></span></span></div>
       </div>
       <button class="controls" aria-haspopup="dialog">${controlButton}</button>
@@ -1343,6 +1398,18 @@ dialog::backdrop{background:#010a17a6;backdrop-filter:blur(6px)}
   #entries button{font-size:14px}
   .choices button{font-size:14px;padding:8px}.actions button{font-size:14px;padding:8px}
 }
+.identity h1{margin-bottom:3px}
+.identity h1:has(+ #alias[hidden]){margin-bottom:12px}
+#alias{display:flex;align-items:center;gap:7px;max-width:100%;margin:0 0 8px -4px;padding:3px 4px;min-height:28px;border:none;border-radius:7px;background:transparent;color:var(--aqua);font-size:14px;letter-spacing:.01em;text-align:left}
+#alias:disabled{opacity:1}
+#alias:enabled:hover{background:#63e8d118}
+#aliasText{overflow-wrap:anywhere;line-height:1.35}
+#pen{width:14px;height:14px;flex:none}
+#deviceCaption,#nameTarget{overflow-wrap:anywhere}
+#nameInput{width:100%;padding:12px 14px;background:#041628a1;border:1px solid #8ccbe773;border-radius:12px;font-size:17px}
+#nameSave{background:var(--aqua);border:none;color:#082323;font-weight:720}
+#nameError:not(:empty){margin-top:12px;font-size:14px;color:#ffcca7}
+@container(max-width:630px){#alias{font-size:13px;margin-bottom:6px;min-height:26px}}
 `;
 // HA derives entity IDs from the installation language, independent of the user profile.
 function findPrefix(hass){
@@ -1366,14 +1433,78 @@ function entityId(states,prefix,key){
   return matches.size===1?[...matches][0]:'';
 }
 
+// Device IDs survive renaming. Never use a display name to target an action.
+const indexedRegistries=new WeakMap();
+function filters(hass){
+  const registry=hass?.entities;
+  if(!registry)return new Map();
+  if(indexedRegistries.has(registry))return indexedRegistries.get(registry);
+  const devices=new Map();
+  for(const [id,entry] of Object.entries(registry)){
+    if(entry.platform!=='aquael_bt'||!entry.device_id)continue;
+    const k=entry.translation_key;
+    const device=devices.get(entry.device_id)??{};
+    devices.set(entry.device_id,device);
+    if(!keys.includes(k)||!id.startsWith(domain(k)+'.'))continue;
+    // Duplicate translation keys are ambiguous, even if only one is online.
+    device[k]=Object.hasOwn(device,k)?'':id;
+  }
+  indexedRegistries.set(registry,devices);
+  return devices;
+}
+function deviceLabel(hass,id){
+  const d=hass.devices?.[id];
+  return [d?.name_by_user,d?.name||'UltraMax BT',id.slice(-6)].filter(Boolean).join(' · ');
+}
+class FilterEditor extends HTMLElement{
+  constructor(){
+    super();
+    this.attachShadow({mode:'open'});
+  }
+  setConfig(config){this.config=config;this.render()}
+  set hass(hass){this._ha=hass;this.render()}
+  render(){
+    if(!this.config||!this._ha)return;
+    const h=this._ha,c=this.config;
+    const t=dictionaries[languageFor(h.locale?.language||h.language)];
+    const list=Array.from(filters(h).keys(),id=>[id,deviceLabel(h,id)]);
+    if(c.device_id&&!list.some(([id])=>id===c.device_id))list.push([c.device_id,t.missing]);
+    const signature=JSON.stringify([t.rename,list,c.device_id,c.prefix]);
+    if(signature===this._signature)return;
+    this._signature=signature;
+    this.shadowRoot.innerHTML=`<style>
+      label{display:grid;gap:8px;font-weight:600}select{font:inherit;color:var(--primary-text-color);background:var(--card-background-color);padding:12px;border-radius:10px;border:1px solid var(--divider-color);min-width:0;width:100%}
+      p{font-size:14px;color:var(--secondary-text-color);line-height:1.45}
+    </style><label>${t.filter}<select></select></label><p>${t.prefixTip}</p>`;
+    const select=this.shadowRoot.querySelector('select');
+    select.add(new Option(c.prefix?'prefix · '+c.prefix:t.autoFilter,''));
+    for(const [id,label] of list)select.add(new Option(label,id));
+    select.value=c.device_id||'';
+    select.onchange=()=>{
+      const config={...this.config};
+      if(select.value){
+        config.device_id=select.value;
+        delete config.prefix;
+        delete config.entities;
+      }else delete config.device_id;
+      this.dispatchEvent(new CustomEvent('config-changed',{detail:{config},bubbles:true,composed:true}));
+    };
+  }
+}
+
 class UltraMax extends HTMLElement{
-  static getStubConfig(hass){return {prefix:findPrefix(hass)}}
+  static getConfigElement(){return document.createElement(TAG+'-editor')}
+  static getStubConfig(hass){
+    const devices=filters(hass);
+    return devices.size===1?{device_id:devices.keys().next().value}:{prefix:findPrefix(hass)};
+  }
   constructor(){
     super();
     this.attachShadow({mode:'open'});
   }
   setLanguage(language){
     this.el?.panel.close();
+    this.el?.renamePanel.close();
     this.language=language;
     this.ui=localize(language);
     this.editing=null;
@@ -1385,6 +1516,76 @@ class UltraMax extends HTMLElement{
     image.src=this.image || PHOTO;
     this.el=Object.fromEntries(Array.from(root.querySelectorAll('[id]')).map(e=>[e.id,e]));
     this.initControls();
+    this.initName();
+  }
+  nameContext(){
+    const h=this._ha;
+    const source=h.entities?.[this.ids.filtration];
+    const id=source?.device_id;
+    const valid=id && source.platform==='aquael_bt' && source.translation_key==='filtration' &&
+      (!this.config.device_id||this.config.device_id===id) &&
+      keys.every(k=>!this.ids[k]||h.entities?.[this.ids[k]]?.device_id===id);
+    const device=valid?h.devices?.[id]:null;
+    const name=device?.name_by_user||'';
+    const editable=!!device&&h.user?.is_admin===true&&typeof h.callWS==='function'&&h.connected!==false;
+    return {id,name,editable,device};
+  }
+  renderName(){
+    const {name,editable,device}=this.nameContext();
+    const el=this.el,t=this.ui.t;
+    el.alias.hidden=!editable&&!name;
+    el.alias.disabled=!editable;
+    el.pen.hidden=!editable;
+    el.aliasText.textContent=name||t.addName;
+    el.alias.title=editable?t.rename:name;
+    el.alias.setAttribute('aria-label',editable?[t.rename,name].filter(Boolean).join(' · '):name);
+    el.deviceCaption.textContent=name||device?.name||'AquaEL · UltraMax BT';
+  }
+  initName(){
+    const el=this.el,{t}=this.ui;
+    const dialog=el.renamePanel;
+    let initial,saving=false;
+    const check=()=>{
+      const now=this.nameContext();
+      const stale=!now.editable||now.id!==initial.id||now.name!==initial.name;
+      el.nameError.textContent=stale?t.stale:'';
+      el.nameSave.disabled=saving||stale||el.nameInput.value.trim()===initial.name;
+    };
+    el.alias.onclick=()=>{
+      initial=this.nameContext();
+      if(!initial.editable||saving)return;
+      el.nameTarget.textContent=initial.device.name||'UltraMax BT';
+      el.nameInput.maxLength=Math.max(48,initial.name.length);
+      el.nameInput.value=initial.name;
+      check();
+      dialog.showModal();
+      el.nameInput.focus();
+      el.nameInput.select();
+    };
+    el.nameCancel.onclick=()=>dialog.close();
+    el.nameInput.oninput=check;
+    dialog.onkeydown=event=>event.stopPropagation();
+    dialog.oncancel=event=>{if(saving)event.preventDefault()};
+    el.nameForm.onsubmit=async event=>{
+      event.preventDefault();
+      if(saving||!dialog.open)return;
+      check();
+      if(el.nameSave.disabled)return;
+      const name=el.nameInput.value.trim()||null;
+      saving=true;
+      el.nameCancel.disabled=el.nameInput.disabled=el.nameSave.disabled=true;
+      try{
+        const result=await this._ha.callWS({type:'config/device_registry/update',device_id:initial.id,name_by_user:name});
+        if(result?.id!==initial.id||(result.name_by_user??null)!==name)throw Error();
+        dialog.close();
+        // HA publishes the updated device registry to all connected browsers.
+      }catch{
+        el.nameError.textContent=t.nameError;
+      }finally{
+        saving=false;
+        el.nameCancel.disabled=el.nameInput.disabled=el.nameSave.disabled=false;
+      }
+    };
   }
   initControls(){
     const {t,labels}=this.ui;
@@ -1626,10 +1827,14 @@ class UltraMax extends HTMLElement{
     if(this.language!==language && !this.busy)this.setLanguage(language);
     const {t,pretty,waveNames}=this.ui;
     const states=this._ha.states;
-    const prefix=this.config.prefix||findPrefix(this._ha);
+    const devices=filters(this._ha);
+    const chosen=this.config.device_id;
+    const prefix=chosen?'':this.config.prefix||(devices.size>1?'':findPrefix(this._ha));
+    const mapped=chosen?devices.get(chosen):null;
     const values={},ids={};
     for(const key of keys){
-      const id=this.config.entities?.[key]||entityId(states,prefix,key);
+      const id=chosen?(mapped?.[key]||''):
+        (this.config.entities?.[key]||(prefix?entityId(states,prefix,key):''));
       ids[key]=id;
       const value=states[id]?.state;
       values[key]=unavailable(value)?null:value;
@@ -1649,12 +1854,15 @@ class UltraMax extends HTMLElement{
       (!source?.platform||source.platform==='aquael_bt') &&
       (!source?.translation_key||source.translation_key==='filtration') &&
       ['on','off'].includes(values.filtration);
-    const signature=JSON.stringify([values,ids,ready,prefix,online]);
+    const device=this._ha.devices?.[source?.device_id];
+    const signature=JSON.stringify([values,ids,ready,prefix,online,chosen,source?.device_id,
+      device?.name,device?.name_by_user,this._ha.user?.is_admin,this._ha.connected,typeof this._ha.callWS]);
     if(this._last===signature)return;
     this._last=signature;
     this.ids=ids;
     this.values=values;
     this.ready=ready;
+    this.renderName();
     if(this.el.panel.open&&!this.busy){
       if(this.editing)this.review();else this.refreshMenu();
     }
@@ -1665,7 +1873,7 @@ class UltraMax extends HTMLElement{
     const missing=keys.filter(k=>v[k]===null);
     el.warning.hidden=!missing.length;
     put('warning',missing.length===keys.length?
-      (prefix||this.config.entities?t.missing:t.prefixTip) :
+      (chosen||prefix||this.config.entities?t.missing:t.prefixTip) :
       t.partial);
     el.btStatus.dataset.state=online?'online':'offline';
     el.btStatus.title='Bluetooth · '+(online?t.btOnline:t.btOffline);
@@ -1711,6 +1919,7 @@ class UltraMax extends HTMLElement{
   }
 }
 if(!customElements.get(TAG)){
+  customElements.define(TAG+'-editor',FilterEditor);
   customElements.define(TAG,UltraMax);
   (window.customCards??=[]).push({type:TAG,name:"AquaEL UltraMax BT",description:dictionaries[languageFor(document.documentElement.lang || navigator.language)].description,preview:true});
 }

@@ -42,7 +42,7 @@ Choose one method. The HACS integration download manages the integration folder.
 
 1. Download [aquael-card.js](https://raw.githubusercontent.com/maros22/aquael-ultramax-bt/main/www/aquael-bt/aquael-card.js) with **Save As**, or copy `www/aquael-bt/aquael-card.js` from the ZIP. Keep the file extension `.js`.
 2. Save it as `/config/www/aquael-bt/aquael-card.js`. If this is your first `www` folder, create it before the Core restart above or restart once afterward. Only put public files here.
-3. Open **Settings → Dashboards → ⋮ → Resources → Add resource**. Enable advanced mode in your profile if needed. Set the type to **JavaScript module** and enter `/local/aquael-bt/aquael-card.js?v=1.2.1`. Reload the browser. For YAML-managed resources use the [Home Assistant resource guide](https://developers.home-assistant.io/docs/frontend/custom-ui/registering-resources/).
+3. Open **Settings → Dashboards → ⋮ → Resources → Add resource**. Enable advanced mode in your profile if needed. Set the type to **JavaScript module** and enter `/local/aquael-bt/aquael-card.js?v=1.2.2`. Reload the browser. For YAML-managed resources use the [Home Assistant resource guide](https://developers.home-assistant.io/docs/frontend/custom-ui/registering-resources/).
 4. Edit a dashboard and select **Add card → Manual**. Paste the following YAML and save.
 
 ```yaml
@@ -68,6 +68,8 @@ entities:
 - Omit `language` or use `auto` to follow the profile. Available languages are English, Slovak, Czech, German, French, Polish and Hungarian (`en`, `sk`, `cs`, `de`, `fr`, `pl`, `hu`). Existing registry names may retain their original language.
 - Omit `image` for the built-in icon. For your own photo, use a local JPEG, PNG or WebP under `www` with a simple filename. Files under `/local/` are publicly accessible to anyone able to reach that URL.
 - All entities must belong to one device. The card disables editing for incomplete or conflicting data. [All 21 override keys](docs/entities.md)
+
+The dot next to **Bluetooth** is green when Home Assistant has a valid filtration switch state and red when that state or the Home Assistant connection is unavailable. The dot stays green when you stop the pump. It reflects the latest poll, so a Bluetooth outage can take about two minutes to appear.
 
 ## Using controls
 

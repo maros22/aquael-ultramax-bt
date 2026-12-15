@@ -42,7 +42,7 @@ Choose one method. The HACS integration download manages the integration folder.
 
 1. Download [aquael-card.js](https://raw.githubusercontent.com/maros22/aquael-ultramax-bt/main/www/aquael-bt/aquael-card.js) with **Save As**, or copy `www/aquael-bt/aquael-card.js` from the ZIP. Keep the file extension `.js`.
 2. Save it as `/config/www/aquael-bt/aquael-card.js`. If this is your first `www` folder, create it before the Core restart above or restart once afterward. Only put public files here.
-3. Open **Settings → Dashboards → ⋮ → Resources → Add resource**. Enable advanced mode in your profile if needed. Set the type to **JavaScript module** and enter `/local/aquael-bt/aquael-card.js?v=1.2.2`. Reload the browser. For YAML-managed resources use the [Home Assistant resource guide](https://developers.home-assistant.io/docs/frontend/custom-ui/registering-resources/).
+3. Open **Settings → Dashboards → ⋮ → Resources → Add resource**. Enable advanced mode in your profile if needed. Set the type to **JavaScript module** and enter `/local/aquael-bt/aquael-card.js?v=1.3.0`. Reload the browser. For YAML-managed resources use the [Home Assistant resource guide](https://developers.home-assistant.io/docs/frontend/custom-ui/registering-resources/).
 4. Edit a dashboard and select **Add card → Manual**. Paste the following YAML and save.
 
 ```yaml
@@ -51,9 +51,17 @@ type: custom:aquael-ultramax-card
 
 A single filter with standard entity IDs is detected automatically. Use a single narrow dashboard column for the mobile layout. The [example panel view](examples/view.yaml) is a complete view, separate from the [card-only example](examples/card.yaml).
 
+### Multiple filters and custom names
+
+Add each filter separately under **Settings → Devices & services**. Each Bluetooth address has its own device, 21 entities and control permission. Use one card per filter. Edit each card, select its device and save. Choose a grid or a dashboard with several cards if you want both on the same view. A panel view holds one card.
+
+The picker saves the Home Assistant device ID. It replaces the card’s previous prefix and manual entity mapping. A card pinned to a missing device stays unavailable. It never falls back to another filter. On an existing installation, bind the first card before adding the second device.
+
+As an administrator, tap the pencil below **UltraMax BT 2000** and enter a name such as **Left filter**. Save an empty field to restore the default. This changes the Home Assistant device name for everyone, including other dashboards. The model heading, entity IDs and Bluetooth settings stay the same. Read-only mode still allows an administrator to name a device in Home Assistant.
+
 ### Optional settings
 
-For multiple filters, use the common part of the actual entity IDs. For example, `switch.ultramax_bt_aa_bb_filtration` gives the prefix below. Replace sample IDs with your own. Only add an override for an entity you renamed.
+Existing YAML configurations with a prefix continue to work. To configure one manually, use the common part of the actual entity IDs. For example, `switch.ultramax_bt_aa_bb_filtration` gives the prefix below. Replace sample IDs with your own. Only add an override for an entity you renamed.
 
 ```yaml
 type: custom:aquael-ultramax-card
@@ -90,7 +98,7 @@ Power settings are percentages, not measured water flow. Power ranges from 50 to
 
 This is an independent community project for the **UltraMax BT 2000**. Live checks covered discovery, reading the filter, reconnecting after restart and changing then restoring the time of a disabled feeding timer. The other write paths were exercised with a simulator. Other models, firmware versions and individual proxy setups need field testing. The integration uses Home Assistant's Bluetooth routing.
 
-The public tests use synthetic data. They include a simulated Home Assistant environment tested on Core 2026.12.2 and 2026.12.0b7. The test suite also covers unsupported mode combinations, simultaneous timer edits, lost acknowledgements and read-only startup. [Test and build instructions](docs/testing.md)
+Two simulated filters with matching address suffixes were tested for independent naming and command routing. Only one physical filter was available. The public tests use synthetic data. They include a simulated Home Assistant environment tested on Core 2026.12.2 and 2026.12.0b7. The test suite also covers unsupported mode combinations, simultaneous timer edits, lost acknowledgements and read-only startup. [Test and build instructions](docs/testing.md)
 
 ## Updating and troubleshooting
 

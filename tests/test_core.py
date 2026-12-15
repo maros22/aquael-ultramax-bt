@@ -126,3 +126,75 @@ class CoreTest(unittest.IsolatedAsyncioTestCase):
             self.assertEqual(fake.opened, fake.closed)
             self.assertEqual(len(fake.writes), 6)
             await hass.async_block_till_done()
+
+    async def test_two_filters(self):
+        from homeassistant import bootstrap, config_entries, loader
+        from homeassistant.components import bluetooth
+        from homeassistant.core import HomeAssistant
+        from homeassistant.helpers import device_registry as dr, entity_registry as er
+        from homeassistant.exceptions import ServiceValidationError
+        from custom_components.aquael_bt import coordinator
+
+        # Deliberately use the same last two bytes, unlike most installations.
+        addresses = ["AA:BB:CC:00:11:22", "AA:BB:CC:FF:11:22"]
+        filters = {address: Fake(i) for i, address in enumerate(addresses)}
+        ads = {addr: SimpleNamespace(name="ULTRAMAX BT", address=addr, service_uuids=[])
+               for addr in addresses}
+
+        async def connect(client, device, *args, **kwargs):
+            return await filters[device.address].connect()
+
+        with (
+            tempfile.TemporaryDirectory() as tmp,
+            patch.object(bluetooth, "async_ble_device_from_address",
+                         side_effect=lambda hass, address, **kwargs: ads[address]),
+            patch.object(coordinator, "establish_connection", connect),
+        ):
+            hass = HomeAssistant(tmp)
+            hass.config.skip_pip = True
+            loader.async_setup(hass)
+            hass.config_entries = config_entries.ConfigEntries(hass, {})
+            await loader.async_get_custom_components(hass)
+            await bootstrap.async_load_base_functionality(hass)
+            hass.config.components.add("bluetooth")
+            flow = hass.config_entries.flow
+            entries = []
+            for address in addresses:
+                step = await flow.async_init(DOMAIN, context={"source": "bluetooth"}, data=ads[address])
+                self.assertEqual(step["step_id"], "bluetooth_confirm")
+                result = await flow.async_configure(step["flow_id"], {})
+                self.assertEqual(result["type"], "create_entry")
+                entries.append(result["result"])
+                await hass.async_block_till_done()
+            self.assertEqual(len(hass.states.async_all()), 42)
+            registry = er.async_get(hass)
+            groups = [er.async_entries_for_config_entry(registry, e.entry_id) for e in entries]
+            devices = []
+            for group in groups:
+                self.assertEqual(len(group), 21)
+                ids = {e.device_id for e in group}
+                self.assertEqual(len(ids), 1)
+                devices.append(ids.pop())
+            self.assertNotEqual(*devices)
+            registry_devices = dr.async_get(hass)
+            old_ids = {s.entity_id for s in hass.states.async_all()}
+            for i, name in enumerate(("Left", "Right")):
+                registry_devices.async_update_device(devices[i], name_by_user=name)
+            await hass.async_block_till_done()
+            self.assertEqual({s.entity_id for s in hass.states.async_all()}, old_ids)
+            self.assertEqual([registry_devices.async_get(d).name_by_user for d in devices],
+                             ["Left", "Right"])
+            self.assertFalse(any(f.writes for f in filters.values()))
+            opts = hass.config_entries.options
+            form = await opts.async_init(entries[1].entry_id)
+            await opts.async_configure(form["flow_id"], {CONTROL: True})
+            await hass.async_block_till_done()
+            with self.assertRaises(ServiceValidationError):
+                await entries[0].runtime_data.change("timer_1", False)
+            await entries[1].runtime_data.change("timer_1", False)
+            self.assertEqual(filters[addresses[0]].writes, [])
+            self.assertEqual(filters[addresses[1]].writes, [("timer_flags", "00000100")])
+            self.assertEqual(registry_devices.async_get(devices[1]).name_by_user, "Right")
+            for entry in entries:
+                self.assertTrue(await hass.config_entries.async_unload(entry.entry_id))
+            await hass.async_block_till_done()

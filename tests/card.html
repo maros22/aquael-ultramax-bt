@@ -188,6 +188,66 @@ if(params.has('tests')){
     card.hass={...card._ha,states:{}};log('no entities',offline());
     Object.assign(example,demo);update();
     log('state restored without commands',online()&&sent.length===beforeStatus);
+    const twoStates={},twoRegistry={},requests=[];
+    for(const device_id of ['left','right']){
+      for(const key of keys){
+        const id=domain(key)+'.'+device_id+'_'+key;
+        twoStates[id]={state:key==='day_max'&&device_id==='right'?'90':demo[key]};
+        twoRegistry[id]={platform:'aquael_bt',device_id,translation_key:key};
+      }
+    }
+    const pair={states:twoStates,entities:twoRegistry,locale:{language:'sk'},connected:true,
+      devices:{left:{name:'UltraMax BT AA:BB'},right:{name:'UltraMax BT CC:DD'}},
+      user:{is_admin:true},callService:async()=>{throw Error('unexpected command')},
+      callWS:async msg=>{
+        requests.push(msg);
+        const item={...pair.devices[msg.device_id],id:msg.device_id,name_by_user:msg.name_by_user};
+        pair.devices={...pair.devices,[item.id]:item};
+        card.hass={...pair};
+        return item;
+      }};
+    card.hass=pair;
+    log('two devices require selection',!card.ready&&card.el.alias.hidden);
+    card.setConfig({device_id:'left'});
+    log('left filter',card.ready&&card.values.day_max===demo.day_max&&!card.el.alias.hidden);
+    const second=document.createElement(TAG);
+    second.setConfig({device_id:'right'});second.hass=pair;
+    log('right filter',second.ready&&second.values.day_max==='90'&&keys.every(k=>second.ids[k].includes('.right_')));
+    const draft=value=>{
+      card.el.alias.click();
+      card.el.nameInput.value=value;
+      card.el.nameInput.dispatchEvent(new Event('input'));
+    };
+    const saveName=()=>card.el.nameForm.onsubmit({preventDefault(){}});
+    draft('Cancel');card.el.nameCancel.click();
+    log('cancel rename',requests.length===0&&!card.el.renamePanel.open);
+    draft('  Ľavý <b>filter</b>  ');await saveName();second.hass=pair;
+    log('registry update only',JSON.stringify(requests)==='[{"type":"config/device_registry/update","device_id":"left","name_by_user":"Ľavý <b>filter</b>"}]'&&sent.length===beforeStatus);
+    log('name escaped and scoped',card.el.aliasText.textContent==='Ľavý <b>filter</b>'&&!card.el.aliasText.children.length&&second.el.aliasText.textContent===second.ui.t.addName);
+    draft('  ');await saveName();
+    log('reset name',requests.at(-1).name_by_user===null&&card.el.aliasText.textContent===card.ui.t.addName);
+    draft('Wrong target');card.setConfig({device_id:'right'});await saveName();
+    log('switched target rejected',requests.length===2&&!!card.el.nameError.textContent);
+    card.el.renamePanel.close();card.hass={...pair,user:{is_admin:false}};
+    log('non-admin cannot rename',card.el.alias.hidden&&card.el.alias.disabled);
+    card.hass={...pair,callWS:async()=>{throw Error('denied')}};
+    draft('Refused');await saveName();
+    log('denied visible',card.el.renamePanel.open&&!!card.el.nameError.textContent);
+    card.el.renamePanel.close();card.hass=pair;
+    card.setConfig({device_id:'gone',prefix:'left'});
+    log('missing device never substitutes',!card.ready&&keys.every(k=>!card.ids[k]));
+    const editor=card.constructor.getConfigElement();
+    editor.setConfig({prefix:'abc',image:'/local/filter.jpg',entities:{day_max:'number.other'}});editor.hass=pair;
+    let selected;
+    editor.addEventListener('config-changed',ev=>{selected=ev.detail.config});
+    const picker=editor.shadowRoot.querySelector('select');
+    picker.value='right';picker.dispatchEvent(new Event('change'));
+    log('picker binds one filter',picker.options.length===3&&selected.device_id==='right'&&!selected.prefix&&!selected.entities&&selected.image==='/local/filter.jpg');
+    for(const lang of Object.keys(dictionaries)){
+      card.setConfig({device_id:'left',language:lang});
+      log('rename '+lang,!!card.el.nameInput.placeholder&&!!card.el.aliasText.textContent&&!!card.ui.t.nameHint&&card.el.nameSave.textContent===card.ui.t.save);
+    }
+    card.setConfig({});update();
     result.textContent+=' • DONE';
   }catch(e){result.textContent+=' FAIL '+String(e)+' '+e.stack}
 }

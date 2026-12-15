@@ -173,6 +173,21 @@ if(params.has('tests')){
     card.setConfig({});
     await card.shadowRoot.querySelector('img').decode();
     log('bundled icon',card.image===PHOTO && card.shadowRoot.querySelector('img').naturalWidth===512);
+    const beforeStatus=sent.length;
+    const bt=()=>card.el.btStatus;
+    const online=()=>bt().dataset.state==='online'&&getComputedStyle(bt()).backgroundColor==='rgb(81, 245, 156)';
+    const offline=()=>bt().dataset.state==='offline'&&getComputedStyle(bt()).backgroundColor==='rgb(255, 88, 105)';
+    Object.assign(example,demo);update();
+    log('online and labelled',online()&&bt().title===bt().getAttribute('aria-label')&&bt().title.includes(card.ui.t.btOnline));
+    example.filtration='off';update();log('pump off but connected',online());
+    example.night_max='unavailable';update();log('partial data still online',online()&&!card.ready);
+    card.hass={...card._ha,connected:false};log('HA disconnected while controls already locked',offline());
+    update();log('HA reconnected',online());
+    example.filtration='unavailable';update();log('filter unavailable',offline()&&bt().title.includes(card.ui.t.btOffline));
+    example.filtration='unknown';update();log('state unknown',offline());
+    card.hass={...card._ha,states:{}};log('no entities',offline());
+    Object.assign(example,demo);update();
+    log('state restored without commands',online()&&sent.length===beforeStatus);
     result.textContent+=' • DONE';
   }catch(e){result.textContent+=' FAIL '+String(e)+' '+e.stack}
 }

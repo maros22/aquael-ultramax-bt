@@ -1,0 +1,1692 @@
+/** AquaEL UltraMax BT • Lovelace card 1.2.1 • explicit controls and verified updates. */
+const PHOTO = "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI1MTIiIGhlaWdodD0iNTEyIiB2aWV3Qm94PSIwIDAgNTEyIDUxMiI+CjxkZWZzPgo8bGluZWFyR3JhZGllbnQgaWQ9InNoZWxsIiB4MT0iMCIgeDI9IjEiIHkxPSIwIiB5Mj0iMCI+PHN0b3Agc3RvcC1jb2xvcj0iIzExMzA0YSIvPjxzdG9wIG9mZnNldD0iLjIiIHN0b3AtY29sb3I9IiMyOTUyNmEiLz48c3RvcCBvZmZzZXQ9Ii40NCIgc3RvcC1jb2xvcj0iIzE0Mzg0ZSIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzA4MWMzMCIvPjwvbGluZWFyR3JhZGllbnQ+CjxsaW5lYXJHcmFkaWVudCBpZD0idGVhbCIgeDE9IjAiIHgyPSIxIiB5MT0iMCIgeTI9IjEiPjxzdG9wIHN0b3AtY29sb3I9IiM5OGY5ZGIiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMwZGI5YzgiLz48L2xpbmVhckdyYWRpZW50Pgo8bGluZWFyR3JhZGllbnQgaWQ9InNlYSIgeDE9IjAiIHgyPSIuOCIgeTE9IjAiIHkyPSIxIj48c3RvcCBzdG9wLWNvbG9yPSIjZTBmZmY2Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjNjNkNWRjIi8+PC9saW5lYXJHcmFkaWVudD4KPC9kZWZzPgo8Y2lyY2xlIGN4PSIyNTYiIGN5PSIyNTYiIHI9IjI0OCIgZmlsbD0idXJsKCNzZWEpIi8+CjxlbGxpcHNlIGN4PSIyNTYiIGN5PSI0MzkiIHJ4PSIxMTkiIHJ5PSIxMyIgZmlsbD0iIzE4NDU1YSIgb3BhY2l0eT0iLjE4Ii8+CjxnIHN0cm9rZT0iIzBjMjUzYSIgc3Ryb2tlLXdpZHRoPSIyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTk3IDE0M1Y5NlExOTcgNjkgMTY4IDY5aC0zM20xODAgNzRWOTZRMzE1IDY5IDM0NCA2OWgzMyIvPjwvZz4KPHBhdGggZD0iTTE0NyA2OWgtMTVtMjMzIDBoMTUiIHN0cm9rZT0iIzIyNjA3NiIgc3Ryb2tlLXdpZHRoPSIzNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CjxnIGZpbGw9IiMxMzJkNDEiPjxyZWN0IHg9IjE2NiIgeT0iOTUiIHdpZHRoPSI2MCIgaGVpZ2h0PSI0MiIgcng9IjkiLz48cmVjdCB4PSIyODYiIHk9Ijk1IiB3aWR0aD0iNjAiIGhlaWdodD0iNDIiIHJ4PSI5Ii8+PC9nPgo8cGF0aCBkPSJNMTY5IDExMGg1NG02NiAwaDU0IiBzdHJva2U9IiMzMWRhY2EiIHN0cm9rZS13aWR0aD0iMTAiLz4KPHBhdGggZD0iTTEyMiAxNzhoMjY4bC0xOSAyMjhjLTEgMjYtNDAgMzMtMTE1IDMzcy0xMTQtNy0xMTUtMzN6IiBmaWxsPSJ1cmwoI3NoZWxsKSIvPgo8cGF0aCBkPSJNMTQ4IDIxOWwxMyAxNzdtMjAzLTE3Ny0xMyAxNzciIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzcyOTZhYiIgc3Ryb2tlLXdpZHRoPSI3IiBzdHJva2UtbGluZWNhcD0icm91bmQiIG9wYWNpdHk9Ii40Ii8+CjxyZWN0IHg9IjEwNyIgeT0iMTI1IiB3aWR0aD0iMjk4IiBoZWlnaHQ9IjgwIiByeD0iMzEiIGZpbGw9IiMwYjIzMzgiLz4KPHJlY3QgeD0iMTE5IiB5PSIxMzMiIHdpZHRoPSIyNzQiIGhlaWdodD0iNDIiIHJ4PSIyMCIgZmlsbD0iIzMxNTk3NiIvPgo8cGF0aCBkPSJNMTE0IDE5MGgyODQiIHN0cm9rZT0iIzJhY2NiZCIgc3Ryb2tlLXdpZHRoPSI3Ii8+CjxyZWN0IHg9IjIxOCIgeT0iMTM4IiB3aWR0aD0iNzYiIGhlaWdodD0iMjgiIHJ4PSIxNCIgZmlsbD0iIzA3MWYzNCIvPgo8Y2lyY2xlIGN4PSIyNTYiIGN5PSIxNTIiIHI9IjciIGZpbGw9IiM3OGZmY2UiLz4KPGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ1cmwoI3RlYWwpIiBzdHJva2Utd2lkdGg9IjE1IiBzdHJva2UtbGluZWNhcD0icm91bmQiPgo8cGF0aCBkPSJNMTg5IDI5MnEzMS0yOSA2NyAwdDY3IDBtLTEzNCA0MHEzMS0yOSA2NyAwdDY3IDAiLz4KPC9nPjwvc3ZnPgo=";
+const TAG = "aquael-ultramax-card";
+const names = {
+  filtration:"switch.filtracia", feeding_enabled:"switch.rezim_krmenia",
+  wave_mode:"select.rezim_prudenia", day_night:"select.denny_harmonogram",
+  day_max:"number.denny_vykon_maximum", day_min:"number.denne_minimum",
+  night_max:"number.nocny_vykon_maximum", night_min:"number.nocne_minimum",
+  wave_period:"number.perioda_vln", transition:"number.dlzka_prechodu",
+  feeding_power:"number.vykon_pri_krmeni", sunrise_start:"time.zaciatok_dna",
+  sunset_end:"time.koniec_dna",
+};
+for(let i=1;i<=4;i++){
+  names['timer_'+i]='switch.casovac_krmenia_'+i;
+  names['time_'+i]='time.cas_krmenia_'+i;
+}
+const keys=Object.keys(names);
+const glyphs={
+  bt:'<path d="M5 6l14 12-7 5V1l7 5L5 18"/>',
+  lock:'<rect x="5" y="10" width="14" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 15v2"/>',
+  sun:'<circle cx="12" cy="12" r="4.3"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4.2 4.2l2.2 2.2m11.2 11.2 2.2 2.2m0-15.6-2.2 2.2M6.4 17.6l-2.2 2.2"/>',
+  moon:'<path d="M20.9 14.2A9.3 9.3 0 0 1 9.8 3.1a9.3 9.3 0 1 0 11.1 11.1Z"/><path d="M17 3v5m-2.5-2.5h5M21 10v2m-1-1h2"/>',
+  fish:'<path d="M2 12c5-7 11-7 16 0-5 7-11 7-16 0Zm16 0 4-4v8l-4-4ZM9 8q-3 4 0 8M6 11.8v.4M11 7l2-3 3 5"/>',
+  flow:'<path d="M2 7q2.5-3 5 0t5 0 5 0 5 0M2 12q2.5-3 5 0t5 0 5 0 5 0M2 17q2.5-3 5 0t5 0 5 0 5 0"/>',
+  time:'<circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/>',
+  arrow:'<path d="m6 9 6 6 6-6"/>',
+  shift:'<path d="M3 19h18M3 15h18M5 15a7 7 0 0 1 14 0M12 2v2m-9 3 1.3 1.3M21 7l-1.3 1.3"/>',
+  power:'<path d="M12 2v10M6.3 5.7a9 9 0 1 0 11.4 0"/>',
+  info:'<circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.5"/>'
+};
+const icon=k=>'<svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">'+glyphs[k]+'</svg>';
+const n=v=>v==null||v===""||!Number.isFinite(Number(v))?null:Number(v);
+const hm=v=>/^([01]\d|2[0-3]):[0-5]\d(:[0-5]\d)?$/.test(v)?(v.length===8 && !v.endsWith(':00')?v:v.slice(0,5)):'—';
+const pct=v=>Math.min(100,Math.max(0,n(v)??0));
+const unavailable=v=>v===undefined||v===null||['unknown','unavailable',''].includes(v);
+const flag=v=>v==='on'?'yes':v==='off'?'no':'missing';
+
+function lines(){
+  const paths=Array.from({length:28},(_,i)=>
+    '<path d="M -10 '+(96+i*3)+' C 220 '+(280-i*3)+' 398 '+(64+i*6)+' 596 '+(128+i*2)+' S 824 '+(25+i*6)+' 998 '+(56+i*3)+'"/>').join('');
+  return '<svg class="sea" viewBox="0 0 920 195" preserveAspectRatio="none" fill="none" aria-hidden="true"><defs><linearGradient id="tide"><stop stop-color="#57efe2" stop-opacity=".48"/><stop offset=".34" stop-color="#43d2f3" stop-opacity=".025"/><stop offset=".55" stop-color="#49d6e0" stop-opacity=".055"/><stop offset=".8" stop-color="#5aede7" stop-opacity=".48"/><stop offset="1" stop-color="#52acff" stop-opacity=".3"/></linearGradient></defs><g stroke="url(#tide)" stroke-width=".76">'+paths+'</g></svg>';
+}
+function meter(id,label,ico){
+  return `<div class="meter ${id}">
+    <div class="dial"><svg viewBox="0 0 164 112" aria-hidden="true">
+      <defs><linearGradient id="${id}" x1="0" x2="1" y1="0.35" y2="0"><stop stop-color="var(--start)"/><stop offset="1" stop-color="var(--end)"/></linearGradient></defs>
+      <path d="M 12 95 A 71.2 71.2 0 1 1 152 95" stroke="var(--track)" stroke-width="9" stroke-linecap="round" fill="none"/>
+      <path id="arc_${id}" d="M 12 95 A 71.2 71.2 0 1 1 152 95" stroke="url(#${id})" stroke-width="9" stroke-linecap="round" fill="none" pathLength="100" stroke-dasharray="0 100"/>
+      <path d="M 23 93 A 60 60 0 1 1 141 93" stroke="var(--end)" stroke-opacity=".42" stroke-width="3" fill="none" pathLength="100" stroke-dasharray=".46 3.52"/>
+    </svg><div class="reading">${icon(ico)}<div><strong id="${id}_max"></strong><small>%</small></div></div></div>
+    <div class="label">${label}</div><div class="since" id="from_${id}"></div></div>`;
+}
+const domain=k=>names[k].split('.')[0];
+const limits=k=>k==='wave_period'?[14,60,1,'s']:k==='transition'?[10,20,1,'min']:
+  k==='feeding_power'?[30,50,.01,'%']:[50,100,.01,'%'];
+function equivalent(k,a,b){
+  if(a==null || b==null)return false;
+  if(domain(k)==='number'){
+    if(n(a)===null||n(b)===null)return false;
+    return limits(k)[3]==='%'?Math.round(a*40.96)===Math.round(b*40.96):Number(a)===Number(b);
+  }
+  return domain(k)==='time'?hm(a)===hm(b):a===b;
+}
+function action(k,x){
+  const type=domain(k);
+  if(type==='switch')return [type,x==='on'?'turn_on':'turn_off',{}];
+  if(type==='select')return [type,'select_option',{option:x}];
+  if(type==='time')return [type,'set_value',{time:x.length===5?x+':00':x}];
+  return [type,'set_value',{value:Number(x)}];
+}
+const dictionaries = {
+  "sk": {
+    "flow": "Prúdenie",
+    "dayNight": "Deň a noc",
+    "feed": "Kŕmenie",
+    "timers": "Časovače",
+    "timer": "Časovač",
+    "schedule": "Harmonogram",
+    "dayPower": "Denný výkon",
+    "nightPower": "Nočný výkon",
+    "dayMax": "Denné maximum",
+    "nightMax": "Nočné maximum",
+    "turnOn": "Zapnúť",
+    "turnOff": "Vypnúť",
+    "on": "Zap.",
+    "off": "Vyp.",
+    "panel": "Ovládanie filtra",
+    "controls": "Ovládanie",
+    "close": "Zavrieť",
+    "current": "Aktuálne nastavenie",
+    "stopTitle": "Vypnúť filtráciu?",
+    "stopWarning": "Filter zostane vypnutý, kým ho znova nezapneš.",
+    "ack": "Chcem zastaviť filtráciu",
+    "stop": "Vypnúť filtráciu",
+    "cancel": "Zrušiť",
+    "save": "Uložiť",
+    "filter": "Filter AquaEL UltraMax BT",
+    "power": "Výkon filtrácie",
+    "day": "Deň",
+    "night": "Noc",
+    "change": "Prechod",
+    "params": "Parametre prúdenia",
+    "edit": "Upraviť",
+    "slider": "posuvník",
+    "range": "Rozsah",
+    "unchanged": "ostáva",
+    "saved": "Uložené",
+    "from": "od",
+    "savedTime": "Uložený čas",
+    "pumpOn": "Filtrácia zapnutá",
+    "pumpOff": "Filtrácia vypnutá",
+    "unknown": "Stav neznámy",
+    "unknownFlow": "Neznáme prúdenie",
+    "enabled": "Zapnuté",
+    "disabled": "Vypnuté",
+    "unknownFeed": "Neznáme",
+    "timerOn": "Zapnutý",
+    "timerOff": "Vypnutý",
+    "timerUnknown": "Neznámy",
+    "count": "Zapnuté",
+    "minOnly": "Minimum sa dá meniť pri pulznom prúdení.",
+    "maxOnly": "Výkon sa dá meniť pri konštantnom alebo pulznom prúdení.",
+    "periodOnly": "Periódu môžeš meniť pri pulznom alebo prerušovanom prúdení.",
+    "whole": "Zadaj celé číslo v rozsahu",
+    "value": "Zadaj hodnotu v rozsahu",
+    "minError": "Minimum nemôže byť väčšie ako maximum.",
+    "timeError": "Vyber platný čas.",
+    "choose": "Vyber možnosť.",
+    "limitsError": "Pred zmenou režimu skontroluj hranice výkonu.",
+    "offline": "Ovládanie nie je dostupné. Skontroluj pripojenie a dostupnosť entít v HA.",
+    "localTime": "V režime D&N sa používajú miestne časy filtra.",
+    "feedSeparate": "Režim kŕmenia a časovače sa nastavujú samostatne.",
+    "timerTip": "Zmena času sama o sebe časovač nezapne.",
+    "feedTip": "Zapnutie povolí režim kŕmenia. Okamžité spustenie kŕmenia nie je overené.",
+    "fixedTip": "FIXED udržiava stály výkon. D&N strieda denný a nočný výkon.",
+    "separate": "Čas a zapnutie časovača sa ukladajú samostatne.",
+    "stale": "Stav sa zmenil alebo sa prerušilo spojenie. Otvor nastavenie znova.",
+    "checking": "Overujem…",
+    "waiting": "Čakám na spätné načítanie z filtra.",
+    "verified": "Overené",
+    "failed": "Zmenu sa nepodarilo overiť. Pred ďalším pokusom skontroluj aktuálny stav filtra.",
+    "rejected": "Príkaz nebol potvrdený. Skontroluj stav filtra a povolenie ovládania v HA.",
+    "missing": "Údaje filtra sú nedostupné. Skontroluj spojenie Bluetooth a entity.",
+    "prefixTip": "Vyber filter v konfigurácii karty pomocou položky prefix.",
+    "partial": "Niektoré údaje sú nedostupné. Chýbajúce hodnoty sú označené pomlčkou.",
+    "constantNote": "Pri konštantnom prúdení sú minimá a perióda iba uložené hodnoty.",
+    "pulseNote": "Ukazovatele zobrazujú maximá pulzného prúdenia.",
+    "note": "Hodnoty ukazujú nastavený výkon filtra.",
+    "labels": {
+      "filtration": "Filtrácia",
+      "feeding_enabled": "Režim kŕmenia",
+      "timer_1": "Časovač 1",
+      "timer_2": "Časovač 2",
+      "timer_3": "Časovač 3",
+      "timer_4": "Časovač 4",
+      "sunrise_start": "Začiatok dňa",
+      "sunset_end": "Koniec dňa",
+      "time_1": "Čas kŕmenia 1",
+      "time_2": "Čas kŕmenia 2",
+      "time_3": "Čas kŕmenia 3",
+      "time_4": "Čas kŕmenia 4",
+      "day_max": "Denný výkon",
+      "day_min": "Denné minimum",
+      "night_max": "Nočný výkon",
+      "night_min": "Nočné minimum",
+      "wave_period": "Perióda vĺn",
+      "transition": "Dĺžka prechodu",
+      "feeding_power": "Výkon pri kŕmení",
+      "wave_mode": "Režim prúdenia",
+      "day_night": "Harmonogram"
+    },
+    "waveNames": {
+      "straight": "Konštantné prúdenie",
+      "square": "Pulzné prúdenie",
+      "sine": "Plynulé vlnenie",
+      "dashed": "Prerušované prúdenie"
+    },
+    "scheduleNames": {
+      "fixed": "FIXED · stály výkon",
+      "day_night": "D&N · deň a noc"
+    },
+    "description": "Ovládanie filtra · Výkon filtrácie, harmonogram, kŕmenie"
+  },
+  "en": {
+    "flow": "Flow",
+    "dayNight": "Day & night",
+    "feed": "Feeding",
+    "timers": "Timers",
+    "timer": "Timer",
+    "schedule": "Schedule",
+    "dayPower": "Day power",
+    "nightPower": "Night power",
+    "dayMax": "Day maximum",
+    "nightMax": "Night maximum",
+    "turnOn": "Turn on",
+    "turnOff": "Turn off",
+    "on": "On",
+    "off": "Off",
+    "panel": "Filter controls",
+    "controls": "Controls",
+    "close": "Close",
+    "current": "Current setting",
+    "stopTitle": "Stop filtration?",
+    "stopWarning": "The filter will stay off until you turn it back on.",
+    "ack": "I want to stop filtration",
+    "stop": "Stop filtration",
+    "cancel": "Cancel",
+    "save": "Save",
+    "filter": "AquaEL UltraMax BT filter",
+    "power": "Filter power",
+    "day": "Day",
+    "night": "Night",
+    "change": "Transition",
+    "params": "Flow settings",
+    "edit": "Edit",
+    "slider": "slider",
+    "range": "Range",
+    "unchanged": "remains",
+    "saved": "Saved",
+    "from": "from",
+    "savedTime": "Saved time",
+    "pumpOn": "Filtration on",
+    "pumpOff": "Filtration off",
+    "unknown": "Unknown state",
+    "unknownFlow": "Unknown flow",
+    "enabled": "On",
+    "disabled": "Off",
+    "unknownFeed": "Unknown",
+    "timerOn": "On",
+    "timerOff": "Off",
+    "timerUnknown": "Unknown",
+    "count": "Active",
+    "minOnly": "Adjust the minimum in pulsed flow mode.",
+    "maxOnly": "Adjust power in constant or pulsed flow mode.",
+    "periodOnly": "Adjust the period in pulsed or intermittent flow mode.",
+    "whole": "Enter a whole number in the range",
+    "value": "Enter a value in the range",
+    "minError": "The minimum cannot exceed the maximum.",
+    "timeError": "Select a valid time.",
+    "choose": "Select an option.",
+    "limitsError": "Check the power limits before changing modes.",
+    "offline": "Controls unavailable. Check the connection and entity availability in HA.",
+    "localTime": "D&N uses the filter’s local time.",
+    "feedSeparate": "Set feeding mode and timers separately.",
+    "timerTip": "Changing the time does not enable the timer.",
+    "feedTip": "This enables feeding mode. Immediate feeding has not been verified.",
+    "fixedTip": "FIXED keeps power constant. D&N alternates day and night power.",
+    "separate": "Save the time and timer activation separately.",
+    "stale": "State changed or connection lost. Reopen this setting.",
+    "checking": "Checking…",
+    "waiting": "Waiting for the filter to report its settings.",
+    "verified": "Verified",
+    "failed": "Change not verified. Check the current filter state before retrying.",
+    "rejected": "Command not confirmed. Check the filter and control permissions in HA.",
+    "missing": "Filter data unavailable. Check Bluetooth and the entities.",
+    "prefixTip": "Choose the filter using prefix in the card configuration.",
+    "partial": "A dash marks each unavailable value.",
+    "constantNote": "Constant flow ignores the stored minimums and period.",
+    "pulseNote": "Gauges show the pulsed flow maximums.",
+    "note": "Values show the configured filter power.",
+    "labels": {
+      "filtration": "Filtration",
+      "feeding_enabled": "Feeding mode",
+      "timer_1": "Timer 1",
+      "timer_2": "Timer 2",
+      "timer_3": "Timer 3",
+      "timer_4": "Timer 4",
+      "sunrise_start": "Day start",
+      "sunset_end": "Day end",
+      "time_1": "Feeding time 1",
+      "time_2": "Feeding time 2",
+      "time_3": "Feeding time 3",
+      "time_4": "Feeding time 4",
+      "day_max": "Day power",
+      "day_min": "Day minimum",
+      "night_max": "Night power",
+      "night_min": "Night minimum",
+      "wave_period": "Wave period",
+      "transition": "Transition duration",
+      "feeding_power": "Feeding power",
+      "wave_mode": "Flow pattern",
+      "day_night": "Schedule"
+    },
+    "waveNames": {
+      "straight": "Constant flow",
+      "square": "Pulsed flow",
+      "sine": "Smooth waves",
+      "dashed": "Intermittent flow"
+    },
+    "scheduleNames": {
+      "fixed": "FIXED · constant",
+      "day_night": "D&N · day and night"
+    },
+    "description": "Filter controls · Filter power, schedule, feeding"
+  },
+  "cs": {
+    "flow": "Proudění",
+    "dayNight": "Den a noc",
+    "feed": "Krmení",
+    "timers": "Časovače",
+    "timer": "Časovač",
+    "schedule": "Rozvrh",
+    "dayPower": "Denní výkon",
+    "nightPower": "Noční výkon",
+    "dayMax": "Denní maximum",
+    "nightMax": "Noční maximum",
+    "turnOn": "Zapnout",
+    "turnOff": "Vypnout",
+    "on": "Zap.",
+    "off": "Vyp.",
+    "panel": "Ovládání filtru",
+    "controls": "Ovládání",
+    "close": "Zavřít",
+    "current": "Aktuální nastavení",
+    "stopTitle": "Vypnout filtraci?",
+    "stopWarning": "Filtr zůstane vypnutý, dokud ho znovu nezapneš.",
+    "ack": "Chci zastavit filtraci",
+    "stop": "Vypnout filtraci",
+    "cancel": "Zrušit",
+    "save": "Uložit",
+    "filter": "Filtr AquaEL UltraMax BT",
+    "power": "Výkon filtrace",
+    "day": "Den",
+    "night": "Noc",
+    "change": "Přechod",
+    "params": "Parametry proudění",
+    "edit": "Upravit",
+    "slider": "posuvník",
+    "range": "Rozsah",
+    "unchanged": "zůstává",
+    "saved": "Uloženo",
+    "from": "od",
+    "savedTime": "Uložený čas",
+    "pumpOn": "Filtrace zapnutá",
+    "pumpOff": "Filtrace vypnutá",
+    "unknown": "Neznámý stav",
+    "unknownFlow": "Neznámé proudění",
+    "enabled": "Zapnuto",
+    "disabled": "Vypnuto",
+    "unknownFeed": "Neznámé",
+    "timerOn": "Zapnutý",
+    "timerOff": "Vypnutý",
+    "timerUnknown": "Neznámý",
+    "count": "Aktivní",
+    "minOnly": "Minimum lze měnit při pulzním proudění.",
+    "maxOnly": "Výkon lze měnit při konstantním nebo pulzním proudění.",
+    "periodOnly": "Periodu lze měnit při pulzním nebo přerušovaném proudění.",
+    "whole": "Zadej celé číslo v rozsahu",
+    "value": "Zadej hodnotu v rozsahu",
+    "minError": "Minimum nesmí překročit maximum.",
+    "timeError": "Vyber platný čas.",
+    "choose": "Vyber možnost.",
+    "limitsError": "Před změnou režimu zkontroluj meze výkonu.",
+    "offline": "Ovládání není dostupné. Zkontroluj připojení a dostupnost entit v HA.",
+    "localTime": "Režim D&N používá místní čas filtru.",
+    "feedSeparate": "Režim krmení a časovače se nastavují zvlášť.",
+    "timerTip": "Změnou času se časovač nezapne.",
+    "feedTip": "Zapnutí povolí režim krmení. Okamžité spuštění krmení není ověřeno.",
+    "fixedTip": "FIXED udržuje stálý výkon. D&N střídá denní a noční výkon.",
+    "separate": "Čas a zapnutí časovače se ukládají zvlášť.",
+    "stale": "Stav se změnil nebo se přerušilo spojení. Otevři nastavení znovu.",
+    "checking": "Ověřuji…",
+    "waiting": "Čekám na načtení nastavení z filtru.",
+    "verified": "Ověřeno",
+    "failed": "Změnu se nepodařilo ověřit. Před dalším pokusem zkontroluj stav filtru.",
+    "rejected": "Příkaz nebyl potvrzen. Zkontroluj stav filtru a povolení ovládání v HA.",
+    "missing": "Údaje filtru nejsou dostupné. Zkontroluj připojení Bluetooth a entity.",
+    "prefixTip": "Vyber filtr pomocí položky prefix v konfiguraci karty.",
+    "partial": "Některé údaje nejsou dostupné. Chybějící hodnoty označuje pomlčka.",
+    "constantNote": "Při konstantním proudění se uložená minima a perioda nepoužívají.",
+    "pulseNote": "Ukazatele zobrazují maxima pulzního proudění.",
+    "note": "Hodnoty ukazují nastavený výkon filtru.",
+    "labels": {
+      "filtration": "Filtrace",
+      "feeding_enabled": "Režim krmení",
+      "timer_1": "Časovač 1",
+      "timer_2": "Časovač 2",
+      "timer_3": "Časovač 3",
+      "timer_4": "Časovač 4",
+      "sunrise_start": "Začátek dne",
+      "sunset_end": "Konec dne",
+      "time_1": "Čas krmení 1",
+      "time_2": "Čas krmení 2",
+      "time_3": "Čas krmení 3",
+      "time_4": "Čas krmení 4",
+      "day_max": "Denní výkon",
+      "day_min": "Denní minimum",
+      "night_max": "Noční výkon",
+      "night_min": "Noční minimum",
+      "wave_period": "Perioda vln",
+      "transition": "Délka přechodu",
+      "feeding_power": "Výkon při krmení",
+      "wave_mode": "Režim proudění",
+      "day_night": "Rozvrh"
+    },
+    "waveNames": {
+      "straight": "Konstantní proudění",
+      "square": "Pulzní proudění",
+      "sine": "Plynulé vlnění",
+      "dashed": "Přerušované proudění"
+    },
+    "scheduleNames": {
+      "fixed": "FIXED · stálý výkon",
+      "day_night": "D&N · den a noc"
+    },
+    "description": "Ovládání filtru · Výkon filtrace, rozvrh, krmení"
+  },
+  "de": {
+    "flow": "Strömung",
+    "dayNight": "Tag & Nacht",
+    "feed": "Fütterung",
+    "timers": "Timer",
+    "timer": "Timer",
+    "schedule": "Zeitplan",
+    "dayPower": "Tagesleistung",
+    "nightPower": "Nachtleistung",
+    "dayMax": "Tagesmaximum",
+    "nightMax": "Nachtmaximum",
+    "turnOn": "Einschalten",
+    "turnOff": "Ausschalten",
+    "on": "Ein",
+    "off": "Aus",
+    "panel": "Filtersteuerung",
+    "controls": "Steuerung",
+    "close": "Schließen",
+    "current": "Aktuelle Einstellung",
+    "stopTitle": "Filterung ausschalten?",
+    "stopWarning": "Der Filter bleibt aus, bis du ihn wieder einschaltest.",
+    "ack": "Ich möchte die Filterung stoppen",
+    "stop": "Filterung stoppen",
+    "cancel": "Abbrechen",
+    "save": "Speichern",
+    "filter": "AquaEL UltraMax BT Filter",
+    "power": "Filterleistung",
+    "day": "Tag",
+    "night": "Nacht",
+    "change": "Übergang",
+    "params": "Strömungsparameter",
+    "edit": "Bearbeiten",
+    "slider": "Schieberegler",
+    "range": "Bereich",
+    "unchanged": "bleibt",
+    "saved": "Gespeichert",
+    "from": "ab",
+    "savedTime": "Gespeicherte Zeit",
+    "pumpOn": "Filterung ein",
+    "pumpOff": "Filterung aus",
+    "unknown": "Status unbekannt",
+    "unknownFlow": "Strömung unbekannt",
+    "enabled": "Ein",
+    "disabled": "Aus",
+    "unknownFeed": "Unbekannt",
+    "timerOn": "Ein",
+    "timerOff": "Aus",
+    "timerUnknown": "Unbekannt",
+    "count": "Aktiv",
+    "minOnly": "Das Minimum ist bei pulsierender Strömung einstellbar.",
+    "maxOnly": "Die Leistung ist bei konstanter oder pulsierender Strömung einstellbar.",
+    "periodOnly": "Die Periode ist bei pulsierender Strömung und Intervallströmung einstellbar.",
+    "whole": "Gib eine ganze Zahl in diesem Bereich ein",
+    "value": "Gib einen Wert in diesem Bereich ein",
+    "minError": "Das Minimum darf das Maximum nicht überschreiten.",
+    "timeError": "Wähle eine gültige Uhrzeit.",
+    "choose": "Wähle eine Option.",
+    "limitsError": "Prüfe vor dem Moduswechsel die Leistungsgrenzen.",
+    "offline": "Steuerung nicht verfügbar. Prüfe Verbindung und Entitäten in HA.",
+    "localTime": "D&N verwendet die Ortszeit des Filters.",
+    "feedSeparate": "Fütterungsmodus und Timer werden getrennt eingestellt.",
+    "timerTip": "Eine Zeitänderung aktiviert den Timer nicht.",
+    "feedTip": "Dies aktiviert den Fütterungsmodus. Ein sofortiger Start der Fütterung ist nicht bestätigt.",
+    "fixedTip": "FIXED hält die Leistung konstant. D&N wechselt zwischen Tages- und Nachtleistung.",
+    "separate": "Zeit und Aktivierung des Timers werden getrennt gespeichert.",
+    "stale": "Status geändert oder Verbindung unterbrochen. Öffne die Einstellung erneut.",
+    "checking": "Prüfung läuft…",
+    "waiting": "Warte auf die Rückmeldung des Filters.",
+    "verified": "Bestätigt",
+    "failed": "Änderung nicht bestätigt. Prüfe vor dem nächsten Versuch den Filterstatus.",
+    "rejected": "Befehl nicht bestätigt. Prüfe Filterstatus und Berechtigungen in HA.",
+    "missing": "Filterdaten nicht verfügbar. Prüfe Bluetooth-Verbindung und Entitäten.",
+    "prefixTip": "Wähle den Filter über die Option prefix in der Kartenkonfiguration.",
+    "partial": "Ein Strich kennzeichnet nicht verfügbare Werte.",
+    "constantNote": "Bei konstanter Strömung bleiben Minima und Periode gespeichert, aber inaktiv.",
+    "pulseNote": "Die Anzeigen zeigen die Höchstwerte der pulsierenden Strömung.",
+    "note": "Die Werte zeigen die eingestellte Filterleistung.",
+    "labels": {
+      "filtration": "Filterung",
+      "feeding_enabled": "Fütterungsmodus",
+      "timer_1": "Timer 1",
+      "timer_2": "Timer 2",
+      "timer_3": "Timer 3",
+      "timer_4": "Timer 4",
+      "sunrise_start": "Tagesbeginn",
+      "sunset_end": "Tagesende",
+      "time_1": "Fütterungszeit 1",
+      "time_2": "Fütterungszeit 2",
+      "time_3": "Fütterungszeit 3",
+      "time_4": "Fütterungszeit 4",
+      "day_max": "Tagesleistung",
+      "day_min": "Tagesminimum",
+      "night_max": "Nachtleistung",
+      "night_min": "Nachtminimum",
+      "wave_period": "Wellenperiode",
+      "transition": "Übergangsdauer",
+      "feeding_power": "Leistung beim Füttern",
+      "wave_mode": "Strömungsmodus",
+      "day_night": "Zeitplan"
+    },
+    "waveNames": {
+      "straight": "Konstante Strömung",
+      "square": "Pulsierende Strömung",
+      "sine": "Sanfte Wellen",
+      "dashed": "Intervallströmung"
+    },
+    "scheduleNames": {
+      "fixed": "FIXED · konstante Leistung",
+      "day_night": "D&N · Tag und Nacht"
+    },
+    "description": "Filtersteuerung · Filterleistung, zeitplan, fütterung"
+  },
+  "fr": {
+    "flow": "Circulation",
+    "dayNight": "Jour et nuit",
+    "feed": "Nourrissage",
+    "timers": "Minuteries",
+    "timer": "Minuterie",
+    "schedule": "Programme",
+    "dayPower": "Puissance de jour",
+    "nightPower": "Puissance de nuit",
+    "dayMax": "Maximum de jour",
+    "nightMax": "Maximum de nuit",
+    "turnOn": "Activer",
+    "turnOff": "Désactiver",
+    "on": "Activé",
+    "off": "Désactivé",
+    "panel": "Commande du filtre",
+    "controls": "Commandes",
+    "close": "Fermer",
+    "current": "Réglage actuel",
+    "stopTitle": "Arrêter la filtration ?",
+    "stopWarning": "Le filtre restera arrêté jusqu’à sa remise en marche.",
+    "ack": "Je souhaite arrêter la filtration",
+    "stop": "Arrêter la filtration",
+    "cancel": "Annuler",
+    "save": "Enregistrer",
+    "filter": "Filtre AquaEL UltraMax BT",
+    "power": "Puissance du filtre",
+    "day": "Jour",
+    "night": "Nuit",
+    "change": "Transition",
+    "params": "Réglages du flux",
+    "edit": "Modifier",
+    "slider": "curseur",
+    "range": "Plage",
+    "unchanged": "reste à",
+    "saved": "Enregistré",
+    "from": "dès",
+    "savedTime": "Heure enregistrée",
+    "pumpOn": "Filtration active",
+    "pumpOff": "Filtration arrêtée",
+    "unknown": "État inconnu",
+    "unknownFlow": "Flux inconnu",
+    "enabled": "Activé",
+    "disabled": "Désactivé",
+    "unknownFeed": "Inconnu",
+    "timerOn": "Active",
+    "timerOff": "Inactive",
+    "timerUnknown": "Inconnue",
+    "count": "Actives",
+    "minOnly": "Le minimum se règle en flux pulsé.",
+    "maxOnly": "La puissance se règle en flux constant ou pulsé.",
+    "periodOnly": "La période se règle en flux pulsé ou intermittent.",
+    "whole": "Saisissez un entier dans la plage",
+    "value": "Saisissez une valeur dans la plage",
+    "minError": "Le minimum ne peut pas dépasser le maximum.",
+    "timeError": "Sélectionnez une heure valide.",
+    "choose": "Sélectionnez une option.",
+    "limitsError": "Vérifiez les limites de puissance avant de changer de mode.",
+    "offline": "Commandes indisponibles. Vérifiez la connexion et les entités dans HA.",
+    "localTime": "Le mode D&N utilise l’heure locale du filtre.",
+    "feedSeparate": "Le mode nourrissage et les minuteries se règlent séparément.",
+    "timerTip": "Modifier l’heure n’active pas la minuterie.",
+    "feedTip": "Cette option active le mode nourrissage. Le démarrage immédiat du nourrissage n’a pas été vérifié.",
+    "fixedTip": "FIXED maintient une puissance constante. D&N alterne les puissances de jour et de nuit.",
+    "separate": "L’heure et l’activation de la minuterie s’enregistrent séparément.",
+    "stale": "L’état a changé ou la connexion a été perdue. Rouvrez ce réglage.",
+    "checking": "Vérification…",
+    "waiting": "En attente des réglages renvoyés par le filtre.",
+    "verified": "Vérifié",
+    "failed": "Modification non confirmée. Vérifiez l’état du filtre avant de réessayer.",
+    "rejected": "Commande non confirmée. Vérifiez le filtre et les droits de commande dans HA.",
+    "missing": "Données du filtre indisponibles. Vérifiez le Bluetooth et les entités.",
+    "prefixTip": "Choisissez le filtre avec le paramètre prefix dans la configuration de la carte.",
+    "partial": "Un tiret indique les valeurs indisponibles.",
+    "constantNote": "En flux constant, les minimums et la période enregistrés ne sont pas utilisés.",
+    "pulseNote": "Les indicateurs affichent les maximums du flux pulsé.",
+    "note": "Les valeurs correspondent à la puissance réglée du filtre.",
+    "labels": {
+      "filtration": "Filtration",
+      "feeding_enabled": "Mode nourrissage",
+      "timer_1": "Minuterie 1",
+      "timer_2": "Minuterie 2",
+      "timer_3": "Minuterie 3",
+      "timer_4": "Minuterie 4",
+      "sunrise_start": "Début du jour",
+      "sunset_end": "Fin du jour",
+      "time_1": "Heure de nourrissage 1",
+      "time_2": "Heure de nourrissage 2",
+      "time_3": "Heure de nourrissage 3",
+      "time_4": "Heure de nourrissage 4",
+      "day_max": "Puissance de jour",
+      "day_min": "Minimum de jour",
+      "night_max": "Puissance de nuit",
+      "night_min": "Minimum de nuit",
+      "wave_period": "Période des vagues",
+      "transition": "Durée de transition",
+      "feeding_power": "Puissance au nourrissage",
+      "wave_mode": "Mode de circulation",
+      "day_night": "Programme"
+    },
+    "waveNames": {
+      "straight": "Flux constant",
+      "square": "Flux pulsé",
+      "sine": "Ondulation douce",
+      "dashed": "Flux intermittent"
+    },
+    "scheduleNames": {
+      "fixed": "FIXED · puissance constante",
+      "day_night": "D&N · jour et nuit"
+    },
+    "description": "Commande du filtre · Puissance du filtre, programme, nourrissage"
+  },
+  "pl": {
+    "flow": "Przepływ",
+    "dayNight": "Dzień i noc",
+    "feed": "Karmienie",
+    "timers": "Programatory",
+    "timer": "Programator",
+    "schedule": "Harmonogram",
+    "dayPower": "Moc dzienna",
+    "nightPower": "Moc nocna",
+    "dayMax": "Maksimum dzienne",
+    "nightMax": "Maksimum nocne",
+    "turnOn": "Włącz",
+    "turnOff": "Wyłącz",
+    "on": "Wł.",
+    "off": "Wył.",
+    "panel": "Sterowanie filtrem",
+    "controls": "Sterowanie",
+    "close": "Zamknij",
+    "current": "Bieżące ustawienie",
+    "stopTitle": "Wyłączyć filtrację?",
+    "stopWarning": "Filtr pozostanie wyłączony do ponownego włączenia.",
+    "ack": "Chcę zatrzymać filtrację",
+    "stop": "Wyłącz filtrację",
+    "cancel": "Anuluj",
+    "save": "Zapisz",
+    "filter": "Filtr AquaEL UltraMax BT",
+    "power": "Moc filtra",
+    "day": "Dzień",
+    "night": "Noc",
+    "change": "Przejście",
+    "params": "Parametry przepływu",
+    "edit": "Edytuj",
+    "slider": "suwak",
+    "range": "Zakres",
+    "unchanged": "pozostaje na poziomie",
+    "saved": "Zapisano",
+    "from": "od",
+    "savedTime": "Zapisana godzina",
+    "pumpOn": "Filtracja włączona",
+    "pumpOff": "Filtracja wyłączona",
+    "unknown": "Stan nieznany",
+    "unknownFlow": "Nieznany przepływ",
+    "enabled": "Włączone",
+    "disabled": "Wyłączone",
+    "unknownFeed": "Nieznane",
+    "timerOn": "Włączony",
+    "timerOff": "Wyłączony",
+    "timerUnknown": "Nieznany",
+    "count": "Aktywne",
+    "minOnly": "Minimum można zmienić przy przepływie pulsacyjnym.",
+    "maxOnly": "Moc można zmienić przy przepływie stałym lub pulsacyjnym.",
+    "periodOnly": "Okres można zmienić przy przepływie pulsacyjnym lub przerywanym.",
+    "whole": "Podaj liczbę całkowitą z zakresu",
+    "value": "Podaj wartość z zakresu",
+    "minError": "Minimum nie może przekraczać maksimum.",
+    "timeError": "Wybierz prawidłową godzinę.",
+    "choose": "Wybierz opcję.",
+    "limitsError": "Przed zmianą trybu sprawdź limity mocy.",
+    "offline": "Sterowanie niedostępne. Sprawdź połączenie i dostępność encji w HA.",
+    "localTime": "Tryb D&N korzysta z czasu lokalnego filtra.",
+    "feedSeparate": "Tryb karmienia i programatory ustawia się osobno.",
+    "timerTip": "Zmiana godziny nie włącza programatora.",
+    "feedTip": "Ta opcja włącza tryb karmienia. Nie potwierdzono, czy karmienie rozpoczyna się od razu.",
+    "fixedTip": "FIXED utrzymuje stałą moc. D&N przełącza między mocą dzienną a nocną.",
+    "separate": "Godzinę i włączenie programatora zapisuje się osobno.",
+    "stale": "Stan się zmienił lub połączenie zostało przerwane. Otwórz ustawienie ponownie.",
+    "checking": "Sprawdzanie…",
+    "waiting": "Oczekiwanie na odczyt ustawień z filtra.",
+    "verified": "Potwierdzono",
+    "failed": "Nie potwierdzono zmiany. Przed kolejną próbą sprawdź stan filtra.",
+    "rejected": "Nie potwierdzono polecenia. Sprawdź filtr i uprawnienia do sterowania w HA.",
+    "missing": "Dane filtra są niedostępne. Sprawdź połączenie Bluetooth i encje.",
+    "prefixTip": "Wybierz filtr za pomocą opcji prefix w konfiguracji karty.",
+    "partial": "Kreska oznacza niedostępne wartości.",
+    "constantNote": "Przy stałym przepływie zapisane minima i okres nie są używane.",
+    "pulseNote": "Wskaźniki pokazują maksima przepływu pulsacyjnego.",
+    "note": "Wartości pokazują ustawioną moc filtra.",
+    "labels": {
+      "filtration": "Filtracja",
+      "feeding_enabled": "Tryb karmienia",
+      "timer_1": "Programator 1",
+      "timer_2": "Programator 2",
+      "timer_3": "Programator 3",
+      "timer_4": "Programator 4",
+      "sunrise_start": "Początek dnia",
+      "sunset_end": "Koniec dnia",
+      "time_1": "Godzina karmienia 1",
+      "time_2": "Godzina karmienia 2",
+      "time_3": "Godzina karmienia 3",
+      "time_4": "Godzina karmienia 4",
+      "day_max": "Moc dzienna",
+      "day_min": "Minimum dzienne",
+      "night_max": "Moc nocna",
+      "night_min": "Minimum nocne",
+      "wave_period": "Okres fali",
+      "transition": "Czas przejścia",
+      "feeding_power": "Moc podczas karmienia",
+      "wave_mode": "Tryb przepływu",
+      "day_night": "Harmonogram"
+    },
+    "waveNames": {
+      "straight": "Stały przepływ",
+      "square": "Przepływ pulsacyjny",
+      "sine": "Łagodne falowanie",
+      "dashed": "Przepływ przerywany"
+    },
+    "scheduleNames": {
+      "fixed": "FIXED · stała moc",
+      "day_night": "D&N · dzień i noc"
+    },
+    "description": "Sterowanie filtrem · Moc filtra, harmonogram, karmienie"
+  },
+  "hu": {
+    "flow": "Áramlás",
+    "dayNight": "Nappal és éjjel",
+    "feed": "Etetés",
+    "timers": "Időzítők",
+    "timer": "Időzítő",
+    "schedule": "Ütemezés",
+    "dayPower": "Nappali teljesítmény",
+    "nightPower": "Éjszakai teljesítmény",
+    "dayMax": "Nappali maximum",
+    "nightMax": "Éjszakai maximum",
+    "turnOn": "Bekapcsolás",
+    "turnOff": "Kikapcsolás",
+    "on": "Be",
+    "off": "Ki",
+    "panel": "Szűrővezérlés",
+    "controls": "Vezérlés",
+    "close": "Bezárás",
+    "current": "Jelenlegi beállítás",
+    "stopTitle": "Leállítod a szűrést?",
+    "stopWarning": "A szűrő kikapcsolva marad, amíg újra be nem kapcsolod.",
+    "ack": "Le szeretném állítani a szűrést",
+    "stop": "Szűrés leállítása",
+    "cancel": "Mégse",
+    "save": "Mentés",
+    "filter": "AquaEL UltraMax BT szűrő",
+    "power": "Szűrőteljesítmény",
+    "day": "Nappal",
+    "night": "Éjjel",
+    "change": "Átmenet",
+    "params": "Áramlási beállítások",
+    "edit": "Szerkesztés",
+    "slider": "csúszka",
+    "range": "Tartomány",
+    "unchanged": "változatlan",
+    "saved": "Mentve",
+    "from": "Kezdés",
+    "savedTime": "Mentett időpont",
+    "pumpOn": "Szűrés bekapcsolva",
+    "pumpOff": "Szűrés kikapcsolva",
+    "unknown": "Ismeretlen állapot",
+    "unknownFlow": "Ismeretlen áramlás",
+    "enabled": "Aktív",
+    "disabled": "Inaktív",
+    "unknownFeed": "Ismeretlen",
+    "timerOn": "Aktív",
+    "timerOff": "Inaktív",
+    "timerUnknown": "Ismeretlen",
+    "count": "Aktív",
+    "minOnly": "A minimum pulzáló áramlásnál állítható.",
+    "maxOnly": "A teljesítmény állandó vagy pulzáló áramlásnál állítható.",
+    "periodOnly": "A periódus pulzáló vagy szakaszos áramlásnál állítható.",
+    "whole": "Adj meg egész számot ebben a tartományban",
+    "value": "Adj meg értéket ebben a tartományban",
+    "minError": "A minimum nem lehet nagyobb a maximumnál.",
+    "timeError": "Válassz érvényes időpontot.",
+    "choose": "Válassz egy lehetőséget.",
+    "limitsError": "Módváltás előtt ellenőrizd a teljesítményhatárokat.",
+    "offline": "A vezérlés nem érhető el. Ellenőrizd a kapcsolatot és az entitásokat a HA-ban.",
+    "localTime": "A D&N mód a szűrő helyi idejét használja.",
+    "feedSeparate": "Az etetési mód és az időzítők külön állíthatók be.",
+    "timerTip": "Az időpont módosítása nem kapcsolja be az időzítőt.",
+    "feedTip": "Ez engedélyezi az etetési módot. Az etetés azonnali indulása nincs igazolva.",
+    "fixedTip": "A FIXED állandó teljesítményt tart. A D&N vált a nappali és az éjszakai teljesítmény között.",
+    "separate": "Az időpontot és az időzítő bekapcsolását külön kell menteni.",
+    "stale": "Az állapot megváltozott vagy a kapcsolat megszakadt. Nyisd meg újra a beállítást.",
+    "checking": "Ellenőrzés…",
+    "waiting": "Várakozás a szűrő beállításainak visszaolvasására.",
+    "verified": "Ellenőrizve",
+    "failed": "A módosítást nem sikerült ellenőrizni. Újabb próbálkozás előtt ellenőrizd a szűrő állapotát.",
+    "rejected": "A parancs nincs visszaigazolva. Ellenőrizd a szűrőt és a vezérlési jogosultságot a HA-ban.",
+    "missing": "A szűrő adatai nem érhetők el. Ellenőrizd a Bluetooth-kapcsolatot és az entitásokat.",
+    "prefixTip": "Válaszd ki a szűrőt a kártya prefix beállításával.",
+    "partial": "A nem elérhető értékeket gondolatjel jelöli.",
+    "constantNote": "Állandó áramlásnál a mentett minimumok és a periódus nem érvényesülnek.",
+    "pulseNote": "A kijelzők a pulzáló áramlás maximumait mutatják.",
+    "note": "Az értékek a szűrő beállított teljesítményét mutatják.",
+    "labels": {
+      "filtration": "Szűrés",
+      "feeding_enabled": "Etetési mód",
+      "timer_1": "Időzítő 1",
+      "timer_2": "Időzítő 2",
+      "timer_3": "Időzítő 3",
+      "timer_4": "Időzítő 4",
+      "sunrise_start": "Nappal kezdete",
+      "sunset_end": "Nappal vége",
+      "time_1": "Etetési idő 1",
+      "time_2": "Etetési idő 2",
+      "time_3": "Etetési idő 3",
+      "time_4": "Etetési idő 4",
+      "day_max": "Nappali teljesítmény",
+      "day_min": "Nappali minimum",
+      "night_max": "Éjszakai teljesítmény",
+      "night_min": "Éjszakai minimum",
+      "wave_period": "Hullámperiódus",
+      "transition": "Átmenet időtartama",
+      "feeding_power": "Etetési teljesítmény",
+      "wave_mode": "Áramlási mód",
+      "day_night": "Ütemezés"
+    },
+    "waveNames": {
+      "straight": "Állandó áramlás",
+      "square": "Pulzáló áramlás",
+      "sine": "Lágy hullámzás",
+      "dashed": "Szakaszos áramlás"
+    },
+    "scheduleNames": {
+      "fixed": "FIXED · állandó teljesítmény",
+      "day_night": "D&N · nappal és éjszaka"
+    },
+    "description": "Szűrővezérlés · Szűrőteljesítmény, ütemezés, etetés"
+  }
+};
+const suffixes = {
+  "sk": {
+    "filtration": "filtracia",
+    "feeding_enabled": "rezim_krmenia",
+    "timer_1": "casovac_krmenia_1",
+    "timer_2": "casovac_krmenia_2",
+    "timer_3": "casovac_krmenia_3",
+    "timer_4": "casovac_krmenia_4",
+    "sunrise_start": "zaciatok_dna",
+    "sunset_end": "koniec_dna",
+    "time_1": "cas_krmenia_1",
+    "time_2": "cas_krmenia_2",
+    "time_3": "cas_krmenia_3",
+    "time_4": "cas_krmenia_4",
+    "day_max": "denny_vykon_maximum",
+    "day_min": "denne_minimum",
+    "night_max": "nocny_vykon_maximum",
+    "night_min": "nocne_minimum",
+    "wave_period": "perioda_vln",
+    "transition": "dlzka_prechodu",
+    "feeding_power": "vykon_pri_krmeni",
+    "wave_mode": "rezim_prudenia",
+    "day_night": "denny_harmonogram"
+  },
+  "en": {
+    "filtration": "filtration",
+    "feeding_enabled": "feeding_mode",
+    "timer_1": "feeding_timer_1",
+    "timer_2": "feeding_timer_2",
+    "timer_3": "feeding_timer_3",
+    "timer_4": "feeding_timer_4",
+    "sunrise_start": "day_start",
+    "sunset_end": "day_end",
+    "time_1": "feeding_time_1",
+    "time_2": "feeding_time_2",
+    "time_3": "feeding_time_3",
+    "time_4": "feeding_time_4",
+    "day_max": "day_power_maximum",
+    "day_min": "day_minimum",
+    "night_max": "night_power_maximum",
+    "night_min": "night_minimum",
+    "wave_period": "wave_period",
+    "transition": "transition_duration",
+    "feeding_power": "feeding_power",
+    "wave_mode": "flow_pattern",
+    "day_night": "day_schedule"
+  },
+  "cs": {
+    "filtration": "filtrace",
+    "feeding_enabled": "rezim_krmeni",
+    "timer_1": "casovac_krmeni_1",
+    "timer_2": "casovac_krmeni_2",
+    "timer_3": "casovac_krmeni_3",
+    "timer_4": "casovac_krmeni_4",
+    "sunrise_start": "zacatek_dne",
+    "sunset_end": "konec_dne",
+    "time_1": "cas_krmeni_1",
+    "time_2": "cas_krmeni_2",
+    "time_3": "cas_krmeni_3",
+    "time_4": "cas_krmeni_4",
+    "day_max": "denni_vykon_maximum",
+    "day_min": "denni_minimum",
+    "night_max": "nocni_vykon_maximum",
+    "night_min": "nocni_minimum",
+    "wave_period": "perioda_vln",
+    "transition": "delka_prechodu",
+    "feeding_power": "vykon_pri_krmeni",
+    "wave_mode": "rezim_proudeni",
+    "day_night": "denni_rozvrh"
+  },
+  "de": {
+    "filtration": "filterung",
+    "feeding_enabled": "futterungsmodus",
+    "timer_1": "futterungstimer_1",
+    "timer_2": "futterungstimer_2",
+    "timer_3": "futterungstimer_3",
+    "timer_4": "futterungstimer_4",
+    "sunrise_start": "tagesbeginn",
+    "sunset_end": "tagesende",
+    "time_1": "futterungszeit_1",
+    "time_2": "futterungszeit_2",
+    "time_3": "futterungszeit_3",
+    "time_4": "futterungszeit_4",
+    "day_max": "tagesleistung_maximum",
+    "day_min": "tagesminimum",
+    "night_max": "nachtleistung_maximum",
+    "night_min": "nachtminimum",
+    "wave_period": "wellenperiode",
+    "transition": "ubergangsdauer",
+    "feeding_power": "leistung_beim_futtern",
+    "wave_mode": "stromungsmodus",
+    "day_night": "tagesplan"
+  },
+  "fr": {
+    "filtration": "filtration",
+    "feeding_enabled": "mode_nourrissage",
+    "timer_1": "minuterie_de_nourrissage_1",
+    "timer_2": "minuterie_de_nourrissage_2",
+    "timer_3": "minuterie_de_nourrissage_3",
+    "timer_4": "minuterie_de_nourrissage_4",
+    "sunrise_start": "debut_du_jour",
+    "sunset_end": "fin_du_jour",
+    "time_1": "heure_de_nourrissage_1",
+    "time_2": "heure_de_nourrissage_2",
+    "time_3": "heure_de_nourrissage_3",
+    "time_4": "heure_de_nourrissage_4",
+    "day_max": "puissance_de_jour_maximum",
+    "day_min": "minimum_de_jour",
+    "night_max": "puissance_de_nuit_maximum",
+    "night_min": "minimum_de_nuit",
+    "wave_period": "periode_des_vagues",
+    "transition": "duree_de_transition",
+    "feeding_power": "puissance_au_nourrissage",
+    "wave_mode": "mode_de_circulation",
+    "day_night": "programme_journalier"
+  },
+  "pl": {
+    "filtration": "filtracja",
+    "feeding_enabled": "tryb_karmienia",
+    "timer_1": "programator_karmienia_1",
+    "timer_2": "programator_karmienia_2",
+    "timer_3": "programator_karmienia_3",
+    "timer_4": "programator_karmienia_4",
+    "sunrise_start": "poczatek_dnia",
+    "sunset_end": "koniec_dnia",
+    "time_1": "godzina_karmienia_1",
+    "time_2": "godzina_karmienia_2",
+    "time_3": "godzina_karmienia_3",
+    "time_4": "godzina_karmienia_4",
+    "day_max": "moc_dzienna_maksimum",
+    "day_min": "minimum_dzienne",
+    "night_max": "moc_nocna_maksimum",
+    "night_min": "minimum_nocne",
+    "wave_period": "okres_fali",
+    "transition": "czas_przejscia",
+    "feeding_power": "moc_podczas_karmienia",
+    "wave_mode": "tryb_przeplywu",
+    "day_night": "harmonogram_dobowy"
+  },
+  "hu": {
+    "filtration": "szures",
+    "feeding_enabled": "etetesi_mod",
+    "timer_1": "etetesi_idozito_1",
+    "timer_2": "etetesi_idozito_2",
+    "timer_3": "etetesi_idozito_3",
+    "timer_4": "etetesi_idozito_4",
+    "sunrise_start": "nappal_kezdete",
+    "sunset_end": "nappal_vege",
+    "time_1": "etetesi_ido_1",
+    "time_2": "etetesi_ido_2",
+    "time_3": "etetesi_ido_3",
+    "time_4": "etetesi_ido_4",
+    "day_max": "nappali_teljesitmeny_maximum",
+    "day_min": "nappali_minimum",
+    "night_max": "ejszakai_teljesitmeny_maximum",
+    "night_min": "ejszakai_minimum",
+    "wave_period": "hullamperiodus",
+    "transition": "atmenet_idotartama",
+    "feeding_power": "etetesi_teljesitmeny",
+    "wave_mode": "aramlasi_mod",
+    "day_night": "napi_utemezes"
+  }
+};
+function languageFor(value){
+  const code=String(value||'sk').toLowerCase().split(/[-_]/)[0];
+  return Object.hasOwn(dictionaries,code)?code:'en';
+}
+function localize(language){
+  const t=dictionaries[language];
+  const {labels,waveNames,scheduleNames}=t;
+  const textFormat=new Intl.NumberFormat(language,{maximumFractionDigits:2});
+  const pretty=v=>n(v)==null?'—':textFormat.format(n(v));
+const groups=[
+  [t.flow, ["filtration","wave_mode","day_max","day_min","night_max","night_min","wave_period"]],
+  [t.dayNight,["day_night","sunrise_start","sunset_end","transition"]],
+  [t.feed,["feeding_enabled","feeding_power"]],
+  [t.timers,[1,2,3,4].flatMap(i=>["timer_"+i,"time_"+i])]
+];
+const switches={on:t.turnOn,off:t.turnOff};
+const choices=k=>k==='wave_mode'?waveNames:k==='day_night'?scheduleNames:switches;
+function formatSetting(k,v){
+  if(v==null)return '—';
+  if(domain(k)==='number')return pretty(v)+' '+limits(k)[3];
+  if(domain(k)==='time')return hm(v);
+  if(domain(k)==='switch')return v==='on'?t.on:v==='off'?t.off:'—';
+  return Object.hasOwn(choices(k),v)?choices(k)[v]:'—';
+}
+function restriction(k,v){
+  if(k.endsWith('_min') && v.wave_mode!=='square')return t.minOnly;
+  if(k.endsWith('_max') && !['square','straight'].includes(v.wave_mode))return t.maxOnly;
+  if(k==='wave_period' && !['square','dashed'].includes(v.wave_mode))return t.periodOnly;
+  return '';
+}
+function validate(k,x,v){
+  const block=restriction(k,v);
+  if(block)return block;
+  if(domain(k)==='number'){
+    const [lo,hi,step,u]=limits(k);
+    if(n(x)===null||x<lo||x>hi||Math.abs(x/step-Math.round(x/step))>1e-6)
+      return (step===1?t.whole:t.value)+' '+lo+' – '+hi+' '+u+'.';
+    if(v.wave_mode==='square' && ((k.endsWith('_min')&&+x>+v[k.replace('_min','_max')])||
+       (k.endsWith('_max')&&+x<+v[k.replace('_max','_min')])))return t.minError;
+  }else if(domain(k)==='time'){
+    if(hm(x)==='—')return t.timeError;
+  }else if(!Object.hasOwn(choices(k),x))return t.choose;
+  if(k==='wave_mode'&&x==='square'&&(+v.day_min>+v.day_max||+v.night_min>+v.night_max))
+    return t.limitsError;
+  return '';
+}
+const dialogMarkup=`
+<dialog lang="${language}" aria-labelledby="heading" id="panel">
+  <div class="top">
+    <div><div class="eyebrow">AQUAEL · ULTRAMAX BT</div><h2 id="heading">${t.panel}</h2></div>
+    <button class="close" id="close" aria-label="${t.close}">×</button>
+  </div>
+  <div class="drawer">
+    <div id="browse">
+      <div id="tabs">${groups.map(([label],i)=>'<button data-group="'+i+'">'+label+'</button>').join('')}</div>
+      <div id="entries"></div>
+      <div id="help"></div>
+    </div>
+    <div id="edit" hidden>
+      <div class="current">${t.current} <b id="original"></b></div>
+      <div id="fields"></div>
+      <div class="tip" id="tip"></div>
+      <div id="caution" hidden>
+        <strong>${t.stopTitle}</strong>
+        <div>${t.stopWarning}</div>
+        <label><input id="ack" type="checkbox"> ${t.ack}</label>
+      </div>
+      <div id="validation" role="status"></div>
+      <div class="actions"><button id="back">${t.cancel}</button><button id="save" disabled>${t.save}</button></div>
+    </div>
+    <div id="feedback" aria-live="polite" role="status"></div>
+  </div>
+</dialog>`;
+
+const controlButton='<svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 7h3m6 0h9M3 17h9m6 0h3"/><circle cx="9" cy="7" r="3"/><circle cx="15" cy="17" r="3"/></svg>' + t.controls;
+const markup=`
+<ha-card lang="${language}">
+  <div class="shell">
+    <header>
+      ${lines()}
+      <div class="portrait"><div class="disc"><img alt="${t.filter}" /></div></div>
+      <div class="identity">
+        <div class="brand">AQUAEL <i></i>${icon('bt')}<span>Bluetooth</span></div>
+        <h1>UltraMax BT <b>2000</b></h1>
+        <div class="summary"><span class="status" id="filter"><i></i><span id="pump"></span></span><span class="pattern">${icon('flow')}<span id="mode"></span></span></div>
+      </div>
+      <button class="controls" aria-haspopup="dialog">${controlButton}</button>
+    </header>
+    <div role="status" id="warning" hidden></div>
+    <button class="controls mobile" aria-haspopup="dialog">${controlButton}</button>
+    <main>
+      <section class="performance">
+        <div class="row"><h2>${t.power}</h2><span class="chip" id="schedule"></span></div>
+        <div class="dials">${meter('day',t.day,'sun')}${meter('night',t.night,'moon')}</div>
+        <div class="sunline" id="timeline">
+          <div class="ribbon"><div id="daypart"></div></div>
+          <div class="scale"><span>00</span><span>06</span><span>12</span><span>18</span><span>24</span></div>
+        </div>
+        <div class="row transition">${icon('shift')}<span>${t.change}</span><b id="transition"></b></div>
+      </section>
+      <section class="feed">
+        <div class="row"><h2>${icon('fish')} ${t.feed}</h2><span class="status" id="feed"><i></i><span id="feeding"></span></span></div>
+        <div class="row power"><span>${labels.feeding_power}</span><b><span id="feeding_power"></span> %</b></div>
+        <div class="bar"><div id="fill"></div></div>
+        <div class="row timers"><span>${t.timers}</span><span id="count"></span></div>
+        <div class="list">${[1,2,3,4].map(i=>`<div class="row timer" id="timer_${i}"><span class="num">${i}</span><b id="time_${i}"></b><span class="state" id="flag_${i}"></span></div>`).join('')}</div>
+      </section>
+    </main>
+    <details>
+      <summary>${icon('flow')}${t.params}<span class="expand">${icon('arrow')}</span></summary>
+      <div class="extra">
+        <div>${labels.day_min}<b id="day_min"></b></div>
+        <div>${labels.night_min}<b id="night_min"></b></div>
+        <div>${labels.wave_period}<b id="wave_period"></b></div>
+      </div>
+      <p id="note"></p>
+    </details>
+  </div>
+</ha-card>${dialogMarkup}`;
+  return {t,markup,groups,labels,waveNames,pretty,choices,formatSetting,restriction,validate};
+}
+const styles=`
+:host{font:500 15px/1.35 var(--ha-font-family-body,system-ui,sans-serif);display:block;color-scheme:dark;--aqua:#63e8d1;--ink:#f4f9ff;--dim:#afc4d6;--line:#c4e7ff1c;--track:#294358}
+*{box-sizing:border-box}
+ha-card{display:block;margin:clamp(8px,2.4vw,36px) auto;width:min(864px,calc(100% - 24px));max-width:100%;background:#0b1c2d;color:var(--ink);border:1px solid #b2e7ff36;border-radius:26px;box-shadow:0 12px 40px #0004;overflow:hidden;font:500 15px/1.35 var(--ha-font-family-body,system-ui,sans-serif);font-variant-numeric:tabular-nums;container-type:inline-size}
+:host([compact]) ha-card{width:100%;margin:0 auto}
+[hidden]{display:none!important}
+.shell{background:radial-gradient(ellipse at 30% 0%,#15354a 0%,transparent 66%),linear-gradient(112deg,#0f2437,#0b192a);overflow:hidden}
+.icon{width:1.22em;height:1.22em;flex:none;vertical-align:middle}
+header{position:relative;display:flex;gap:30px;align-items:center;padding:24px 36px;background:radial-gradient(ellipse at 0% 40%,#236f74 0%,transparent 49%),linear-gradient(112deg,#123d50,#10283c 59%,#103650);border-bottom:1px solid var(--line);isolation:isolate;overflow:hidden}
+.sea{position:absolute;width:100%;height:100%;inset:0;z-index:-1}
+.portrait{position:relative;flex:none;width:132px;height:132px;padding:5px;border-radius:50%;box-shadow:0 0 0 1px #b4fff785,0 0 0 9px #67ead915,0 0 48px #52ffdf39}
+.disc{display:grid;place-items:center;overflow:hidden;width:100%;height:100%;border-radius:50%;background:radial-gradient(circle at 54% 37%,white 8%,#d1fff6 49%,#6ac9c4 100%);box-shadow:inset 0 1px 5px white}
+img{display:block;width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply;filter:contrast(1.05);transform:scale(.97) rotate(4deg)}
+.brand,.summary,.pattern,.status,h2,summary,.transition,.row{display:flex;align-items:center}
+.brand{font-size:13px;font-weight:800;letter-spacing:3.2px;color:var(--aqua)}
+.brand i{width:1px;height:13px;background:#a9dce466;margin:0 12px 0 10px}
+.brand .icon{color:#93caff;width:16px;height:18px}
+.brand span{color:#c1d9ec;margin-left:4px;letter-spacing:.1px;font-weight:500;font-size:13px}
+h1,h2,p{margin:0;font:inherit}
+h1{font-size:clamp(27px,4.4cqw,38px);font-weight:730;letter-spacing:-.043em;line-height:1.18;margin:7px 0 16px}
+h1 b{color:#a7cddc;font-weight:400}
+.summary{gap:17px}
+.status{background:#5ff4b616;color:#7af4c9;font-weight:650;font-size:13px;gap:8px;line-height:1.45;border:1px solid #69f2cb35;border-radius:30px;padding:5px 11px;width:max-content;white-space:nowrap}
+.status i{width:7px;height:7px;border-radius:50%;background:currentColor;box-shadow:0 0 10px #66fec799}
+.status[data-state=no]{background:#ffbb5612;color:#ffcc87;border-color:#ffc87640}
+.status:not([data-state=yes]) i{box-shadow:none}
+.status[data-state=missing]{color:#e1c2bc;background:#e37b5512;border-color:#dca27742}
+.pattern{min-width:0;text-wrap:balance;color:#e1ebf3;font-size:14px;gap:8px}
+.pattern .icon,h2 .icon,summary>.icon{color:var(--aqua)}
+main{display:grid;grid-template-columns:1.23fr 1fr;padding:27px 0 25px}
+section{padding:0 32px;min-width:0}
+.feed{border-left:1px solid var(--line)}
+.row{justify-content:space-between}
+h2{font-size:20px;letter-spacing:-.03em;font-weight:680;gap:10px;line-height:32px}
+.chip{padding:4px 10px;color:#abdbfc;font-size:12px;letter-spacing:.05em;font-weight:700;background:#8fbfe916;border-radius:8px}
+.dials{display:flex;justify-content:space-evenly;gap:12px;margin:17px auto 21px}
+.meter{text-align:center;width:47%;max-width:172px;min-width:0}
+.day{--start:#ff9955;--end:#ffdc7f}
+.night{--start:#6489ff;--end:#79dcff}
+.dial{position:relative;container-type:inline-size}
+.dial>svg{display:block;width:100%}
+.reading{position:absolute;inset:auto 0 4%;text-align:center;line-height:1.05}
+.reading .icon{color:var(--end);width:15cqw;height:15cqw;margin-bottom:4cqw}
+.reading strong{font-size:18.3cqw;font-weight:690;letter-spacing:-.045em}
+.reading small{font-size:10cqw;color:var(--dim);margin-left:.13em}
+.label{font-size:16px;font-weight:650;color:var(--end);margin:2px 0 3px}
+.since{font-size:14px;color:#ccdaea}
+.ribbon,.bar{height:7px;border-radius:10px;position:relative;background:var(--track)}
+.ribbon{background:linear-gradient(90deg,#6a8ef8,#659ccf 45%,#6a8ef8)}
+#daypart{position:absolute;inset:0;background:linear-gradient(90deg,#ff9b55,#ffdc7f,#ff9b55)}
+#daypart:before,#daypart:after{content:'';position:absolute;top:-3px;height:13px;width:3px;border-radius:5px;background:#fff2cf;box-shadow:0 0 0 1px #15243f33}
+#daypart:before{left:-1px}#daypart:after{right:-1px}
+.scale{display:flex;justify-content:space-between;font-size:11.5px;color:var(--dim);margin-top:7px}
+.transition{font-size:14px;color:var(--dim);gap:8px;margin-top:16px}
+.transition .icon{color:#ffc480}
+.transition b{margin-left:auto;color:var(--ink);font-weight:600}
+.power{margin:20px 0 9px;color:#dfeaf6;font-size:14px}
+.power b{color:var(--aqua);font-size:18px}
+#fill{height:100%;border-radius:inherit;background:linear-gradient(90deg,#1fb6ad,#84f5d1)}
+.timers{margin:23px 0 6px;font-size:13px;color:var(--dim)}
+.list .row{gap:14px;height:44px}
+.list .row+.row{border-top:1px solid var(--line)}
+.timer .num{display:grid;place-items:center;width:24px;height:24px;border-radius:7px;background:#b9daef0e;color:#b9cddd;font-size:13px}
+.timer b{font-size:17px;font-weight:610;letter-spacing:.01em}
+.timer .state{margin-left:auto;font-size:13px;color:var(--dim)}
+.timer[data-state=yes] .num{color:var(--aqua);background:#42e8bf1c}
+.timer[data-state=yes] .state{color:var(--aqua)}
+details{border-top:1px solid var(--line);background:#010a181e}
+summary{cursor:pointer;list-style:none;padding:17px 32px;gap:10px;color:#d5e7f2;font-size:14px}
+summary::-webkit-details-marker{display:none}
+summary:focus-visible{outline:2px solid var(--aqua);outline-offset:-4px}
+summary:hover{background:#c9fff807}
+.expand{margin-left:auto;display:flex}
+details[open] .expand{transform:rotate(180deg)}
+.extra{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;color:var(--dim);font-size:13px;padding:2px 32px 16px}
+.extra b{display:block;font-size:17px;color:var(--ink);margin-top:5px}
+p{padding:0 32px 19px;color:var(--dim);font-size:13px}
+p:empty{display:none}
+#warning{background:#452e28;color:#ffe0c5;font-size:14px;padding:12px 22px}
+@container(max-width:750px){
+  section{padding:0 22px}
+  .portrait{width:112px;height:112px}
+  header{gap:24px;padding:24px}
+  h2{font-size:18px}
+  .status{font-size:12.5px;padding:4px 9px}
+}
+@container(max-width:630px){
+  main{grid-template-columns:1fr;padding:0}
+  header{padding:24px 20px;gap:18px}
+  .identity{min-width:0}
+  .brand,.brand span{font-size:11px}
+  .brand{letter-spacing:2px}
+  .brand i{margin:0 7px}
+  h1{font-size:clamp(19px,5.7cqw,28px);margin:6px 0 10px}
+  .summary{align-items:flex-start;flex-direction:column;gap:8px}
+  .pattern{font-size:13px;gap:7px}
+  .portrait{width:clamp(80px,25cqw,118px);height:clamp(80px,25cqw,118px);padding:4px}
+  .dials{margin:11px auto 16px}
+  section{padding:18px 22px}
+  .feed{border:0;border-top:1px solid var(--line);padding-bottom:12px}
+  .power,.timers{margin:12px 0 6px}
+  .transition{margin-top:12px}
+  .list{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+  .list .row{box-shadow:inset 0 0 0 1px var(--line);border-radius:12px;border:0!important;padding:10px 12px;height:auto;display:grid;grid-template-columns:24px 1fr;gap:1px 9px;background:#a0cef006}
+  .list .num{grid-row:span 2}
+  .timer b{font-size:16px}
+  .timer .state{margin:0;font-size:12px}
+  summary{padding:16px 21px}
+  .extra,p{padding-left:21px;padding-right:21px}
+  .extra{font-size:12px}
+  .extra b{font-size:15px}
+}
+@container(max-width:340px){
+  header{padding:18px 13px;gap:13px}
+  .portrait{width:70px;height:70px}
+  section{padding:14px}
+  .pattern{font-size:12px}
+  .list .row{padding:9px 5px;gap:2px 6px}
+  h2{font-size:17px}
+  .status{font-size:12px;white-space:normal;width:auto}
+  h1{font-size:18px}
+}
+@media(max-width:640px){ha-card{width:calc(100% - 16px);border-radius:20px}}
+button,input{font:inherit;color:inherit}
+button{border:1px solid #aecfe62e;background:#bcdcf609;border-radius:12px;cursor:pointer;min-height:44px;padding:8px 13px;font-weight:600;transition:background .15s}
+button:hover:not(:disabled),.shortcut:hover{background-color:#79dcd818}
+button:focus-visible,input:focus-visible,.shortcut:focus-visible{outline:2px solid var(--aqua);outline-offset:2px}
+button:disabled{opacity:.5;cursor:default}
+.identity{min-width:0}
+.summary{flex-wrap:wrap}
+.pattern,.extra,.actions button,#entries button,#tabs button,.top h2,.current{overflow-wrap:anywhere;hyphens:auto}
+.actions button,#entries button span,#entries b,.top h2,.current b{min-width:0}
+#tabs button{line-height:1.15}
+#entries svg,.power b,.row .chip{flex:none}
+.power,.row{gap:8px}
+.power b{white-space:nowrap}
+.controls{display:flex;align-items:center;justify-content:center;gap:8px;color:#c0fff3;background:#11595f;border:1px solid #7ae9d761;font-size:14px}
+header .controls{position:absolute;top:24px;right:26px}
+.controls.mobile{display:none}
+.shortcut{cursor:pointer;border-radius:12px}
+.status.shortcut{border-radius:24px}
+.pattern.shortcut:after,.timer:after{content:'';display:block;width:6px;height:6px;border:solid #a2c6d9;border-width:1.6px 1.6px 0 0;transform:rotate(45deg);margin-right:3px}
+.timer:after{margin-left:0}
+dialog{background:linear-gradient(145deg,#14364a,#0d2032 55%,#0a1a2c);color:var(--ink);border:1px solid #84d9e644;border-radius:22px;width:min(486px,calc(100vw - 24px));max-width:100%;margin:auto;padding:0;box-shadow:0 25px 95px #0008;max-height:90dvh;overflow:auto;overscroll-behavior:contain}
+dialog::backdrop{background:#010a17a6;backdrop-filter:blur(6px)}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:22px 23px 15px}
+.eyebrow{letter-spacing:2px;font-size:10px;font-weight:750;color:var(--aqua);margin-bottom:3px}
+.close{padding:0;flex:none;width:44px;border-radius:50%;font:400 25px/1 system-ui}
+.drawer{padding:0 23px 22px}
+#tabs,.choices{display:grid;grid-template-columns:repeat(2,1fr);gap:7px}
+#tabs{grid-template-columns:repeat(4,1fr);gap:3px;background:#0416278a;border-radius:12px;padding:4px;margin-bottom:9px}
+#tabs button{font-size:13px;border:0;background:transparent;color:var(--dim);padding:4px;min-height:39px;border-radius:9px}
+#tabs button[aria-pressed=true],.choices button[aria-pressed=true]{color:#a1fff1;background:#1a555c;box-shadow:inset 0 0 0 1px #65dcc35e}
+#entries button{display:flex;text-align:left;width:100%;align-items:center;gap:10px;padding:11px 6px;min-height:52px;font-weight:500;border:0;background:none;border-radius:0}
+#entries button+button{border-top:1px solid var(--line)}
+#entries button:hover:not(:disabled){background:#b3f4fc0d}
+#entries b{font-weight:600;text-align:right;margin-left:auto}
+#entries .highlight b,#feedback[data-kind=ok]{color:var(--aqua)}
+#entries svg{transform:rotate(-90deg);color:var(--dim);width:16px}
+#entries button:disabled svg{opacity:0}
+#help,.tip,.current{color:var(--dim);font-size:14px;line-height:1.5}
+#help:not(:empty),.tip:not(:empty){margin-top:14px}
+.current{display:flex;justify-content:space-between;gap:12px;padding:4px 0 18px}
+.current b{color:var(--ink);text-align:right}
+.choices button{min-height:50px;text-wrap:balance;overflow-wrap:anywhere}
+.inputs{display:flex;align-items:center;flex-wrap:wrap;justify-content:center;gap:12px}
+.inputs input:not([type=range]){min-width:0;width:150px;padding:10px;border:1px solid #8ccbe773;background:#041628a1;border-radius:12px;text-align:center;font-size:22px;color:#fff}
+.inputs input[type=time]{width:auto;min-width:135px}
+.inputs input[type=range]{width:100%;height:34px;margin:2px 0;accent-color:var(--aqua)}
+.inputs>span{font-size:20px}
+.actions{display:flex;margin-top:20px;gap:10px}
+.actions button{min-height:48px;flex:1}
+#save{background:var(--aqua);border:none;color:#082323;font-weight:720}
+#save.stop{color:white;background:#bf3540}
+#caution{padding:16px;background:#6c232661;border-radius:13px;margin-top:16px;color:#ffd9d6}
+#caution strong{display:block;color:white;margin-bottom:6px}
+#caution label{display:flex;align-items:center;gap:10px;min-height:44px;margin-top:10px;cursor:pointer}
+#ack{width:21px;height:21px;accent-color:#e24350}
+#validation,#feedback[data-kind=warn]{color:#ffcca7}
+#feedback:not(:empty),#validation:not(:empty){margin-top:16px;font-size:14px;overflow-wrap:anywhere}
+#feedback:not(:empty){background:#cee8ff0b;padding:12px;border-radius:12px}
+@container(max-width:750px){header .controls{top:12px;right:16px;min-height:40px}}
+@container(max-width:680px){header .controls{display:none}.controls.mobile{display:flex;width:calc(100% - 36px);margin:16px auto 0}.timer:after{display:none}}
+@media(max-width:460px){
+  .drawer{padding:0 15px 16px}.top{padding:16px}
+  #tabs{grid-template-columns:1fr 1fr}
+  #entries button{font-size:14px}
+  .choices button{font-size:14px;padding:8px}.actions button{font-size:14px;padding:8px}
+}
+`;
+// HA derives entity IDs from the installation language, independent of the user profile.
+function findPrefix(hass){
+  const found=new Set();
+  for(const id of Object.keys(hass?.states||{})){
+    if(!id.startsWith('switch.ultramax_bt_'))continue;
+    for(const dict of Object.values(suffixes)){
+      const end='_'+dict.filtration;
+      if(id.endsWith(end))found.add(id.slice(7,-end.length));
+    }
+  }
+  return found.size===1?[...found][0]:'';
+}
+function entityId(states,prefix,key){
+  const start=domain(key)+'.'+prefix+'_';
+  const matches=new Set();
+  for(const dict of Object.values(suffixes)){
+    const candidate=start+dict[key];
+    if(Object.hasOwn(states,candidate))matches.add(candidate);
+  }
+  return matches.size===1?[...matches][0]:'';
+}
+
+class UltraMax extends HTMLElement{
+  static getStubConfig(hass){return {prefix:findPrefix(hass)}}
+  constructor(){
+    super();
+    this.attachShadow({mode:'open'});
+  }
+  setLanguage(language){
+    this.el?.panel.close();
+    this.language=language;
+    this.ui=localize(language);
+    this.editing=null;
+    this._last=null;
+    const root=this.shadowRoot, {markup}=this.ui;
+    root.innerHTML='<style>'+styles+'</style>'+markup;
+    const image=root.querySelector("img");
+    image.onerror=()=>{image.onerror=null;image.src=PHOTO;};
+    image.src=this.image || PHOTO;
+    this.el=Object.fromEntries(Array.from(root.querySelectorAll('[id]')).map(e=>[e.id,e]));
+    this.initControls();
+  }
+  initControls(){
+    const {t,labels}=this.ui;
+    const el=this.el,root=this.shadowRoot;
+    this.group=0;
+    this.busy=false;
+    const link=(node,key)=>{
+      node.classList.add('shortcut');
+      node.setAttribute('role','button');
+      node.setAttribute('aria-label',t.edit+' · '+labels[key]);
+      node.setAttribute('aria-haspopup','dialog');
+      node.tabIndex=0;
+      node.addEventListener('click',()=>this.show(key));
+      node.addEventListener('keydown',e=>{
+        if(e.key===' '||e.key==='Enter'){e.preventDefault();this.show(key)}
+      });
+    };
+    for(const [selector,key] of [
+      ['#filter','filtration'],['.pattern','wave_mode'],['.day','day_max'],['.night','night_max'],
+      ['#schedule','day_night'],['.transition','transition'],['#feed','feeding_enabled'],['.power','feeding_power'],
+      ...[1,2,3,4].map(i=>['#timer_'+i,'time_'+i])
+    ])link(root.querySelector(selector),key);
+    for(const k of ['day_min','night_min','wave_period'])link(el[k].parentNode,k);
+    root.querySelectorAll('.controls').forEach(button=>button.onclick=()=>this.show());
+    el.close.onclick=()=>{if(!this.busy)el.panel.close()};
+    el.panel.addEventListener('cancel',e=>{if(this.busy)e.preventDefault()});
+    el.panel.addEventListener('close',()=>{if(el===this.el&&!el.panel.open)this.editing=null});
+    el.panel.addEventListener('keydown',e=>e.stopPropagation());
+    el.back.onclick=()=>{if(!this.busy)this.menu()};
+    el.tabs.querySelectorAll('button').forEach(btn=>btn.onclick=()=>this.menu(+btn.dataset.group));
+    el.ack.onchange=()=>this.review();
+    el.save.onclick=()=>this.submitSetting();
+  }
+  show(key){
+    const {groups,restriction}=this.ui;
+    if(this.busy || !this.values)return;
+    if(key)this.group=groups.findIndex(([,ks])=>ks.includes(key));
+    this.menu(this.group);
+    if(key && this.ready && !restriction(key,this.values))this.editSetting(key);
+    else if(key && restriction(key,this.values))this.message(restriction(key,this.values),'warn');
+    if(!this.el.panel.open)this.el.panel.showModal();
+  }
+  message(text,kind=''){
+    this.el.feedback.textContent=text;
+    this.el.feedback.dataset.kind=kind;
+  }
+  menu(group=this.group){
+    const {t,groups}=this.ui;
+    if(this.busy)return;
+    const el=this.el;
+    this.group=group;
+    this.editing=null;
+    this.message('');
+    el.edit.hidden=true;
+    el.browse.hidden=false;
+    el.heading.textContent=t.panel;
+    el.tabs.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.group===group)));
+    el.entries.replaceChildren();
+    for(const k of groups[group][1]){
+      const button=document.createElement('button');
+      button.dataset.key=k;
+      button.innerHTML='<span></span><b></b>'+icon('arrow');
+      button.onclick=()=>this.editSetting(k);
+      el.entries.append(button);
+    }
+    this.refreshMenu();
+    el.browse.parentNode.scrollTop=0;
+  }
+  titleFor(k){
+    const {t,labels}=this.ui;
+    if(this.values.wave_mode==='square'&&k.endsWith('_max'))return k==='day_max'?t.dayMax:t.nightMax;
+    return labels[k];
+  }
+  refreshMenu(){
+    const {t,restriction,formatSetting}=this.ui;
+    const el=this.el, v=this.values;
+    const reasons=new Set();
+    for(const button of el.entries.children){
+      const k=button.dataset.key, reason=restriction(k,v);
+      button.firstElementChild.textContent=this.titleFor(k);
+      button.querySelector('b').textContent=formatSetting(k,v[k]);
+      button.disabled=!this.ready||!!reason;
+      button.title=reason;
+      if(reason)reasons.add(reason);
+      button.classList.toggle('highlight',v[k]==='on');
+    }
+    el.help.textContent=!this.ready?t.offline:
+      this.group===0?[...reasons].join(' '):
+      this.group===1?t.localTime:
+      this.group===2?t.feedSeparate:
+      t.timerTip;
+  }
+  editSetting(k){
+    const {t,restriction,formatSetting,choices}=this.ui;
+    if(!this.ready||this.busy||restriction(k,this.values))return;
+    const el=this.el, current=this.values[k], type=domain(k);
+    this.editing={key:k,original:current,id:this.ids[k],baseline:this._last,draft:current};
+    this.message('');
+    el.browse.hidden=true;
+    el.edit.hidden=false;
+    el.heading.textContent=this.titleFor(k);
+    el.original.textContent=formatSetting(k,current);
+    el.fields.replaceChildren();
+    el.ack.checked=false;
+    el.tip.textContent='';
+    if(type==='switch'||type==='select'){
+      el.fields.className='choices';
+      for(const [value,title] of Object.entries(choices(k))){
+        const button=document.createElement('button');
+        button.textContent=title;
+        button.dataset.choice=value;
+        button.onclick=()=>{
+          if(this.busy)return;
+          this.editing.draft=value;
+          el.ack.checked=false;
+          this.review();
+        };
+        el.fields.append(button);
+      }
+      if(k==='feeding_enabled')el.tip.textContent=t.feedTip;
+      if(k.startsWith('timer_'))el.tip.textContent=t.savedTime+' '+hm(this.values['time_'+k.at(-1)])+'.';
+      if(k==='day_night')el.tip.textContent=t.fixedTip;
+    }else{
+      el.fields.className='inputs';
+      const input=document.createElement('input');
+      input.setAttribute('aria-label',this.titleFor(k));
+      input.type=type;
+      input.required=true;
+      el.fields.append(input);
+      if(type==='time'){
+        input.value=hm(current);
+        input.step=input.value.length===8?'1':'60';
+        input.oninput=()=>{this.editing.draft=input.value;this.review()};
+        if(k.startsWith('time_')){
+          const idx=k.at(-1);
+          const toggle=document.createElement('button');
+          toggle.className='other';
+          toggle.textContent=t.timer+' '+idx+' · '+formatSetting('timer_'+idx,this.values['timer_'+idx])+' ›';
+          toggle.onclick=()=>{if(!this.busy&&el.save.disabled&&!this.editing.stale)this.editSetting('timer_'+idx)};
+          el.fields.append(toggle);
+          el.tip.textContent=t.separate;
+        }
+      }else{
+        const [min,max,step,unit]=limits(k);
+        Object.assign(input,{min,max,step,value:current});
+        input.inputMode=step===1?'numeric':'decimal';
+        const slider=document.createElement('input');
+        Object.assign(slider,{type:'range',min,max,step,value:current});
+        slider.setAttribute('aria-label',this.titleFor(k)+' · '+t.slider);
+        const suffix=document.createElement('span');
+        suffix.textContent=unit;
+        el.fields.append(suffix,slider);
+        input.oninput=()=>{if(input.value)slider.value=input.value;this.editing.draft=input.value;this.review()};
+        slider.oninput=()=>{input.value=slider.value;this.editing.draft=slider.value;this.review()};
+        el.tip.textContent=t.range+' '+min+' – '+max+' '+unit+'.';
+        if(this.values.wave_mode==='square' && /_(min|max)$/.test(k)){
+          const partner=k.endsWith('min')?k.replace('_min','_max'):k.replace('_max','_min');
+          el.tip.textContent+=' '+this.titleFor(partner)+' '+t.unchanged+' '+formatSetting(partner,this.values[partner])+'.';
+        }
+      }
+    }
+    this.review();
+    el.edit.parentNode.scrollTop=0;
+  }
+  review(){
+    const {t,validate}=this.ui;
+    const edit=this.editing;
+    if(!edit||this.busy)return;
+    const el=this.el,{key:k,draft:x}=edit;
+    if(this._last!==edit.baseline || !this.ready || this.ids[k]!==edit.id)edit.stale=true;
+    const error=edit.stale?t.stale:validate(k,x,this.values);
+    for(const b of el.fields.querySelectorAll('[data-choice]'))b.setAttribute('aria-pressed',String(b.dataset.choice===x));
+    const off=k==='filtration' && edit.original==='on' && x==='off';
+    el.caution.hidden=!off;
+    el.save.classList.toggle('stop',off);
+    el.save.textContent=off?t.stop:t.save;
+    el.validation.textContent=error;
+    const same=equivalent(k,edit.original,x);
+    el.save.disabled=!!error||same||(off&&!el.ack.checked);
+    const other=el.fields.querySelector('.other');
+    if(other)other.disabled=!same||!!error;
+  }
+  async submitSetting(){
+    const {t,formatSetting}=this.ui;
+    if(!this.editing||this.busy)return;
+    this.review();
+    const el=this.el;
+    if(el.save.disabled)return;
+    const {key:k,id,draft:x}=this.editing;
+    this.busy=true;
+    for(const btn of el.panel.querySelectorAll('button,input'))btn.disabled=true;
+    el.save.textContent=t.checking;
+    this.message(t.waiting);
+    const [type,service,data]=action(k,x);
+    let status='ok', result;
+    try{
+      await this._ha.callService(type,service,data,{entity_id:id});
+      // A state event can arrive on either side of the service response.
+      for(let i=0;i<50 && this.ready && !equivalent(k,x,this.values[k]);i++){
+        await new Promise(resolve=>setTimeout(resolve,100));
+      }
+      if(this.ready&&this.ids[k]===id&&equivalent(k,x,this.values[k])){
+        result=t.verified+' · '+this.titleFor(k)+' · '+formatSetting(k,this.values[k]);
+      }else{
+        status='warn';
+        result=t.failed;
+      }
+    }catch(error){
+      status='warn';
+      result=t.rejected+' '+String(error?.message||'').slice(0,200);
+    }finally{
+      this.busy=false;
+      for(const btn of el.panel.querySelectorAll('button,input'))btn.disabled=false;
+      this.menu();
+      this.message(result,status);
+    }
+  }
+  getCardSize(){return 11}
+  getGridOptions(){return {columns:12,rows:'auto',min_columns:6}}
+  setConfig(config){
+    this.config=config;
+    const photo=config.image;
+    this.image=typeof photo==='string' && /^\/local\/[a-zA-Z0-9_/-]+\.(png|jpe?g|webp)$/i.test(photo)?photo:PHOTO;
+    if(this.el){
+      const image=this.shadowRoot.querySelector('img');
+      image.onerror=()=>{image.onerror=null;image.src=PHOTO;};
+      image.src=this.image;
+    }
+    this.toggleAttribute('compact',config.compact===true);
+    this._last=null;
+    this.render();
+  }
+  set hass(hass){ this._ha=hass;this.render() }
+  render(){
+    if(!this._ha||!this.config)return;
+    const requested=this.config.language;
+    const language=languageFor(requested && requested!=='auto'?requested:
+      this._ha.locale?.language || this._ha.language || this._ha.selectedLanguage);
+    if(this.language!==language && !this.busy)this.setLanguage(language);
+    const {t,pretty,waveNames}=this.ui;
+    const states=this._ha.states;
+    const prefix=this.config.prefix||findPrefix(this._ha);
+    const values={},ids={};
+    for(const key of keys){
+      const id=this.config.entities?.[key]||entityId(states,prefix,key);
+      ids[key]=id;
+      const value=states[id]?.state;
+      values[key]=unavailable(value)?null:value;
+    }
+    const ready=this._ha.connected!==false && typeof this._ha.callService==='function' &&
+      new Set(keys.map(k=>this._ha.entities?.[ids[k]]?.device_id).filter(Boolean)).size<=1 &&
+      new Set(Object.values(ids)).size===keys.length && keys.every(k=>{
+        const id=ids[k], registry=this._ha.entities?.[id];
+        return values[k]!=null && id.startsWith(domain(k)+'.') && /^[a-z]+\.[a-z0-9_]+$/.test(id)
+          && (!registry?.platform||registry.platform==='aquael_bt')
+          && (!registry?.translation_key||registry.translation_key===k);
+      });
+    const signature=JSON.stringify([values,ids,ready,prefix]);
+    if(this._last===signature)return;
+    this._last=signature;
+    this.ids=ids;
+    this.values=values;
+    this.ready=ready;
+    if(this.el.panel.open&&!this.busy){
+      if(this.editing)this.review();else this.refreshMenu();
+    }
+    const el=this.el, v=values;
+    const put=(key,value)=>{el[key].textContent=value};
+    const mode=v.wave_mode;
+    const fixed=v.day_night==='fixed';
+    const missing=keys.filter(k=>v[k]===null);
+    el.warning.hidden=!missing.length;
+    put('warning',missing.length===keys.length?
+      (prefix||this.config.entities?t.missing:t.prefixTip) :
+      t.partial);
+    el.filter.dataset.state=flag(v.filtration);
+    put('pump',v.filtration==='on'?t.pumpOn:v.filtration==='off'?t.pumpOff:t.unknown);
+    put('mode',Object.hasOwn(waveNames,mode)?waveNames[mode]:t.unknownFlow);
+    put('schedule',fixed?'FIXED':v.day_night==='day_night'?'D&N':'—');
+    const start=hm(v.sunrise_start),end=hm(v.sunset_end);
+    for(const id of ['day','night']){
+      const value=n(v[id+'_max']);
+      put(id+'_max',pretty(value));
+      const arc=el['arc_'+id];
+      arc.setAttribute("stroke-dasharray",pct(value)+' 100');
+      arc.style.opacity=pct(value)>0?'1':'0';
+      put(id+'_min',pretty(v[id+'_min'])+' %');
+      put('from_'+id,(fixed?t.saved+' ':t.from+' ')+(id==='day'?start:end));
+    }
+    const minutes=str=>Number(str.slice(0,2))*60+Number(str.slice(3,5));
+    const a=minutes(start),b=minutes(end);
+    el.timeline.hidden=!(a<b && v.day_night==='day_night');
+    if(!el.timeline.hidden){
+      el.daypart.style.left=a/14.4+'%';
+      el.daypart.style.right=(1440-b)/14.4+'%';
+    }
+    put('transition',pretty(v.transition)+' min');
+    put('wave_period',pretty(v.wave_period)+' s');
+    put('note',mode==='straight'?t.constantNote:mode==='square'?t.pulseNote:t.note);
+    el.feed.dataset.state=flag(v.feeding_enabled);
+    put('feeding',v.feeding_enabled==='on'?t.enabled:v.feeding_enabled==='off'?t.disabled:t.unknownFeed);
+    put('feeding_power',pretty(v.feeding_power));
+    el.fill.style.width=pct(v.feeding_power)+'%';
+    let total=0,known=true;
+    for(let i=1;i<=4;i++){
+      const state=flag(v['timer_'+i]);
+      el['timer_'+i].dataset.state=state;
+      put('flag_'+i,state==='yes'?t.timerOn:state==='no'?t.timerOff:t.timerUnknown);
+      put('time_'+i,hm(v['time_'+i]));
+      if(state==='yes')total++;
+      if(state==='missing')known=false;
+    }
+    put('count',known?t.count+' '+total+' / 4':'— / 4');
+  }
+}
+if(!customElements.get(TAG)){
+  customElements.define(TAG,UltraMax);
+  (window.customCards??=[]).push({type:TAG,name:"AquaEL UltraMax BT",description:dictionaries[languageFor(document.documentElement.lang || navigator.language)].description,preview:true});
+}
+
+export { TAG, names, keys, dictionaries, domain, suffixes, PHOTO };

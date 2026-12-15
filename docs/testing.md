@@ -13,7 +13,9 @@ python -m pip install -r requirements-test.txt
 python -m unittest discover -s tests -v
 ```
 
-Check for 13 passing tests with no skips. One test simulates a lost connection and logs an expected error. The Core test mocks discovery and the BLE connection, creates an isolated configuration and exercises the config flow, entities and write permission. The other tests cover the protocol, transport and translations. For a beta run, replace the Home Assistant pin in a separate environment and check dependencies against that beta.
+Check for 14 passing tests with no skips. One test simulates a lost connection and logs an expected error. The Core test mocks discovery and the BLE connection, creates an isolated configuration and exercises the config flow, entities and write permission. The other tests cover the protocol, transport and translations. For a beta run, replace the Home Assistant pin in a separate environment and check dependencies against that beta.
+
+The two-filter test uses two different Bluetooth addresses with identical last two bytes, verifies 42 entities, renames both devices and checks that a write only reaches the enabled filter.
 
 ## Dashboard card
 
@@ -23,7 +25,7 @@ Start a temporary server from the checkout on your computer.
 python3 -m http.server 8000 --bind 127.0.0.1
 ```
 
-Open [the card tests](http://127.0.0.1:8000/tests/card.html) locally. The browser imports the shipped JavaScript module and sends commands to a mock Home Assistant instance. Check for 126 passing checks, no failures and the final DONE marker. Stop the server with Ctrl+C.
+Open [the card tests](http://127.0.0.1:8000/tests/card.html) locally. The browser imports the shipped JavaScript module and sends commands to a mock Home Assistant instance. Check for 145 passing checks, no failures and the final DONE marker. Stop the server with Ctrl+C.
 
 ## Build
 

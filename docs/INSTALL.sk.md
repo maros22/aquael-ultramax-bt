@@ -2,7 +2,7 @@
 
 [Späť na projekt](../README.md) · [Galéria úzkej karty](screenshots.md) · [Stiahnuť ZIP z GitHubu](https://github.com/maros22/aquael-ultramax-bt/archive/refs/heads/main.zip)
 
-Integrácia **0.2.2** komunikuje s filtrom cez Bluetooth a vytvorí 21 entít. Voliteľná karta **1.2.2** ich zobrazí na jednom paneli. Na začiatku stačí nainštalovať integráciu. Nové zariadenie je predvolene v režime iba na čítanie.
+Integrácia **0.3.0** komunikuje s filtrom cez Bluetooth a vytvorí 21 entít. Voliteľná karta **1.3.0** ich zobrazí na jednom paneli. Na začiatku stačí nainštalovať integráciu. Nové zariadenie je predvolene v režime iba na čítanie.
 
 ## Pred inštaláciou
 
@@ -30,7 +30,7 @@ Zvoľ jednu z nasledujúcich možností. Ide o vlastnú integráciu pre Core. V 
 3. Skontroluj, či existujú `/config/custom_components/aquael_bt/manifest.json`, `brand/icon.png` a `translations/sk.json` v rovnakej integrácii. Ak chceš aj kartu a ešte nemáš priečinok `/config/www`, vytvor ho teraz.
 4. Reštartuj Home Assistant Core. Počas reštartu na chvíľu nebudú fungovať automatizácie.
 
-Ak máš spoločný inštalačný ZIP `aquael-ultramax-bt-0.2.2.zip`, obsahuje priamo priečinky `custom_components` a `www`. Zlúč ich obsah s existujúcimi priečinkami v `/config`. Zachovaj súbory ostatných integrácií a kariet. Potom pokračuj reštartom, pridaním filtra a registráciou karty.
+Ak máš spoločný inštalačný ZIP `aquael-ultramax-bt-0.3.0.zip`, obsahuje priamo priečinky `custom_components` a `www`. Zlúč ich obsah s existujúcimi priečinkami v `/config`. Zachovaj súbory ostatných integrácií a kariet. Potom pokračuj reštartom, pridaním filtra a registráciou karty.
 
 ## 2. Pridaj filter a over údaje
 
@@ -41,7 +41,7 @@ Otvor zariadenie a skontroluj 21 entít, najmä výkon cez deň a v noci, denný
 ## 3. Pridaj úzku kartu
 
 1. Z rozbaleného projektu skopíruj `www/aquael-bt/aquael-card.js` do `/config/www/aquael-bt/aquael-card.js`. Môžeš si aj priamo [uložiť súbor JavaScript](https://raw.githubusercontent.com/maros22/aquael-ultramax-bt/main/www/aquael-bt/aquael-card.js). Zachovaj koncovku `.js`. Ak si práve prvýkrát vytvoril `www`, reštartuj Core.
-2. V **Nastavenia → Ovládacie panely → ⋮ → Zdroje** pridaj zdroj typu **Modul JavaScript** s adresou `/local/aquael-bt/aquael-card.js?v=1.2.2`. Ak nevidíš Zdroje, zapni v profile pokročilý režim. Pri správe cez YAML postupuj podľa [dokumentácie HA](https://developers.home-assistant.io/docs/frontend/custom-ui/registering-resources/).
+2. V **Nastavenia → Ovládacie panely → ⋮ → Zdroje** pridaj zdroj typu **Modul JavaScript** s adresou `/local/aquael-bt/aquael-card.js?v=1.3.0`. Ak nevidíš Zdroje, zapni v profile pokročilý režim. Pri správe cez YAML postupuj podľa [dokumentácie HA](https://developers.home-assistant.io/docs/frontend/custom-ui/registering-resources/).
 3. Obnov stránku, otvor úpravy panela, v úzkom stĺpci vyber **Pridať kartu → Ručne** a vlož tento kód.
 
 ```yaml
@@ -50,7 +50,18 @@ type: custom:aquael-ultramax-card
 
 Ak používaš jeden filter s pôvodnými identifikátormi entít, karta si ho vyhľadá. Pre samostatnú záložku je pripravený [príklad celého zobrazenia](../examples/view.yaml). Pridaj ho ako nové zobrazenie, aby si zachoval ostatné záložky.
 
-### Vlastná fotografia, jazyk a viac filtrov
+### Dva filtre a vlastné názvy
+
+1. V editore prvej karty vyber jej zariadenie a ulož výber. Karta si zapamätá identifikátor zariadenia v HA. Výber nahradí ručný `prefix` aj vlastné priradenia `entities`.
+2. Druhý filter pridaj cez **Nastavenia → Zariadenia a služby → Pridať integráciu → AquaEL UltraMax BT**. Každý filter má vlastnú adresu Bluetooth, 21 entít a samostatné povolenie na ovládanie.
+3. Vlož ďalšiu kartu a vyber v nej druhé zariadenie. Ak používaš zobrazenie typu Panel, vytvor pre druhý filter ďalšiu záložku. V zobrazení so sekciami môžu byť obe karty vedľa seba.
+4. Ako správca ťukni na ceruzku pod **UltraMax BT 2000**, zadaj napríklad **Ľavý filter** a ulož. Pre druhý filter môžeš nastaviť **Pravý filter**. Pôvodný názov obnovíš uložením prázdneho poľa.
+
+Názov zariadenia sa zmení v celom Home Assistante pre všetkých používateľov. Nadpis modelu, identifikátory entít aj nastavenia vo filtri zostanú rovnaké. Pomenovanie funguje aj v režime iba na čítanie. Ak priradené zariadenie chýba, karta ho nenahradí iným filtrom.
+
+Dva filtre sme overili v simulácii. Na fyzickom filtri sme skontrolovali zobrazenie karty, výber zariadenia a formulár názvu bez uloženia zmeny.
+
+### Vlastná fotografia, jazyk a ručné nastavenie
 
 Predvolene sa použije pribalená ikona a jazyk profilu. Na [snímkach](screenshots.md) je české rozhranie s voliteľnou fotografiou. Karta aj integrácia podporujú slovenčinu, češtinu, angličtinu, nemčinu, francúzštinu, poľštinu a maďarčinu.
 

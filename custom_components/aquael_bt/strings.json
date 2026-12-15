@@ -1,0 +1,136 @@
+{
+  "title": "AquaEL UltraMax BT",
+  "config": {
+    "flow_title": "UltraMax BT {address}",
+    "step": {
+      "user": {
+        "title": "AquaEL UltraMax BT",
+        "description": "Select a filter or type its Bluetooth address. Setup reads settings only. Disconnect the phone app first.",
+        "data": {
+          "address": "Bluetooth address"
+        }
+      },
+      "bluetooth_confirm": {
+        "title": "Add UltraMax BT",
+        "description": "Connect to {address} and read settings? No settings will be written."
+      }
+    },
+    "abort": {
+      "already_configured": "This filter is already configured.",
+      "already_in_progress": "Setup is in progress."
+    },
+    "error": {
+      "cannot_connect": "Disconnect the app and check the active Bluetooth adapter or proxy.",
+      "invalid_address": "Enter a Bluetooth address like AA:BB:CC:DD:EE:FF.",
+      "incompatible": "Unexpected GATT profile or settings."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Filter control",
+        "description": "Leave disabled for read-only use. Enabling permits commands including stopping filtration. Enabling alone sends no commands.",
+        "data": {
+          "allow_control": "Allow changes to filter settings"
+        }
+      }
+    }
+  },
+  "entity": {
+    "switch": {
+      "filtration": {
+        "name": "Filtration"
+      },
+      "feeding_enabled": {
+        "name": "Feeding mode"
+      },
+      "timer_1": {
+        "name": "Feeding timer 1"
+      },
+      "timer_2": {
+        "name": "Feeding timer 2"
+      },
+      "timer_3": {
+        "name": "Feeding timer 3"
+      },
+      "timer_4": {
+        "name": "Feeding timer 4"
+      }
+    },
+    "time": {
+      "sunrise_start": {
+        "name": "Day start"
+      },
+      "sunset_end": {
+        "name": "Day end"
+      },
+      "time_1": {
+        "name": "Feeding time 1"
+      },
+      "time_2": {
+        "name": "Feeding time 2"
+      },
+      "time_3": {
+        "name": "Feeding time 3"
+      },
+      "time_4": {
+        "name": "Feeding time 4"
+      }
+    },
+    "number": {
+      "day_max": {
+        "name": "Day power / maximum"
+      },
+      "day_min": {
+        "name": "Day minimum"
+      },
+      "night_max": {
+        "name": "Night power / maximum"
+      },
+      "night_min": {
+        "name": "Night minimum"
+      },
+      "wave_period": {
+        "name": "Wave period"
+      },
+      "transition": {
+        "name": "Transition duration"
+      },
+      "feeding_power": {
+        "name": "Feeding power"
+      }
+    },
+    "select": {
+      "wave_mode": {
+        "name": "Flow pattern",
+        "state": {
+          "straight": "Constant flow",
+          "square": "Pulsed flow",
+          "sine": "Smooth waves",
+          "dashed": "Intermittent flow"
+        }
+      },
+      "day_night": {
+        "name": "Day schedule",
+        "state": {
+          "fixed": "FIXED – constant",
+          "day_night": "D&N – day and night"
+        }
+      }
+    }
+  },
+  "exceptions": {
+    "read_only": {
+      "message": "Read-only mode. Enable control in integration options."
+    },
+    "invalid_setting": {
+      "message": "Check the range and flow pattern. Minimum power requires pulsed flow. You can adjust power in constant or pulsed flow and the period in pulsed or intermittent flow."
+    },
+    "unavailable": {
+      "message": "Cannot verify filter state. Read settings again before retrying."
+    },
+    "unverified": {
+      "message": "The command was not verified. Check the refreshed settings before retrying."
+    }
+  }
+}

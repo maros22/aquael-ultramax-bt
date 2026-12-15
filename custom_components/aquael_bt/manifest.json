@@ -1,0 +1,35 @@
+{
+  "domain": "aquael_bt",
+  "name": "AquaEL UltraMax BT",
+  "bluetooth": [
+    {
+      "local_name": "ULTRAMAX BT*",
+      "connectable": true
+    },
+    {
+      "service_uuid": "19b10000-98b5-11ed-a8fc-0242ac120002",
+      "connectable": true
+    },
+    {
+      "service_uuid": "19b20000-98b5-11ed-a8fc-0242ac120002",
+      "connectable": true
+    },
+    {
+      "service_uuid": "19b30000-98b5-11ed-a8fc-0242ac120002",
+      "connectable": true
+    }
+  ],
+  "codeowners": [
+    "@maros22"
+  ],
+  "config_flow": true,
+  "dependencies": [
+    "bluetooth"
+  ],
+  "documentation": "https://github.com/maros22/aquael-ultramax-bt#installation",
+  "integration_type": "device",
+  "iot_class": "local_polling",
+  "requirements": [],
+  "version": "0.2.1",
+  "issue_tracker": "https://github.com/maros22/aquael-ultramax-bt/issues"
+}

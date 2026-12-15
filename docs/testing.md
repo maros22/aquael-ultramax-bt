@@ -23,7 +23,7 @@ Start a temporary server from the checkout on your computer.
 python3 -m http.server 8000 --bind 127.0.0.1
 ```
 
-Open [the card tests](http://127.0.0.1:8000/tests/card.html) locally. The browser imports the shipped JavaScript module and sends commands to a mock Home Assistant instance. Check for 117 passing checks, no failures and the final DONE marker. Stop the server with Ctrl+C.
+Open [the card tests](http://127.0.0.1:8000/tests/card.html) locally. The browser imports the shipped JavaScript module and sends commands to a mock Home Assistant instance. Check for 126 passing checks, no failures and the final DONE marker. Stop the server with Ctrl+C.
 
 ## Build
 

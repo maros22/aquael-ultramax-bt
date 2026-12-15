@@ -2,7 +2,7 @@
 
 [Späť na projekt](../README.md) · [Galéria úzkej karty](screenshots.md) · [Stiahnuť ZIP z GitHubu](https://github.com/maros22/aquael-ultramax-bt/archive/refs/heads/main.zip)
 
-Integrácia **0.2.1** komunikuje s filtrom cez Bluetooth a vytvorí 21 entít. Voliteľná karta **1.2.1** ich zobrazí na jednom paneli. Na začiatku stačí nainštalovať integráciu. Nové zariadenie je predvolene v režime iba na čítanie.
+Integrácia **0.2.2** komunikuje s filtrom cez Bluetooth a vytvorí 21 entít. Voliteľná karta **1.2.2** ich zobrazí na jednom paneli. Na začiatku stačí nainštalovať integráciu. Nové zariadenie je predvolene v režime iba na čítanie.
 
 ## Pred inštaláciou
 
@@ -30,7 +30,7 @@ Zvoľ jednu z nasledujúcich možností. Ide o vlastnú integráciu pre Core. V 
 3. Skontroluj, či existujú `/config/custom_components/aquael_bt/manifest.json`, `brand/icon.png` a `translations/sk.json` v rovnakej integrácii. Ak chceš aj kartu a ešte nemáš priečinok `/config/www`, vytvor ho teraz.
 4. Reštartuj Home Assistant Core. Počas reštartu na chvíľu nebudú fungovať automatizácie.
 
-Ak máš spoločný inštalačný ZIP `aquael-ultramax-bt-0.2.1.zip`, obsahuje priamo priečinky `custom_components` a `www`. Zlúč ich obsah s existujúcimi priečinkami v `/config`. Zachovaj súbory ostatných integrácií a kariet. Potom pokračuj reštartom, pridaním filtra a registráciou karty.
+Ak máš spoločný inštalačný ZIP `aquael-ultramax-bt-0.2.2.zip`, obsahuje priamo priečinky `custom_components` a `www`. Zlúč ich obsah s existujúcimi priečinkami v `/config`. Zachovaj súbory ostatných integrácií a kariet. Potom pokračuj reštartom, pridaním filtra a registráciou karty.
 
 ## 2. Pridaj filter a over údaje
 
@@ -41,7 +41,7 @@ Otvor zariadenie a skontroluj 21 entít, najmä výkon cez deň a v noci, denný
 ## 3. Pridaj úzku kartu
 
 1. Z rozbaleného projektu skopíruj `www/aquael-bt/aquael-card.js` do `/config/www/aquael-bt/aquael-card.js`. Môžeš si aj priamo [uložiť súbor JavaScript](https://raw.githubusercontent.com/maros22/aquael-ultramax-bt/main/www/aquael-bt/aquael-card.js). Zachovaj koncovku `.js`. Ak si práve prvýkrát vytvoril `www`, reštartuj Core.
-2. V **Nastavenia → Ovládacie panely → ⋮ → Zdroje** pridaj zdroj typu **Modul JavaScript** s adresou `/local/aquael-bt/aquael-card.js?v=1.2.1`. Ak nevidíš Zdroje, zapni v profile pokročilý režim. Pri správe cez YAML postupuj podľa [dokumentácie HA](https://developers.home-assistant.io/docs/frontend/custom-ui/registering-resources/).
+2. V **Nastavenia → Ovládacie panely → ⋮ → Zdroje** pridaj zdroj typu **Modul JavaScript** s adresou `/local/aquael-bt/aquael-card.js?v=1.2.2`. Ak nevidíš Zdroje, zapni v profile pokročilý režim. Pri správe cez YAML postupuj podľa [dokumentácie HA](https://developers.home-assistant.io/docs/frontend/custom-ui/registering-resources/).
 3. Obnov stránku, otvor úpravy panela, v úzkom stĺpci vyber **Pridať kartu → Ručne** a vlož tento kód.
 
 ```yaml
@@ -67,6 +67,8 @@ entities:
 ```
 
 Pre vlastnú fotografiu ulož súbor do `/config/www/aquael-bt/moj-filter.jpg`. Súbory v `www` sú prístupné aj bez prihlásenia každému, kto dosiahne ich adresu. Nevkladaj tam súkromné údaje.
+
+Bodka napravo od **Bluetooth** je zelená, keď má Home Assistant dostupný stav prepínača filtrácie. Pri výpadku spojenia s HA alebo nedostupnom stave je červená. Aj vypnutá filtrácia môže mať zelenú bodku. Výpadok Bluetooth sa prejaví po ďalšom čítaní, zvyčajne do dvoch minút.
 
 ## 4. Zapni ovládanie, ak ho chceš používať
 

@@ -1,0 +1,136 @@
+{
+  "title": "AquaEL UltraMax BT",
+  "config": {
+    "flow_title": "UltraMax BT {address}",
+    "step": {
+      "user": {
+        "title": "AquaEL UltraMax BT",
+        "description": "Vyber filter alebo zadaj jeho adresu Bluetooth. Pri pridávaní sa nastavenia iba načítajú. Najprv odpoj telefón od filtra.",
+        "data": {
+          "address": "Adresa Bluetooth"
+        }
+      },
+      "bluetooth_confirm": {
+        "title": "Pridať UltraMax BT",
+        "description": "Pripojiť sa k {address} a načítať nastavenia? Do filtra sa nič nezapíše."
+      }
+    },
+    "abort": {
+      "already_configured": "Tento filter je už pridaný.",
+      "already_in_progress": "Pridávanie už prebieha."
+    },
+    "error": {
+      "cannot_connect": "Odpoj aplikáciu a skontroluj aktívny adaptér Bluetooth alebo proxy.",
+      "invalid_address": "Zadaj adresu v tvare AA:BB:CC:DD:EE:FF.",
+      "incompatible": "Neznámy profil GATT alebo neplatné údaje filtra."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Ovládanie filtra",
+        "description": "Pri vypnutej voľbe sa stav iba číta. Zapnutie umožní aj vypnutie filtrácie. Samotné povolenie neodošle žiadny príkaz.",
+        "data": {
+          "allow_control": "Povoliť zmeny nastavení filtra"
+        }
+      }
+    }
+  },
+  "entity": {
+    "switch": {
+      "filtration": {
+        "name": "Filtrácia"
+      },
+      "feeding_enabled": {
+        "name": "Režim kŕmenia"
+      },
+      "timer_1": {
+        "name": "Časovač kŕmenia 1"
+      },
+      "timer_2": {
+        "name": "Časovač kŕmenia 2"
+      },
+      "timer_3": {
+        "name": "Časovač kŕmenia 3"
+      },
+      "timer_4": {
+        "name": "Časovač kŕmenia 4"
+      }
+    },
+    "time": {
+      "sunrise_start": {
+        "name": "Začiatok dňa"
+      },
+      "sunset_end": {
+        "name": "Koniec dňa"
+      },
+      "time_1": {
+        "name": "Čas kŕmenia 1"
+      },
+      "time_2": {
+        "name": "Čas kŕmenia 2"
+      },
+      "time_3": {
+        "name": "Čas kŕmenia 3"
+      },
+      "time_4": {
+        "name": "Čas kŕmenia 4"
+      }
+    },
+    "number": {
+      "day_max": {
+        "name": "Denný výkon / maximum"
+      },
+      "day_min": {
+        "name": "Denné minimum"
+      },
+      "night_max": {
+        "name": "Nočný výkon / maximum"
+      },
+      "night_min": {
+        "name": "Nočné minimum"
+      },
+      "wave_period": {
+        "name": "Perióda vĺn"
+      },
+      "transition": {
+        "name": "Dĺžka prechodu"
+      },
+      "feeding_power": {
+        "name": "Výkon pri kŕmení"
+      }
+    },
+    "select": {
+      "wave_mode": {
+        "name": "Režim prúdenia",
+        "state": {
+          "straight": "Konštantné prúdenie",
+          "square": "Pulzné prúdenie",
+          "sine": "Plynulé vlnenie",
+          "dashed": "Prerušované prúdenie"
+        }
+      },
+      "day_night": {
+        "name": "Denný harmonogram",
+        "state": {
+          "fixed": "FIXED – stály výkon",
+          "day_night": "D&N – deň a noc"
+        }
+      }
+    }
+  },
+  "exceptions": {
+    "read_only": {
+      "message": "Režim iba na čítanie. Ovládanie môžeš povoliť v možnostiach integrácie."
+    },
+    "invalid_setting": {
+      "message": "Skontroluj rozsah a režim prúdenia. Minimum sa dá meniť pri pulznom prúdení, výkon pri konštantnom alebo pulznom prúdení a perióda pri pulznom alebo prerušovanom prúdení."
+    },
+    "unavailable": {
+      "message": "Stav filtra sa nepodarilo overiť. Pred ďalším pokusom znovu načítaj stav."
+    },
+    "unverified": {
+      "message": "Príkaz sa nepodarilo potvrdiť. Pred ďalším pokusom skontroluj znova načítané nastavenia."
+    }
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "title": "AquaEL UltraMax BT",
+  "config": {
+    "flow_title": "UltraMax BT {address}",
+    "step": {
+      "user": {
+        "title": "AquaEL UltraMax BT",
+        "description": "Sélectionnez un filtre ou saisissez son adresse Bluetooth. La configuration se limite à lire les réglages. Déconnectez d’abord l’application du téléphone.",
+        "data": {
+          "address": "Adresse Bluetooth"
+        }
+      },
+      "bluetooth_confirm": {
+        "title": "Ajouter UltraMax BT",
+        "description": "Se connecter à {address} pour lire les réglages ? Aucun réglage ne sera modifié."
+      }
+    },
+    "abort": {
+      "already_configured": "Ce filtre est déjà configuré.",
+      "already_in_progress": "La configuration est déjà en cours."
+    },
+    "error": {
+      "cannot_connect": "Déconnectez l’application et vérifiez l’adaptateur ou le proxy Bluetooth actif.",
+      "invalid_address": "Saisissez une adresse Bluetooth au format AA:BB:CC:DD:EE:FF.",
+      "incompatible": "Profil GATT ou réglages du filtre inattendus."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Commande du filtre",
+        "description": "Laissez cette option désactivée pour la lecture seule. Son activation autorise aussi l’arrêt de la filtration. Elle n’envoie aucune commande à elle seule.",
+        "data": {
+          "allow_control": "Autoriser la modification des réglages du filtre"
+        }
+      }
+    }
+  },
+  "entity": {
+    "switch": {
+      "filtration": {
+        "name": "Filtration"
+      },
+      "feeding_enabled": {
+        "name": "Mode nourrissage"
+      },
+      "timer_1": {
+        "name": "Minuterie de nourrissage 1"
+      },
+      "timer_2": {
+        "name": "Minuterie de nourrissage 2"
+      },
+      "timer_3": {
+        "name": "Minuterie de nourrissage 3"
+      },
+      "timer_4": {
+        "name": "Minuterie de nourrissage 4"
+      }
+    },
+    "time": {
+      "sunrise_start": {
+        "name": "Début du jour"
+      },
+      "sunset_end": {
+        "name": "Fin du jour"
+      },
+      "time_1": {
+        "name": "Heure de nourrissage 1"
+      },
+      "time_2": {
+        "name": "Heure de nourrissage 2"
+      },
+      "time_3": {
+        "name": "Heure de nourrissage 3"
+      },
+      "time_4": {
+        "name": "Heure de nourrissage 4"
+      }
+    },
+    "number": {
+      "day_max": {
+        "name": "Puissance de jour / maximum"
+      },
+      "day_min": {
+        "name": "Minimum de jour"
+      },
+      "night_max": {
+        "name": "Puissance de nuit / maximum"
+      },
+      "night_min": {
+        "name": "Minimum de nuit"
+      },
+      "wave_period": {
+        "name": "Période des vagues"
+      },
+      "transition": {
+        "name": "Durée de transition"
+      },
+      "feeding_power": {
+        "name": "Puissance au nourrissage"
+      }
+    },
+    "select": {
+      "wave_mode": {
+        "name": "Mode de circulation",
+        "state": {
+          "straight": "Flux constant",
+          "square": "Flux pulsé",
+          "sine": "Ondulation douce",
+          "dashed": "Flux intermittent"
+        }
+      },
+      "day_night": {
+        "name": "Programme journalier",
+        "state": {
+          "fixed": "FIXED – puissance constante",
+          "day_night": "D&N – jour et nuit"
+        }
+      }
+    }
+  },
+  "exceptions": {
+    "read_only": {
+      "message": "Mode lecture seule. Activez la commande dans les options de l’intégration."
+    },
+    "invalid_setting": {
+      "message": "Vérifiez la plage et le mode de circulation. Le minimum se règle en flux pulsé, la puissance en flux constant ou pulsé et la période en flux pulsé ou intermittent."
+    },
+    "unavailable": {
+      "message": "Impossible de vérifier l’état du filtre. Relisez les réglages avant de réessayer."
+    },
+    "unverified": {
+      "message": "La commande n’a pas été confirmée. Vérifiez les réglages actuels avant de réessayer."
+    }
+  }
+}

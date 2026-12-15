@@ -1,0 +1,136 @@
+{
+  "title": "AquaEL UltraMax BT",
+  "config": {
+    "flow_title": "UltraMax BT {address}",
+    "step": {
+      "user": {
+        "title": "AquaEL UltraMax BT",
+        "description": "Wähle einen Filter oder gib seine Bluetooth-Adresse ein. Beim Einrichten werden die Einstellungen nur gelesen. Trenne zuerst die Verbindung zur App auf dem Smartphone.",
+        "data": {
+          "address": "Bluetooth-Adresse"
+        }
+      },
+      "bluetooth_confirm": {
+        "title": "UltraMax BT hinzufügen",
+        "description": "Mit {address} verbinden und Einstellungen lesen? Es werden keine Einstellungen geändert."
+      }
+    },
+    "abort": {
+      "already_configured": "Dieser Filter ist bereits eingerichtet.",
+      "already_in_progress": "Die Einrichtung läuft bereits."
+    },
+    "error": {
+      "cannot_connect": "Trenne die Verbindung zur App und prüfe den aktiven Bluetooth-Adapter oder Proxy.",
+      "invalid_address": "Gib eine Bluetooth-Adresse im Format AA:BB:CC:DD:EE:FF ein.",
+      "incompatible": "Unerwartetes GATT-Profil oder unerwartete Filtereinstellungen."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Filtersteuerung",
+        "description": "Bei deaktivierter Option werden Einstellungen nur gelesen. Die Aktivierung erlaubt auch das Ausschalten der Filterung. Sie sendet selbst keinen Befehl.",
+        "data": {
+          "allow_control": "Änderungen an den Filtereinstellungen erlauben"
+        }
+      }
+    }
+  },
+  "entity": {
+    "switch": {
+      "filtration": {
+        "name": "Filterung"
+      },
+      "feeding_enabled": {
+        "name": "Fütterungsmodus"
+      },
+      "timer_1": {
+        "name": "Fütterungstimer 1"
+      },
+      "timer_2": {
+        "name": "Fütterungstimer 2"
+      },
+      "timer_3": {
+        "name": "Fütterungstimer 3"
+      },
+      "timer_4": {
+        "name": "Fütterungstimer 4"
+      }
+    },
+    "time": {
+      "sunrise_start": {
+        "name": "Tagesbeginn"
+      },
+      "sunset_end": {
+        "name": "Tagesende"
+      },
+      "time_1": {
+        "name": "Fütterungszeit 1"
+      },
+      "time_2": {
+        "name": "Fütterungszeit 2"
+      },
+      "time_3": {
+        "name": "Fütterungszeit 3"
+      },
+      "time_4": {
+        "name": "Fütterungszeit 4"
+      }
+    },
+    "number": {
+      "day_max": {
+        "name": "Tagesleistung / Maximum"
+      },
+      "day_min": {
+        "name": "Tagesminimum"
+      },
+      "night_max": {
+        "name": "Nachtleistung / Maximum"
+      },
+      "night_min": {
+        "name": "Nachtminimum"
+      },
+      "wave_period": {
+        "name": "Wellenperiode"
+      },
+      "transition": {
+        "name": "Übergangsdauer"
+      },
+      "feeding_power": {
+        "name": "Leistung beim Füttern"
+      }
+    },
+    "select": {
+      "wave_mode": {
+        "name": "Strömungsmodus",
+        "state": {
+          "straight": "Konstante Strömung",
+          "square": "Pulsierende Strömung",
+          "sine": "Sanfte Wellen",
+          "dashed": "Intervallströmung"
+        }
+      },
+      "day_night": {
+        "name": "Tagesplan",
+        "state": {
+          "fixed": "FIXED – konstante Leistung",
+          "day_night": "D&N – Tag und Nacht"
+        }
+      }
+    }
+  },
+  "exceptions": {
+    "read_only": {
+      "message": "Nur Lesen ist erlaubt. Aktiviere die Steuerung in den Integrationsoptionen."
+    },
+    "invalid_setting": {
+      "message": "Prüfe Bereich und Strömungsmodus. Das Minimum ist nur bei pulsierender Strömung einstellbar, die Leistung bei konstanter oder pulsierender Strömung und die Periode bei pulsierender Strömung oder Intervallströmung."
+    },
+    "unavailable": {
+      "message": "Der Filterstatus lässt sich nicht prüfen. Lies die Einstellungen vor dem nächsten Versuch erneut aus."
+    },
+    "unverified": {
+      "message": "Der Befehl wurde nicht bestätigt. Prüfe vor dem nächsten Versuch die aktuellen Einstellungen."
+    }
+  }
+}

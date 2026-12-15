@@ -1,0 +1,136 @@
+{
+  "title": "AquaEL UltraMax BT",
+  "config": {
+    "flow_title": "UltraMax BT {address}",
+    "step": {
+      "user": {
+        "title": "AquaEL UltraMax BT",
+        "description": "Wybierz filtr lub wpisz jego adres Bluetooth. Podczas konfiguracji ustawienia są tylko odczytywane. Najpierw rozłącz aplikację w telefonie.",
+        "data": {
+          "address": "Adres Bluetooth"
+        }
+      },
+      "bluetooth_confirm": {
+        "title": "Dodaj UltraMax BT",
+        "description": "Połączyć się z urządzeniem {address} i odczytać ustawienia? Żadne ustawienia nie zostaną zmienione."
+      }
+    },
+    "abort": {
+      "already_configured": "Ten filtr jest już skonfigurowany.",
+      "already_in_progress": "Konfiguracja już trwa."
+    },
+    "error": {
+      "cannot_connect": "Rozłącz aplikację i sprawdź aktywny adapter lub serwer proxy Bluetooth.",
+      "invalid_address": "Wpisz adres Bluetooth w formacie AA:BB:CC:DD:EE:FF.",
+      "incompatible": "Nieoczekiwany profil GATT lub ustawienia filtra."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Sterowanie filtrem",
+        "description": "Pozostaw opcję wyłączoną, aby tylko odczytywać dane. Włączenie zezwala również na zatrzymanie filtracji. Samo włączenie nie wysyła poleceń.",
+        "data": {
+          "allow_control": "Zezwól na zmianę ustawień filtra"
+        }
+      }
+    }
+  },
+  "entity": {
+    "switch": {
+      "filtration": {
+        "name": "Filtracja"
+      },
+      "feeding_enabled": {
+        "name": "Tryb karmienia"
+      },
+      "timer_1": {
+        "name": "Programator karmienia 1"
+      },
+      "timer_2": {
+        "name": "Programator karmienia 2"
+      },
+      "timer_3": {
+        "name": "Programator karmienia 3"
+      },
+      "timer_4": {
+        "name": "Programator karmienia 4"
+      }
+    },
+    "time": {
+      "sunrise_start": {
+        "name": "Początek dnia"
+      },
+      "sunset_end": {
+        "name": "Koniec dnia"
+      },
+      "time_1": {
+        "name": "Godzina karmienia 1"
+      },
+      "time_2": {
+        "name": "Godzina karmienia 2"
+      },
+      "time_3": {
+        "name": "Godzina karmienia 3"
+      },
+      "time_4": {
+        "name": "Godzina karmienia 4"
+      }
+    },
+    "number": {
+      "day_max": {
+        "name": "Moc dzienna / maksimum"
+      },
+      "day_min": {
+        "name": "Minimum dzienne"
+      },
+      "night_max": {
+        "name": "Moc nocna / maksimum"
+      },
+      "night_min": {
+        "name": "Minimum nocne"
+      },
+      "wave_period": {
+        "name": "Okres fali"
+      },
+      "transition": {
+        "name": "Czas przejścia"
+      },
+      "feeding_power": {
+        "name": "Moc podczas karmienia"
+      }
+    },
+    "select": {
+      "wave_mode": {
+        "name": "Tryb przepływu",
+        "state": {
+          "straight": "Stały przepływ",
+          "square": "Przepływ pulsacyjny",
+          "sine": "Łagodne falowanie",
+          "dashed": "Przepływ przerywany"
+        }
+      },
+      "day_night": {
+        "name": "Harmonogram dobowy",
+        "state": {
+          "fixed": "FIXED – stała moc",
+          "day_night": "D&N – dzień i noc"
+        }
+      }
+    }
+  },
+  "exceptions": {
+    "read_only": {
+      "message": "Tryb tylko do odczytu. Włącz sterowanie w opcjach integracji."
+    },
+    "invalid_setting": {
+      "message": "Sprawdź zakres i tryb przepływu. Minimum można zmieniać przy przepływie pulsacyjnym, moc przy stałym lub pulsacyjnym, a okres przy pulsacyjnym lub przerywanym."
+    },
+    "unavailable": {
+      "message": "Nie można sprawdzić stanu filtra. Przed kolejną próbą odczytaj ustawienia ponownie."
+    },
+    "unverified": {
+      "message": "Polecenie nie zostało potwierdzone. Przed kolejną próbą sprawdź aktualne ustawienia."
+    }
+  }
+}

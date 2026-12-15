@@ -1,0 +1,136 @@
+{
+  "title": "AquaEL UltraMax BT",
+  "config": {
+    "flow_title": "UltraMax BT {address}",
+    "step": {
+      "user": {
+        "title": "AquaEL UltraMax BT",
+        "description": "Válassz szűrőt, vagy add meg a Bluetooth-címét. A beállítás során csak az értékek beolvasása történik. Előbb bontsd a kapcsolatot a telefonos alkalmazásban.",
+        "data": {
+          "address": "Bluetooth-cím"
+        }
+      },
+      "bluetooth_confirm": {
+        "title": "UltraMax BT hozzáadása",
+        "description": "Csatlakozol ehhez az eszközhöz a beállítások beolvasásához? {address} A beállítások nem módosulnak."
+      }
+    },
+    "abort": {
+      "already_configured": "Ez a szűrő már be van állítva.",
+      "already_in_progress": "A beállítás már folyamatban van."
+    },
+    "error": {
+      "cannot_connect": "Bontsd az alkalmazás kapcsolatát, és ellenőrizd az aktív Bluetooth-adaptert vagy proxyt.",
+      "invalid_address": "A Bluetooth-cím formátuma legyen AA:BB:CC:DD:EE:FF.",
+      "incompatible": "Váratlan GATT-profil vagy szűrőbeállítások."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Szűrővezérlés",
+        "description": "Kikapcsolt állapotban a beállítások csak olvashatók. Az engedélyezés a szűrés leállítását is lehetővé teszi. Önmagában nem küld parancsot.",
+        "data": {
+          "allow_control": "A szűrő beállításainak módosítása engedélyezett"
+        }
+      }
+    }
+  },
+  "entity": {
+    "switch": {
+      "filtration": {
+        "name": "Szűrés"
+      },
+      "feeding_enabled": {
+        "name": "Etetési mód"
+      },
+      "timer_1": {
+        "name": "Etetési időzítő 1"
+      },
+      "timer_2": {
+        "name": "Etetési időzítő 2"
+      },
+      "timer_3": {
+        "name": "Etetési időzítő 3"
+      },
+      "timer_4": {
+        "name": "Etetési időzítő 4"
+      }
+    },
+    "time": {
+      "sunrise_start": {
+        "name": "Nappal kezdete"
+      },
+      "sunset_end": {
+        "name": "Nappal vége"
+      },
+      "time_1": {
+        "name": "Etetési idő 1"
+      },
+      "time_2": {
+        "name": "Etetési idő 2"
+      },
+      "time_3": {
+        "name": "Etetési idő 3"
+      },
+      "time_4": {
+        "name": "Etetési idő 4"
+      }
+    },
+    "number": {
+      "day_max": {
+        "name": "Nappali teljesítmény / maximum"
+      },
+      "day_min": {
+        "name": "Nappali minimum"
+      },
+      "night_max": {
+        "name": "Éjszakai teljesítmény / maximum"
+      },
+      "night_min": {
+        "name": "Éjszakai minimum"
+      },
+      "wave_period": {
+        "name": "Hullámperiódus"
+      },
+      "transition": {
+        "name": "Átmenet időtartama"
+      },
+      "feeding_power": {
+        "name": "Etetési teljesítmény"
+      }
+    },
+    "select": {
+      "wave_mode": {
+        "name": "Áramlási mód",
+        "state": {
+          "straight": "Állandó áramlás",
+          "square": "Pulzáló áramlás",
+          "sine": "Lágy hullámzás",
+          "dashed": "Szakaszos áramlás"
+        }
+      },
+      "day_night": {
+        "name": "Napi ütemezés",
+        "state": {
+          "fixed": "FIXED – állandó teljesítmény",
+          "day_night": "D&N – nappal és éjszaka"
+        }
+      }
+    }
+  },
+  "exceptions": {
+    "read_only": {
+      "message": "Csak olvasható mód. Engedélyezd a vezérlést az integráció beállításaiban."
+    },
+    "invalid_setting": {
+      "message": "Ellenőrizd a tartományt és az áramlási módot. A minimum pulzáló, a teljesítmény állandó vagy pulzáló, a periódus pulzáló vagy szakaszos áramlásnál állítható."
+    },
+    "unavailable": {
+      "message": "A szűrő állapota nem ellenőrizhető. Újabb próbálkozás előtt olvasd be újra a beállításokat."
+    },
+    "unverified": {
+      "message": "A parancsot a szűrő nem igazolta vissza. Újabb próbálkozás előtt ellenőrizd a frissített beállításokat."
+    }
+  }
+}

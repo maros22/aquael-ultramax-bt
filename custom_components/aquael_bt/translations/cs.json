@@ -1,23 +1,24 @@
 {
-  "title": "AquaEL UltraMax BT",
+  "title": "AquaEL BT",
   "config": {
-    "flow_title": "UltraMax BT {address}",
+    "flow_title": "{model} {address}",
     "step": {
       "user": {
-        "title": "AquaEL UltraMax BT",
-        "description": "Vyber filtr nebo zadej jeho adresu Bluetooth. Při nastavení se údaje pouze čtou. Nejdřív odpoj aplikaci v telefonu.",
+        "title": "AquaEL BT",
+        "description": "Vyberte zařízení nebo zadejte adresu Bluetooth. Nejprve odpojte aplikaci v telefonu.",
         "data": {
           "address": "Adresa Bluetooth"
         }
       },
       "bluetooth_confirm": {
-        "title": "Přidat UltraMax BT",
-        "description": "Připojit se k zařízení {address} a načíst nastavení? Žádné nastavení se nezmění."
+        "title": "Přidat {model}",
+        "description": "Načíst nastavení zařízení {model} ({address})? Nastavení se nezmění."
       }
     },
     "abort": {
-      "already_configured": "Tento filtr je už nastavený.",
-      "already_in_progress": "Nastavení už probíhá."
+      "already_configured": "Zařízení již bylo přidáno.",
+      "already_in_progress": "Nastavení už probíhá.",
+      "incompatible": "Neočekávaný profil GATT nebo nastavení filtru."
     },
     "error": {
       "cannot_connect": "Odpoj aplikaci a zkontroluj aktivní adaptér Bluetooth nebo proxy.",
@@ -33,7 +34,17 @@
         "data": {
           "allow_control": "Povolit změny nastavení filtru"
         }
+      },
+      "heater": {
+        "title": "Ovládání ohřívače",
+        "description": "Ovládání umožní kartě a automatizacím měnit teplotu, výkon, režim a vypnout ohřev. Samotné povolení nic nezmění.",
+        "data": {
+          "allow_heater_control": "Povolit změny nastavení ohřívače"
+        }
       }
+    },
+    "abort": {
+      "read_only": "Pouze čtení"
     }
   },
   "entity": {
@@ -55,6 +66,15 @@
       },
       "timer_4": {
         "name": "Časovač krmení 4"
+      },
+      "set_heater_enabled": {
+        "name": "Povolit ohřev"
+      },
+      "set_heater_sound": {
+        "name": "Zvukové signály"
+      },
+      "set_heater_alarm": {
+        "name": "Alarm ohřevu"
       }
     },
     "time": {
@@ -75,6 +95,12 @@
       },
       "time_4": {
         "name": "Čas krmení 4"
+      },
+      "set_heater_start": {
+        "name": "Nastavit · Začátek dne"
+      },
+      "set_heater_end": {
+        "name": "Nastavit · Konec dne"
       }
     },
     "number": {
@@ -98,6 +124,21 @@
       },
       "feeding_power": {
         "name": "Výkon při krmení"
+      },
+      "set_heater_day": {
+        "name": "Nastavit · Denní teplota"
+      },
+      "set_heater_night": {
+        "name": "Nastavit · Noční teplota"
+      },
+      "set_heater_limit": {
+        "name": "Nastavit · Maximální výkon"
+      },
+      "set_heater_transition": {
+        "name": "Nastavit · Přechod"
+      },
+      "set_heater_calibration": {
+        "name": "Nastavit · Kalibrace"
       }
     },
     "select": {
@@ -116,6 +157,63 @@
           "fixed": "FIXED – stálý výkon",
           "day_night": "D&N – den a noc"
         }
+      },
+      "set_heater_mode": {
+        "name": "Nastavit · Režim",
+        "state": {
+          "fixed": "Stálá teplota",
+          "day_night": "Den a noc"
+        }
+      },
+      "set_heater_unit": {
+        "name": "Nastavit · Jednotka ohřívače"
+      }
+    },
+    "sensor": {
+      "water_temperature": {
+        "name": "Teplota vody"
+      },
+      "heater_day": {
+        "name": "Denní teplota"
+      },
+      "heater_night": {
+        "name": "Noční teplota"
+      },
+      "heater_limit": {
+        "name": "Maximální výkon"
+      },
+      "heater_mode": {
+        "name": "Režim",
+        "state": {
+          "fixed": "Stálá teplota",
+          "day_night": "Den a noc"
+        }
+      },
+      "heater_start": {
+        "name": "Začátek dne"
+      },
+      "heater_end": {
+        "name": "Konec dne"
+      },
+      "heater_transition": {
+        "name": "Přechod"
+      },
+      "heater_unit": {
+        "name": "Jednotka ohřívače"
+      },
+      "heater_calibration": {
+        "name": "Kalibrace"
+      }
+    },
+    "binary_sensor": {
+      "heater_enabled": {
+        "name": "Ohřev povolen"
+      },
+      "heater_alarm": {
+        "name": "Alarm ohřevu povolen"
+      },
+      "heater_sound": {
+        "name": "Zvukové signály"
       }
     }
   },
@@ -131,6 +229,12 @@
     },
     "unverified": {
       "message": "Příkaz nebyl potvrzen. Před dalším pokusem zkontroluj aktuální nastavení."
+    },
+    "heater_invalid": {
+      "message": "Zkontrolujte rozsah, režim a časy přechodu."
+    },
+    "heater_unavailable": {
+      "message": "Nastavení ohřívače se nepodařilo ověřit. Před další změnou je znovu načtěte."
     }
   }
 }

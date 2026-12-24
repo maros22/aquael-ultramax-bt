@@ -1,23 +1,24 @@
 {
-  "title": "AquaEL UltraMax BT",
+  "title": "AquaEL BT",
   "config": {
-    "flow_title": "UltraMax BT {address}",
+    "flow_title": "{model} {address}",
     "step": {
       "user": {
-        "title": "AquaEL UltraMax BT",
-        "description": "Sélectionnez un filtre ou saisissez son adresse Bluetooth. La configuration se limite à lire les réglages. Déconnectez d’abord l’application du téléphone.",
+        "title": "AquaEL BT",
+        "description": "Sélectionnez un appareil ou saisissez son adresse Bluetooth. Déconnectez d’abord l’application du téléphone.",
         "data": {
           "address": "Adresse Bluetooth"
         }
       },
       "bluetooth_confirm": {
-        "title": "Ajouter UltraMax BT",
-        "description": "Se connecter à {address} pour lire les réglages ? Aucun réglage ne sera modifié."
+        "title": "Ajouter {model}",
+        "description": "Lire les paramètres de {model} ({address}) ? Aucun réglage ne sera modifié."
       }
     },
     "abort": {
-      "already_configured": "Ce filtre est déjà configuré.",
-      "already_in_progress": "La configuration est déjà en cours."
+      "already_configured": "Appareil déjà configuré.",
+      "already_in_progress": "La configuration est déjà en cours.",
+      "incompatible": "Profil GATT ou réglages du filtre inattendus."
     },
     "error": {
       "cannot_connect": "Déconnectez l’application et vérifiez l’adaptateur ou le proxy Bluetooth actif.",
@@ -33,7 +34,17 @@
         "data": {
           "allow_control": "Autoriser la modification des réglages du filtre"
         }
+      },
+      "heater": {
+        "title": "Commandes du chauffage",
+        "description": "La carte et les automatisations peuvent modifier la température, la puissance et le mode et arrêter le chauffage. Cette autorisation seule n’envoie aucune commande.",
+        "data": {
+          "allow_heater_control": "Autoriser les modifications du chauffage"
+        }
       }
+    },
+    "abort": {
+      "read_only": "Lecture seule"
     }
   },
   "entity": {
@@ -55,6 +66,15 @@
       },
       "timer_4": {
         "name": "Minuterie de nourrissage 4"
+      },
+      "set_heater_enabled": {
+        "name": "Activer le chauffage"
+      },
+      "set_heater_sound": {
+        "name": "Signaux sonores"
+      },
+      "set_heater_alarm": {
+        "name": "Alarme de chauffage"
       }
     },
     "time": {
@@ -75,6 +95,12 @@
       },
       "time_4": {
         "name": "Heure de nourrissage 4"
+      },
+      "set_heater_start": {
+        "name": "Régler · Début du jour"
+      },
+      "set_heater_end": {
+        "name": "Régler · Fin du jour"
       }
     },
     "number": {
@@ -98,6 +124,21 @@
       },
       "feeding_power": {
         "name": "Puissance au nourrissage"
+      },
+      "set_heater_day": {
+        "name": "Régler · Température de jour"
+      },
+      "set_heater_night": {
+        "name": "Régler · Température de nuit"
+      },
+      "set_heater_limit": {
+        "name": "Régler · Puissance maximale"
+      },
+      "set_heater_transition": {
+        "name": "Régler · Transition"
+      },
+      "set_heater_calibration": {
+        "name": "Régler · Étalonnage"
       }
     },
     "select": {
@@ -116,6 +157,63 @@
           "fixed": "FIXED – puissance constante",
           "day_night": "D&N – jour et nuit"
         }
+      },
+      "set_heater_mode": {
+        "name": "Régler · Mode",
+        "state": {
+          "fixed": "Température fixe",
+          "day_night": "Jour et nuit"
+        }
+      },
+      "set_heater_unit": {
+        "name": "Régler · Unité du chauffage"
+      }
+    },
+    "sensor": {
+      "water_temperature": {
+        "name": "Température de l’eau"
+      },
+      "heater_day": {
+        "name": "Température de jour"
+      },
+      "heater_night": {
+        "name": "Température de nuit"
+      },
+      "heater_limit": {
+        "name": "Puissance maximale"
+      },
+      "heater_mode": {
+        "name": "Mode",
+        "state": {
+          "fixed": "Température fixe",
+          "day_night": "Jour et nuit"
+        }
+      },
+      "heater_start": {
+        "name": "Début du jour"
+      },
+      "heater_end": {
+        "name": "Fin du jour"
+      },
+      "heater_transition": {
+        "name": "Transition"
+      },
+      "heater_unit": {
+        "name": "Unité du chauffage"
+      },
+      "heater_calibration": {
+        "name": "Étalonnage"
+      }
+    },
+    "binary_sensor": {
+      "heater_enabled": {
+        "name": "Chauffage activé"
+      },
+      "heater_alarm": {
+        "name": "Alarme de chauffage activée"
+      },
+      "heater_sound": {
+        "name": "Signaux sonores"
       }
     }
   },
@@ -131,6 +229,12 @@
     },
     "unverified": {
       "message": "La commande n’a pas été confirmée. Vérifiez les réglages actuels avant de réessayer."
+    },
+    "heater_invalid": {
+      "message": "Vérifiez la plage, le mode et les heures de transition."
+    },
+    "heater_unavailable": {
+      "message": "Relisez les paramètres du chauffage avant de réessayer."
     }
   }
 }

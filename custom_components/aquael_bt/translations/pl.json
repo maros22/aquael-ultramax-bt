@@ -1,23 +1,24 @@
 {
-  "title": "AquaEL UltraMax BT",
+  "title": "AquaEL BT",
   "config": {
-    "flow_title": "UltraMax BT {address}",
+    "flow_title": "{model} {address}",
     "step": {
       "user": {
-        "title": "AquaEL UltraMax BT",
-        "description": "Wybierz filtr lub wpisz jego adres Bluetooth. Podczas konfiguracji ustawienia są tylko odczytywane. Najpierw rozłącz aplikację w telefonie.",
+        "title": "AquaEL BT",
+        "description": "Wybierz urządzenie lub wpisz adres Bluetooth. Najpierw rozłącz aplikację w telefonie.",
         "data": {
           "address": "Adres Bluetooth"
         }
       },
       "bluetooth_confirm": {
-        "title": "Dodaj UltraMax BT",
-        "description": "Połączyć się z urządzeniem {address} i odczytać ustawienia? Żadne ustawienia nie zostaną zmienione."
+        "title": "Dodaj {model}",
+        "description": "Odczytać ustawienia urządzenia {model} ({address})? Ustawienia nie zostaną zmienione."
       }
     },
     "abort": {
-      "already_configured": "Ten filtr jest już skonfigurowany.",
-      "already_in_progress": "Konfiguracja już trwa."
+      "already_configured": "Urządzenie już dodano.",
+      "already_in_progress": "Konfiguracja już trwa.",
+      "incompatible": "Nieoczekiwany profil GATT lub ustawienia filtra."
     },
     "error": {
       "cannot_connect": "Rozłącz aplikację i sprawdź aktywny adapter lub serwer proxy Bluetooth.",
@@ -33,7 +34,17 @@
         "data": {
           "allow_control": "Zezwól na zmianę ustawień filtra"
         }
+      },
+      "heater": {
+        "title": "Sterowanie grzałką",
+        "description": "Karta i automatyzacje mogą zmieniać temperaturę, moc i tryb oraz wyłączyć grzanie. Samo zezwolenie nie wysyła poleceń.",
+        "data": {
+          "allow_heater_control": "Zezwól na zmianę ustawień grzałki"
+        }
       }
+    },
+    "abort": {
+      "read_only": "Tylko odczyt"
     }
   },
   "entity": {
@@ -55,6 +66,15 @@
       },
       "timer_4": {
         "name": "Programator karmienia 4"
+      },
+      "set_heater_enabled": {
+        "name": "Włącz grzanie"
+      },
+      "set_heater_sound": {
+        "name": "Sygnały dźwiękowe"
+      },
+      "set_heater_alarm": {
+        "name": "Alarm grzania"
       }
     },
     "time": {
@@ -75,6 +95,12 @@
       },
       "time_4": {
         "name": "Godzina karmienia 4"
+      },
+      "set_heater_start": {
+        "name": "Ustaw · Początek dnia"
+      },
+      "set_heater_end": {
+        "name": "Ustaw · Koniec dnia"
       }
     },
     "number": {
@@ -98,6 +124,21 @@
       },
       "feeding_power": {
         "name": "Moc podczas karmienia"
+      },
+      "set_heater_day": {
+        "name": "Ustaw · Temperatura dzienna"
+      },
+      "set_heater_night": {
+        "name": "Ustaw · Temperatura nocna"
+      },
+      "set_heater_limit": {
+        "name": "Ustaw · Maksymalna moc"
+      },
+      "set_heater_transition": {
+        "name": "Ustaw · Przejście"
+      },
+      "set_heater_calibration": {
+        "name": "Ustaw · Kalibracja"
       }
     },
     "select": {
@@ -116,6 +157,63 @@
           "fixed": "FIXED – stała moc",
           "day_night": "D&N – dzień i noc"
         }
+      },
+      "set_heater_mode": {
+        "name": "Ustaw · Tryb",
+        "state": {
+          "fixed": "Stała temperatura",
+          "day_night": "Dzień i noc"
+        }
+      },
+      "set_heater_unit": {
+        "name": "Ustaw · Jednostka grzałki"
+      }
+    },
+    "sensor": {
+      "water_temperature": {
+        "name": "Temperatura wody"
+      },
+      "heater_day": {
+        "name": "Temperatura dzienna"
+      },
+      "heater_night": {
+        "name": "Temperatura nocna"
+      },
+      "heater_limit": {
+        "name": "Maksymalna moc"
+      },
+      "heater_mode": {
+        "name": "Tryb",
+        "state": {
+          "fixed": "Stała temperatura",
+          "day_night": "Dzień i noc"
+        }
+      },
+      "heater_start": {
+        "name": "Początek dnia"
+      },
+      "heater_end": {
+        "name": "Koniec dnia"
+      },
+      "heater_transition": {
+        "name": "Przejście"
+      },
+      "heater_unit": {
+        "name": "Jednostka grzałki"
+      },
+      "heater_calibration": {
+        "name": "Kalibracja"
+      }
+    },
+    "binary_sensor": {
+      "heater_enabled": {
+        "name": "Grzanie włączone"
+      },
+      "heater_alarm": {
+        "name": "Alarm grzania włączony"
+      },
+      "heater_sound": {
+        "name": "Sygnały dźwiękowe"
       }
     }
   },
@@ -131,6 +229,12 @@
     },
     "unverified": {
       "message": "Polecenie nie zostało potwierdzone. Przed kolejną próbą sprawdź aktualne ustawienia."
+    },
+    "heater_invalid": {
+      "message": "Sprawdź zakres, tryb i czasy przejścia."
+    },
+    "heater_unavailable": {
+      "message": "Ponownie odczytaj ustawienia grzałki przed kolejną próbą."
     }
   }
 }

@@ -1,23 +1,24 @@
 {
-  "title": "AquaEL UltraMax BT",
+  "title": "AquaEL BT",
   "config": {
-    "flow_title": "UltraMax BT {address}",
+    "flow_title": "{model} {address}",
     "step": {
       "user": {
-        "title": "AquaEL UltraMax BT",
-        "description": "Válassz szűrőt, vagy add meg a Bluetooth-címét. A beállítás során csak az értékek beolvasása történik. Előbb bontsd a kapcsolatot a telefonos alkalmazásban.",
+        "title": "AquaEL BT",
+        "description": "Válassz eszközt vagy add meg a Bluetooth-címét. Előbb bontsd a telefonos alkalmazás kapcsolatát.",
         "data": {
           "address": "Bluetooth-cím"
         }
       },
       "bluetooth_confirm": {
-        "title": "UltraMax BT hozzáadása",
-        "description": "Csatlakozol ehhez az eszközhöz a beállítások beolvasásához? {address} A beállítások nem módosulnak."
+        "title": "{model} hozzáadása",
+        "description": "Beolvasod az eszköz beállításait? {model} ({address}). A beállítások nem változnak."
       }
     },
     "abort": {
-      "already_configured": "Ez a szűrő már be van állítva.",
-      "already_in_progress": "A beállítás már folyamatban van."
+      "already_configured": "Az eszköz már be van állítva.",
+      "already_in_progress": "A beállítás már folyamatban van.",
+      "incompatible": "Váratlan GATT-profil vagy szűrőbeállítások."
     },
     "error": {
       "cannot_connect": "Bontsd az alkalmazás kapcsolatát, és ellenőrizd az aktív Bluetooth-adaptert vagy proxyt.",
@@ -33,7 +34,17 @@
         "data": {
           "allow_control": "A szűrő beállításainak módosítása engedélyezett"
         }
+      },
+      "heater": {
+        "title": "Fűtő vezérlése",
+        "description": "A kártya és az automatizálások módosíthatják a hőmérsékletet, a teljesítményt és az üzemmódot, és kikapcsolhatják a fűtést. Az engedélyezés nem küld parancsot.",
+        "data": {
+          "allow_heater_control": "A fűtő beállításainak módosítása"
+        }
       }
+    },
+    "abort": {
+      "read_only": "Csak olvasás"
     }
   },
   "entity": {
@@ -55,6 +66,15 @@
       },
       "timer_4": {
         "name": "Etetési időzítő 4"
+      },
+      "set_heater_enabled": {
+        "name": "Fűtés engedélyezése"
+      },
+      "set_heater_sound": {
+        "name": "Hangjelzések"
+      },
+      "set_heater_alarm": {
+        "name": "Fűtési riasztás"
       }
     },
     "time": {
@@ -75,6 +95,12 @@
       },
       "time_4": {
         "name": "Etetési idő 4"
+      },
+      "set_heater_start": {
+        "name": "Beállítás · Nappal kezdete"
+      },
+      "set_heater_end": {
+        "name": "Beállítás · Nappal vége"
       }
     },
     "number": {
@@ -98,6 +124,21 @@
       },
       "feeding_power": {
         "name": "Etetési teljesítmény"
+      },
+      "set_heater_day": {
+        "name": "Beállítás · Nappali hőmérséklet"
+      },
+      "set_heater_night": {
+        "name": "Beállítás · Éjszakai hőmérséklet"
+      },
+      "set_heater_limit": {
+        "name": "Beállítás · Maximális teljesítmény"
+      },
+      "set_heater_transition": {
+        "name": "Beállítás · Átmenet"
+      },
+      "set_heater_calibration": {
+        "name": "Beállítás · Kalibrálás"
       }
     },
     "select": {
@@ -116,6 +157,63 @@
           "fixed": "FIXED – állandó teljesítmény",
           "day_night": "D&N – nappal és éjszaka"
         }
+      },
+      "set_heater_mode": {
+        "name": "Beállítás · Üzemmód",
+        "state": {
+          "fixed": "Állandó hőmérséklet",
+          "day_night": "Nappal és éjszaka"
+        }
+      },
+      "set_heater_unit": {
+        "name": "Beállítás · Fűtő mértékegysége"
+      }
+    },
+    "sensor": {
+      "water_temperature": {
+        "name": "Vízhőmérséklet"
+      },
+      "heater_day": {
+        "name": "Nappali hőmérséklet"
+      },
+      "heater_night": {
+        "name": "Éjszakai hőmérséklet"
+      },
+      "heater_limit": {
+        "name": "Maximális teljesítmény"
+      },
+      "heater_mode": {
+        "name": "Üzemmód",
+        "state": {
+          "fixed": "Állandó hőmérséklet",
+          "day_night": "Nappal és éjszaka"
+        }
+      },
+      "heater_start": {
+        "name": "Nappal kezdete"
+      },
+      "heater_end": {
+        "name": "Nappal vége"
+      },
+      "heater_transition": {
+        "name": "Átmenet"
+      },
+      "heater_unit": {
+        "name": "Fűtő mértékegysége"
+      },
+      "heater_calibration": {
+        "name": "Kalibrálás"
+      }
+    },
+    "binary_sensor": {
+      "heater_enabled": {
+        "name": "Fűtés engedélyezve"
+      },
+      "heater_alarm": {
+        "name": "Fűtési riasztás engedélyezve"
+      },
+      "heater_sound": {
+        "name": "Hangjelzések"
       }
     }
   },
@@ -131,6 +229,12 @@
     },
     "unverified": {
       "message": "A parancsot a szűrő nem igazolta vissza. Újabb próbálkozás előtt ellenőrizd a frissített beállításokat."
+    },
+    "heater_invalid": {
+      "message": "Ellenőrizd a tartományt, az üzemmódot és az átmeneti időket."
+    },
+    "heater_unavailable": {
+      "message": "Újabb próbálkozás előtt olvasd be újra a fűtő beállításait."
     }
   }
 }

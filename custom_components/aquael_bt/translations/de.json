@@ -1,23 +1,24 @@
 {
-  "title": "AquaEL UltraMax BT",
+  "title": "AquaEL BT",
   "config": {
-    "flow_title": "UltraMax BT {address}",
+    "flow_title": "{model} {address}",
     "step": {
       "user": {
-        "title": "AquaEL UltraMax BT",
-        "description": "Wähle einen Filter oder gib seine Bluetooth-Adresse ein. Beim Einrichten werden die Einstellungen nur gelesen. Trenne zuerst die Verbindung zur App auf dem Smartphone.",
+        "title": "AquaEL BT",
+        "description": "Gerät wählen oder Bluetooth-Adresse eingeben. Zuerst die App auf dem Telefon trennen.",
         "data": {
           "address": "Bluetooth-Adresse"
         }
       },
       "bluetooth_confirm": {
-        "title": "UltraMax BT hinzufügen",
-        "description": "Mit {address} verbinden und Einstellungen lesen? Es werden keine Einstellungen geändert."
+        "title": "{model} hinzufügen",
+        "description": "Einstellungen von {model} ({address}) lesen? Es werden keine Einstellungen geändert."
       }
     },
     "abort": {
-      "already_configured": "Dieser Filter ist bereits eingerichtet.",
-      "already_in_progress": "Die Einrichtung läuft bereits."
+      "already_configured": "Gerät bereits eingerichtet.",
+      "already_in_progress": "Die Einrichtung läuft bereits.",
+      "incompatible": "Unerwartetes GATT-Profil oder unerwartete Filtereinstellungen."
     },
     "error": {
       "cannot_connect": "Trenne die Verbindung zur App und prüfe den aktiven Bluetooth-Adapter oder Proxy.",
@@ -33,7 +34,17 @@
         "data": {
           "allow_control": "Änderungen an den Filtereinstellungen erlauben"
         }
+      },
+      "heater": {
+        "title": "Heizer steuern",
+        "description": "Karte und Automationen können Temperatur, Leistung und Modus ändern und die Heizung ausschalten. Die Freigabe sendet keine Befehle.",
+        "data": {
+          "allow_heater_control": "Änderungen an den Heizereinstellungen erlauben"
+        }
       }
+    },
+    "abort": {
+      "read_only": "Nur Lesen"
     }
   },
   "entity": {
@@ -55,6 +66,15 @@
       },
       "timer_4": {
         "name": "Fütterungstimer 4"
+      },
+      "set_heater_enabled": {
+        "name": "Heizung aktivieren"
+      },
+      "set_heater_sound": {
+        "name": "Signaltöne"
+      },
+      "set_heater_alarm": {
+        "name": "Heizalarm"
       }
     },
     "time": {
@@ -75,6 +95,12 @@
       },
       "time_4": {
         "name": "Fütterungszeit 4"
+      },
+      "set_heater_start": {
+        "name": "Einstellen · Tagesbeginn"
+      },
+      "set_heater_end": {
+        "name": "Einstellen · Tagesende"
       }
     },
     "number": {
@@ -98,6 +124,21 @@
       },
       "feeding_power": {
         "name": "Leistung beim Füttern"
+      },
+      "set_heater_day": {
+        "name": "Einstellen · Tagestemperatur"
+      },
+      "set_heater_night": {
+        "name": "Einstellen · Nachttemperatur"
+      },
+      "set_heater_limit": {
+        "name": "Einstellen · Maximale Leistung"
+      },
+      "set_heater_transition": {
+        "name": "Einstellen · Übergang"
+      },
+      "set_heater_calibration": {
+        "name": "Einstellen · Kalibrierung"
       }
     },
     "select": {
@@ -116,6 +157,63 @@
           "fixed": "FIXED – konstante Leistung",
           "day_night": "D&N – Tag und Nacht"
         }
+      },
+      "set_heater_mode": {
+        "name": "Einstellen · Modus",
+        "state": {
+          "fixed": "Feste Temperatur",
+          "day_night": "Tag und Nacht"
+        }
+      },
+      "set_heater_unit": {
+        "name": "Einstellen · Temperatureinheit"
+      }
+    },
+    "sensor": {
+      "water_temperature": {
+        "name": "Wassertemperatur"
+      },
+      "heater_day": {
+        "name": "Tagestemperatur"
+      },
+      "heater_night": {
+        "name": "Nachttemperatur"
+      },
+      "heater_limit": {
+        "name": "Maximale Leistung"
+      },
+      "heater_mode": {
+        "name": "Modus",
+        "state": {
+          "fixed": "Feste Temperatur",
+          "day_night": "Tag und Nacht"
+        }
+      },
+      "heater_start": {
+        "name": "Tagesbeginn"
+      },
+      "heater_end": {
+        "name": "Tagesende"
+      },
+      "heater_transition": {
+        "name": "Übergang"
+      },
+      "heater_unit": {
+        "name": "Temperatureinheit"
+      },
+      "heater_calibration": {
+        "name": "Kalibrierung"
+      }
+    },
+    "binary_sensor": {
+      "heater_enabled": {
+        "name": "Heizung aktiviert"
+      },
+      "heater_alarm": {
+        "name": "Heizalarm aktiviert"
+      },
+      "heater_sound": {
+        "name": "Signaltöne"
       }
     }
   },
@@ -131,6 +229,12 @@
     },
     "unverified": {
       "message": "Der Befehl wurde nicht bestätigt. Prüfe vor dem nächsten Versuch die aktuellen Einstellungen."
+    },
+    "heater_invalid": {
+      "message": "Bereich, Modus und Übergangszeiten prüfen."
+    },
+    "heater_unavailable": {
+      "message": "Einstellungen vor einem erneuten Versuch neu auslesen."
     }
   }
 }

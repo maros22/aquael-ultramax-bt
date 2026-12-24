@@ -111,7 +111,7 @@ if(params.has('tests')){
       const count=sent.length;
       const wait=card.submitSetting();el.save.click();await wait;
       const target=card.ids[key];
-      log(key,el.feedback.dataset.kind==='ok'&&sent.length===count+1&&JSON.stringify(sent.at(-1))===JSON.stringify([d,s,data,{entity_id:target}]));
+      log(key,el.feedback.dataset.kind==='ok'&&el.feedback.textContent.startsWith(card.ui.t.saved+' · ')&&sent.length===count+1&&JSON.stringify(sent.at(-1))===JSON.stringify([d,s,data,{entity_id:target}]));
     }
     reset();const previous=handler;
     handler=async()=>{throw new Error('test odmietnutia')};
@@ -324,18 +324,18 @@ if(params.has('tests')){
       const f=panel.heatField.firstChild;
       f.value=v;f.oninput();
     };
-    pick('heater_day','35');panel.heatAck.click();
+    pick('heater_day','35');
     log('reject out of range',panel.heatSave.disabled);
     pick('heater_unit','°F');
-    log('requires confirmation',panel.heatSave.disabled&&!sentHeat.length);
-    panel.heatAck.click();panel.heatSave.click();panel.heatSave.click();
+    log('save without confirmation',!panel.heatPanel.querySelector('input[type=checkbox]')&&!panel.heatSave.disabled&&!sentHeat.length);
+    panel.heatSave.click();panel.heatSave.click();
     await new Promise(resolve=>setTimeout(resolve,30));
     log('one unit change',JSON.stringify(sentHeat)===JSON.stringify([['select','select_option',{option:'°F'},'select.h1_set_heater_unit']]));
-    log('confirmed only selected',panel.heatResult.dataset.ok==='true'&&heated.states['sensor.h2_heater_unit'].state==='°C');
+    log('confirmed only selected',panel.heatResult.textContent==='Uložené · °F'&&panel.heatResult.dataset.ok==='true'&&heated.states['sensor.h2_heater_unit'].state==='°C');
     panel.heatField.firstChild.value='°C';
     panel.heatField.firstChild.oninput();
-    log('old verification cleared',!panel.heatResult.textContent&&panel.heatSave.disabled);
-    pick('heater_enabled','off');panel.heatAck.click();
+    log('old result cleared',!panel.heatResult.textContent&&!panel.heatSave.disabled&&sentHeat.length===1);
+    pick('heater_enabled','off');
     heated.states['number.h1_set_heater_day'].state='23.9';combo.hass=heated;
     log('stale heater rejected',panel.heatSave.disabled&&sentHeat.length===1);
     panel.heatClose.click();
@@ -343,6 +343,21 @@ if(params.has('tests')){
     log('disconnected heater',panel.heatControls.hidden);
     heated.connected=true;combo.hass=heated;
     panel.tempRow.click();
+    combo.setConfig({device_id:'left',heater_device_id:'h1',language:'cs',compact:true});
+    const cs=combo.el;
+    cs.heatControls.click();
+    cs.heatKey.value='heater_unit';
+    cs.heatKey.onchange();
+    const unitField=cs.heatField.firstChild;
+    unitField.value='°C';unitField.oninput();
+    log('Czech save enabled',!cs.heatSave.disabled&&cs.heatSave.textContent==='Uložit'&&sentHeat.length===1);
+    await cs.heatSave.onclick();
+    log('Czech saved',cs.heatResult.textContent==='Uloženo · °C'&&cs.heatSave.disabled&&sentHeat.length===2);
+    cs.heatField.firstChild.value='°F';cs.heatField.firstChild.oninput();
+    heated.callService=async()=>{throw new Error('test')};
+    await cs.heatSave.onclick();
+    log('no success on error',cs.heatResult.dataset.ok==='false'&&!cs.heatResult.textContent.includes('Uloženo'));
+    cs.heatClose.click();
     result.textContent+=' • DONE';
   }catch(e){result.textContent+=' FAIL '+String(e)+' '+e.stack}
 }

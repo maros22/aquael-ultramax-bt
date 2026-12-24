@@ -13,6 +13,10 @@ files = [
         "__init__.py",
         "config_flow.py",
         "coordinator.py",
+        "heater.py",
+        "heater_control.py",
+        "binary_sensor.py",
+        "sensor.py",
         "entity.py",
         "number.py",
         "protocol.py",
@@ -48,7 +52,7 @@ print(out.name, len(files))
 
 card = Path("www/aquael-bt/aquael-card.js")
 assert (ROOT / card).is_file()
-with ZipFile(ROOT / "dist" / "aquael-card-1.3.0.zip", "w", compression=ZIP_DEFLATED) as z:
+with ZipFile(ROOT / "dist" / "aquael-card-1.5.0.zip", "w", compression=ZIP_DEFLATED) as z:
     z.write(ROOT / card, card.as_posix())
 with ZipFile(ROOT / "dist" / f"aquael-ultramax-bt-{version}.zip", "w", compression=ZIP_DEFLATED) as z:
     for name in [*files, card]:

@@ -1,4 +1,4 @@
-/** AquaEL UltraMax BT • Lovelace card 1.5.1 • explicit controls and verified updates. */
+/** AquaEL UltraMax BT • Lovelace card 1.5.2 • explicit controls and verified updates. */
 const PHOTO = "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI1MTIiIGhlaWdodD0iNTEyIiB2aWV3Qm94PSIwIDAgNTEyIDUxMiI+CjxkZWZzPgo8bGluZWFyR3JhZGllbnQgaWQ9InNoZWxsIiB4MT0iMCIgeDI9IjEiIHkxPSIwIiB5Mj0iMCI+PHN0b3Agc3RvcC1jb2xvcj0iIzExMzA0YSIvPjxzdG9wIG9mZnNldD0iLjIiIHN0b3AtY29sb3I9IiMyOTUyNmEiLz48c3RvcCBvZmZzZXQ9Ii40NCIgc3RvcC1jb2xvcj0iIzE0Mzg0ZSIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzA4MWMzMCIvPjwvbGluZWFyR3JhZGllbnQ+CjxsaW5lYXJHcmFkaWVudCBpZD0idGVhbCIgeDE9IjAiIHgyPSIxIiB5MT0iMCIgeTI9IjEiPjxzdG9wIHN0b3AtY29sb3I9IiM5OGY5ZGIiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMwZGI5YzgiLz48L2xpbmVhckdyYWRpZW50Pgo8bGluZWFyR3JhZGllbnQgaWQ9InNlYSIgeDE9IjAiIHgyPSIuOCIgeTE9IjAiIHkyPSIxIj48c3RvcCBzdG9wLWNvbG9yPSIjZTBmZmY2Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjNjNkNWRjIi8+PC9saW5lYXJHcmFkaWVudD4KPC9kZWZzPgo8Y2lyY2xlIGN4PSIyNTYiIGN5PSIyNTYiIHI9IjI0OCIgZmlsbD0idXJsKCNzZWEpIi8+CjxlbGxpcHNlIGN4PSIyNTYiIGN5PSI0MzkiIHJ4PSIxMTkiIHJ5PSIxMyIgZmlsbD0iIzE4NDU1YSIgb3BhY2l0eT0iLjE4Ii8+CjxnIHN0cm9rZT0iIzBjMjUzYSIgc3Ryb2tlLXdpZHRoPSIyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTk3IDE0M1Y5NlExOTcgNjkgMTY4IDY5aC0zM20xODAgNzRWOTZRMzE1IDY5IDM0NCA2OWgzMyIvPjwvZz4KPHBhdGggZD0iTTE0NyA2OWgtMTVtMjMzIDBoMTUiIHN0cm9rZT0iIzIyNjA3NiIgc3Ryb2tlLXdpZHRoPSIzNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CjxnIGZpbGw9IiMxMzJkNDEiPjxyZWN0IHg9IjE2NiIgeT0iOTUiIHdpZHRoPSI2MCIgaGVpZ2h0PSI0MiIgcng9IjkiLz48cmVjdCB4PSIyODYiIHk9Ijk1IiB3aWR0aD0iNjAiIGhlaWdodD0iNDIiIHJ4PSI5Ii8+PC9nPgo8cGF0aCBkPSJNMTY5IDExMGg1NG02NiAwaDU0IiBzdHJva2U9IiMzMWRhY2EiIHN0cm9rZS13aWR0aD0iMTAiLz4KPHBhdGggZD0iTTEyMiAxNzhoMjY4bC0xOSAyMjhjLTEgMjYtNDAgMzMtMTE1IDMzcy0xMTQtNy0xMTUtMzN6IiBmaWxsPSJ1cmwoI3NoZWxsKSIvPgo8cGF0aCBkPSJNMTQ4IDIxOWwxMyAxNzdtMjAzLTE3Ny0xMyAxNzciIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzcyOTZhYiIgc3Ryb2tlLXdpZHRoPSI3IiBzdHJva2UtbGluZWNhcD0icm91bmQiIG9wYWNpdHk9Ii40Ii8+CjxyZWN0IHg9IjEwNyIgeT0iMTI1IiB3aWR0aD0iMjk4IiBoZWlnaHQ9IjgwIiByeD0iMzEiIGZpbGw9IiMwYjIzMzgiLz4KPHJlY3QgeD0iMTE5IiB5PSIxMzMiIHdpZHRoPSIyNzQiIGhlaWdodD0iNDIiIHJ4PSIyMCIgZmlsbD0iIzMxNTk3NiIvPgo8cGF0aCBkPSJNMTE0IDE5MGgyODQiIHN0cm9rZT0iIzJhY2NiZCIgc3Ryb2tlLXdpZHRoPSI3Ii8+CjxyZWN0IHg9IjIxOCIgeT0iMTM4IiB3aWR0aD0iNzYiIGhlaWdodD0iMjgiIHJ4PSIxNCIgZmlsbD0iIzA3MWYzNCIvPgo8Y2lyY2xlIGN4PSIyNTYiIGN5PSIxNTIiIHI9IjciIGZpbGw9IiM3OGZmY2UiLz4KPGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ1cmwoI3RlYWwpIiBzdHJva2Utd2lkdGg9IjE1IiBzdHJva2UtbGluZWNhcD0icm91bmQiPgo8cGF0aCBkPSJNMTg5IDI5MnEzMS0yOSA2NyAwdDY3IDBtLTEzNCA0MHEzMS0yOSA2NyAwdDY3IDAiLz4KPC9nPjwvc3ZnPgo=";
 const TAG = "aquael-ultramax-card";
 const names = {
@@ -1253,7 +1253,7 @@ const writeText={
     "alarm": "Alarm kúrenia",
     "new": "Nová hodnota",
     "failed": "Zmena nebola potvrdená. Skontroluj aktuálne nastavenie.",
-    "flow": "Teploty zadávaj v °C. Pred zapnutím over prietok vody."
+    "temperatureHint": "Teploty zadávaj v °C."
   },
   "cs": {
     "title": "Ovládání ohřívače",
@@ -1261,7 +1261,7 @@ const writeText={
     "alarm": "Alarm ohřevu",
     "new": "Nová hodnota",
     "failed": "Změna nebyla potvrzena. Zkontrolujte aktuální nastavení.",
-    "flow": "Teploty zadávejte v °C. Před zapnutím ověřte průtok vody."
+    "temperatureHint": "Teploty zadávejte v °C."
   },
   "en": {
     "title": "Heater controls",
@@ -1269,7 +1269,7 @@ const writeText={
     "alarm": "Heating alarm",
     "new": "New value",
     "failed": "Change not confirmed. Check the current setting.",
-    "flow": "Enter temperatures in °C. Check water flow before enabling heating."
+    "temperatureHint": "Enter temperatures in °C."
   },
   "de": {
     "title": "Heizer steuern",
@@ -1277,7 +1277,7 @@ const writeText={
     "alarm": "Heizalarm",
     "new": "Neuer Wert",
     "failed": "Änderung nicht bestätigt. Aktuellen Wert prüfen.",
-    "flow": "Temperaturen in °C eingeben. Vor dem Einschalten den Wasserdurchfluss prüfen."
+    "temperatureHint": "Temperaturen in °C eingeben."
   },
   "fr": {
     "title": "Commandes du chauffage",
@@ -1285,7 +1285,7 @@ const writeText={
     "alarm": "Alarme de chauffage",
     "new": "Nouvelle valeur",
     "failed": "Modification non confirmée. Vérifiez le réglage actuel.",
-    "flow": "Saisissez les températures en °C. Vérifiez le débit avant la mise en marche."
+    "temperatureHint": "Saisissez les températures en °C."
   },
   "pl": {
     "title": "Sterowanie grzałką",
@@ -1293,7 +1293,7 @@ const writeText={
     "alarm": "Alarm grzania",
     "new": "Nowa wartość",
     "failed": "Nie potwierdzono zmiany. Sprawdź bieżące ustawienie.",
-    "flow": "Podaj temperaturę w °C. Przed włączeniem sprawdź przepływ wody."
+    "temperatureHint": "Podaj temperaturę w °C."
   },
   "hu": {
     "title": "Fűtő vezérlése",
@@ -1301,7 +1301,7 @@ const writeText={
     "alarm": "Fűtési riasztás",
     "new": "Új érték",
     "failed": "A változtatás nem igazolt. Ellenőrizd az aktuális értéket.",
-    "flow": "A hőmérsékletet °C-ban add meg. Bekapcsolás előtt ellenőrizd a vízáramlást."
+    "temperatureHint": "A hőmérsékletet °C-ban add meg."
   }
 };
 const heatDomains={
@@ -1337,7 +1337,7 @@ function controlMarkup(lang){
       <div class="current"><span>${t.current}</span><b id="heatCurrent"></b></div>
       <label id="heatLabel" for="heatInput">${w.new}</label>
       <div id="heatField"></div>
-      <div class="tip" id="heatNote">${w.flow}</div>
+      <div class="tip" id="heatNote">${w.temperatureHint}</div>
       <div id="heatResult" role="status" aria-live="polite"></div>
       <div class="actions"><button id="heatCancel">${t.cancel}</button>
       <button id="heatSave" disabled>${t.save}</button></div>
@@ -2278,7 +2278,7 @@ class UltraMax extends HTMLElement{
     input.required=true;
     input.value=type==='time'?value.slice(0,5):value;
     e.heatField.replaceChildren(input,unit||'');
-    e.heatNote.hidden=!['heater_enabled','heater_day','heater_night','heater_calibration'].includes(k);
+    e.heatNote.hidden=!['heater_day','heater_night','heater_calibration'].includes(k);
     const target=()=>type==='time'?input.value.slice(0,5)+':00':input.value;
     const matches=(a,b)=>type==='number'?Number(a)===Number(b):a===b;
     const review=()=>{

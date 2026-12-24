@@ -1,4 +1,4 @@
-/** AquaEL UltraMax BT • Lovelace card 1.3.0 • explicit controls and verified updates. */
+/** AquaEL UltraMax BT • Lovelace card 1.5.0 • explicit controls and verified updates. */
 const PHOTO = "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI1MTIiIGhlaWdodD0iNTEyIiB2aWV3Qm94PSIwIDAgNTEyIDUxMiI+CjxkZWZzPgo8bGluZWFyR3JhZGllbnQgaWQ9InNoZWxsIiB4MT0iMCIgeDI9IjEiIHkxPSIwIiB5Mj0iMCI+PHN0b3Agc3RvcC1jb2xvcj0iIzExMzA0YSIvPjxzdG9wIG9mZnNldD0iLjIiIHN0b3AtY29sb3I9IiMyOTUyNmEiLz48c3RvcCBvZmZzZXQ9Ii40NCIgc3RvcC1jb2xvcj0iIzE0Mzg0ZSIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzA4MWMzMCIvPjwvbGluZWFyR3JhZGllbnQ+CjxsaW5lYXJHcmFkaWVudCBpZD0idGVhbCIgeDE9IjAiIHgyPSIxIiB5MT0iMCIgeTI9IjEiPjxzdG9wIHN0b3AtY29sb3I9IiM5OGY5ZGIiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMwZGI5YzgiLz48L2xpbmVhckdyYWRpZW50Pgo8bGluZWFyR3JhZGllbnQgaWQ9InNlYSIgeDE9IjAiIHgyPSIuOCIgeTE9IjAiIHkyPSIxIj48c3RvcCBzdG9wLWNvbG9yPSIjZTBmZmY2Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjNjNkNWRjIi8+PC9saW5lYXJHcmFkaWVudD4KPC9kZWZzPgo8Y2lyY2xlIGN4PSIyNTYiIGN5PSIyNTYiIHI9IjI0OCIgZmlsbD0idXJsKCNzZWEpIi8+CjxlbGxpcHNlIGN4PSIyNTYiIGN5PSI0MzkiIHJ4PSIxMTkiIHJ5PSIxMyIgZmlsbD0iIzE4NDU1YSIgb3BhY2l0eT0iLjE4Ii8+CjxnIHN0cm9rZT0iIzBjMjUzYSIgc3Ryb2tlLXdpZHRoPSIyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTk3IDE0M1Y5NlExOTcgNjkgMTY4IDY5aC0zM20xODAgNzRWOTZRMzE1IDY5IDM0NCA2OWgzMyIvPjwvZz4KPHBhdGggZD0iTTE0NyA2OWgtMTVtMjMzIDBoMTUiIHN0cm9rZT0iIzIyNjA3NiIgc3Ryb2tlLXdpZHRoPSIzNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CjxnIGZpbGw9IiMxMzJkNDEiPjxyZWN0IHg9IjE2NiIgeT0iOTUiIHdpZHRoPSI2MCIgaGVpZ2h0PSI0MiIgcng9IjkiLz48cmVjdCB4PSIyODYiIHk9Ijk1IiB3aWR0aD0iNjAiIGhlaWdodD0iNDIiIHJ4PSI5Ii8+PC9nPgo8cGF0aCBkPSJNMTY5IDExMGg1NG02NiAwaDU0IiBzdHJva2U9IiMzMWRhY2EiIHN0cm9rZS13aWR0aD0iMTAiLz4KPHBhdGggZD0iTTEyMiAxNzhoMjY4bC0xOSAyMjhjLTEgMjYtNDAgMzMtMTE1IDMzcy0xMTQtNy0xMTUtMzN6IiBmaWxsPSJ1cmwoI3NoZWxsKSIvPgo8cGF0aCBkPSJNMTQ4IDIxOWwxMyAxNzdtMjAzLTE3Ny0xMyAxNzciIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzcyOTZhYiIgc3Ryb2tlLXdpZHRoPSI3IiBzdHJva2UtbGluZWNhcD0icm91bmQiIG9wYWNpdHk9Ii40Ii8+CjxyZWN0IHg9IjEwNyIgeT0iMTI1IiB3aWR0aD0iMjk4IiBoZWlnaHQ9IjgwIiByeD0iMzEiIGZpbGw9IiMwYjIzMzgiLz4KPHJlY3QgeD0iMTE5IiB5PSIxMzMiIHdpZHRoPSIyNzQiIGhlaWdodD0iNDIiIHJ4PSIyMCIgZmlsbD0iIzMxNTk3NiIvPgo8cGF0aCBkPSJNMTE0IDE5MGgyODQiIHN0cm9rZT0iIzJhY2NiZCIgc3Ryb2tlLXdpZHRoPSI3Ii8+CjxyZWN0IHg9IjIxOCIgeT0iMTM4IiB3aWR0aD0iNzYiIGhlaWdodD0iMjgiIHJ4PSIxNCIgZmlsbD0iIzA3MWYzNCIvPgo8Y2lyY2xlIGN4PSIyNTYiIGN5PSIxNTIiIHI9IjciIGZpbGw9IiM3OGZmY2UiLz4KPGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ1cmwoI3RlYWwpIiBzdHJva2Utd2lkdGg9IjE1IiBzdHJva2UtbGluZWNhcD0icm91bmQiPgo8cGF0aCBkPSJNMTg5IDI5MnEzMS0yOSA2NyAwdDY3IDBtLTEzNCA0MHEzMS0yOSA2NyAwdDY3IDAiLz4KPC9nPjwvc3ZnPgo=";
 const TAG = "aquael-ultramax-card";
 const names = {
@@ -1073,6 +1073,354 @@ const suffixes = {
     "day_night": "napi_utemezes"
   }
 };
+const heatPicture=`<svg viewBox="0 0 80 80" fill="none" aria-hidden="true">
+<defs><linearGradient id="glass" x1="30" x2="46" y1="0" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#b9dded"/><stop offset=".23" stop-color="#405767"/><stop offset=".76" stop-color="#0d2539"/><stop offset="1" stop-color="#91bacc"/></linearGradient></defs>
+<g transform="rotate(19 40 40)"><path d="M37 13V9Q37 4 43 4h8" stroke="#698a99" stroke-width="3.5" stroke-linecap="round"/>
+<rect x="30" y="12" width="15" height="59" rx="7.5" fill="url(#glass)" stroke="#d6faff" stroke-width=".8"/>
+<rect x="28" y="11" width="19" height="17" rx="5" fill="#15293b" stroke="#9cccd6"/>
+<path d="M29 24h17" stroke="#5fead3" stroke-width="2"/><circle cx="37.5" cy="17.5" r="2" fill="#ffb356"/>
+<path d="M34 33l7 3-7 3 7 3-7 3 7 3-7 3 7 3-7 3 7 3-7 3" stroke="#ffba6f" stroke-width="2" stroke-linejoin="round"/>
+<path d="M32 29v34" stroke="white" opacity=".55"/></g>
+<path d="M50 56q-4-4 0-9t0-9m8 16q-4-4 0-9t0-9m8 16q-4-4 0-9t0-9" stroke="#ffb56b" stroke-width="2.8" stroke-linecap="round"/></svg>`;
+
+const heatText={
+  "sk": {
+    "water_temperature": "Teplota vody",
+    "heater_day": "Denná teplota",
+    "heater_night": "Nočná teplota",
+    "heater_limit": "Maximálny výkon",
+    "heater_mode": "Režim",
+    "heater_start": "Začiatok dňa",
+    "heater_end": "Koniec dňa",
+    "heater_transition": "Prechod",
+    "heater_unit": "Jednotka ohrievača",
+    "heater_calibration": "Kalibrácia",
+    "heater_enabled": "Kúrenie povolené",
+    "heater_alarm": "Alarm kúrenia povolený",
+    "heater_sound": "Zvukové signály",
+    "heater": "Ohrievač",
+    "readonly": "Iba na čítanie",
+    "disabled": "Kúrenie vypnuté",
+    "offline": "Nedostupný",
+    "auto": "Automaticky",
+    "hide": "Skryť",
+    "solo": "Iba ohrievač",
+    "history": "História teploty",
+    "tip": "Ohrievač sa zobrazí automaticky pri jednom filtri a jednom ohrievači. Pri viacerých vyber zariadenie."
+  },
+  "en": {
+    "water_temperature": "Water temperature",
+    "heater_day": "Day temperature",
+    "heater_night": "Night temperature",
+    "heater_limit": "Maximum power",
+    "heater_mode": "Mode",
+    "heater_start": "Day start",
+    "heater_end": "Day end",
+    "heater_transition": "Transition",
+    "heater_unit": "Heater unit",
+    "heater_calibration": "Calibration",
+    "heater_enabled": "Heating enabled",
+    "heater_alarm": "Heating alarm enabled",
+    "heater_sound": "Sound signals",
+    "heater": "Heater",
+    "readonly": "Read only",
+    "disabled": "Heating disabled",
+    "offline": "Unavailable",
+    "auto": "Automatic",
+    "hide": "Hide",
+    "solo": "Heater only",
+    "history": "Temperature history",
+    "tip": "One heater appears automatically with one filter. For multiple devices, choose a heater."
+  },
+  "cs": {
+    "water_temperature": "Teplota vody",
+    "heater_day": "Denní teplota",
+    "heater_night": "Noční teplota",
+    "heater_limit": "Maximální výkon",
+    "heater_mode": "Režim",
+    "heater_start": "Začátek dne",
+    "heater_end": "Konec dne",
+    "heater_transition": "Přechod",
+    "heater_unit": "Jednotka ohřívače",
+    "heater_calibration": "Kalibrace",
+    "heater_enabled": "Ohřev povolen",
+    "heater_alarm": "Alarm ohřevu povolen",
+    "heater_sound": "Zvukové signály",
+    "heater": "Ohřívač",
+    "readonly": "Pouze čtení",
+    "disabled": "Ohřev vypnut",
+    "offline": "Nedostupný",
+    "auto": "Automaticky",
+    "hide": "Skrýt",
+    "solo": "Pouze ohřívač",
+    "history": "Historie teploty",
+    "tip": "Jeden ohřívač se zobrazí automaticky s jedním filtrem. Při více zařízeních vyberte ohřívač."
+  },
+  "de": {
+    "water_temperature": "Wassertemperatur",
+    "heater_day": "Tagestemperatur",
+    "heater_night": "Nachttemperatur",
+    "heater_limit": "Maximale Leistung",
+    "heater_mode": "Modus",
+    "heater_start": "Tagesbeginn",
+    "heater_end": "Tagesende",
+    "heater_transition": "Übergang",
+    "heater_unit": "Temperatureinheit",
+    "heater_calibration": "Kalibrierung",
+    "heater_enabled": "Heizung aktiviert",
+    "heater_alarm": "Heizalarm aktiviert",
+    "heater_sound": "Signaltöne",
+    "heater": "Heizer",
+    "readonly": "Nur Lesen",
+    "disabled": "Heizung deaktiviert",
+    "offline": "Nicht verfügbar",
+    "auto": "Automatisch",
+    "hide": "Ausblenden",
+    "solo": "Nur Heizer",
+    "history": "Temperaturverlauf",
+    "tip": "Ein einzelner Heizer erscheint automatisch bei einem Filter. Bei mehreren Geräten bitte den Heizer auswählen."
+  },
+  "fr": {
+    "water_temperature": "Température de l’eau",
+    "heater_day": "Température de jour",
+    "heater_night": "Température de nuit",
+    "heater_limit": "Puissance maximale",
+    "heater_mode": "Mode",
+    "heater_start": "Début du jour",
+    "heater_end": "Fin du jour",
+    "heater_transition": "Transition",
+    "heater_unit": "Unité du chauffage",
+    "heater_calibration": "Étalonnage",
+    "heater_enabled": "Chauffage activé",
+    "heater_alarm": "Alarme de chauffage activée",
+    "heater_sound": "Signaux sonores",
+    "heater": "Chauffage",
+    "readonly": "Lecture seule",
+    "disabled": "Chauffage désactivé",
+    "offline": "Indisponible",
+    "auto": "Automatique",
+    "hide": "Masquer",
+    "solo": "Chauffage seul",
+    "history": "Historique de température",
+    "tip": "Un seul chauffage apparaît automatiquement avec un seul filtre. Pour plusieurs appareils, choisissez le chauffage."
+  },
+  "pl": {
+    "water_temperature": "Temperatura wody",
+    "heater_day": "Temperatura dzienna",
+    "heater_night": "Temperatura nocna",
+    "heater_limit": "Maksymalna moc",
+    "heater_mode": "Tryb",
+    "heater_start": "Początek dnia",
+    "heater_end": "Koniec dnia",
+    "heater_transition": "Przejście",
+    "heater_unit": "Jednostka grzałki",
+    "heater_calibration": "Kalibracja",
+    "heater_enabled": "Grzanie włączone",
+    "heater_alarm": "Alarm grzania włączony",
+    "heater_sound": "Sygnały dźwiękowe",
+    "heater": "Grzałka",
+    "readonly": "Tylko odczyt",
+    "disabled": "Grzanie wyłączone",
+    "offline": "Niedostępna",
+    "auto": "Automatycznie",
+    "hide": "Ukryj",
+    "solo": "Tylko grzałka",
+    "history": "Historia temperatury",
+    "tip": "Jedna grzałka pojawia się automatycznie przy jednym filtrze. Przy kilku urządzeniach wybierz grzałkę."
+  },
+  "hu": {
+    "water_temperature": "Vízhőmérséklet",
+    "heater_day": "Nappali hőmérséklet",
+    "heater_night": "Éjszakai hőmérséklet",
+    "heater_limit": "Maximális teljesítmény",
+    "heater_mode": "Üzemmód",
+    "heater_start": "Nappal kezdete",
+    "heater_end": "Nappal vége",
+    "heater_transition": "Átmenet",
+    "heater_unit": "Fűtő mértékegysége",
+    "heater_calibration": "Kalibrálás",
+    "heater_enabled": "Fűtés engedélyezve",
+    "heater_alarm": "Fűtési riasztás engedélyezve",
+    "heater_sound": "Hangjelzések",
+    "heater": "Fűtő",
+    "readonly": "Csak olvasás",
+    "disabled": "Fűtés kikapcsolva",
+    "offline": "Nem érhető el",
+    "auto": "Automatikus",
+    "hide": "Elrejtés",
+    "solo": "Csak fűtő",
+    "history": "Hőmérséklet előzményei",
+    "tip": "Egyetlen szűrő mellett egy fűtő automatikusan megjelenik. Több eszköz esetén válassz fűtőt."
+  }
+};
+const writeText={
+  "sk": {
+    "title": "Ovládanie ohrievača",
+    "heating": "Povoliť kúrenie",
+    "alarm": "Alarm kúrenia",
+    "confirm": "Potvrdzujem zmenu na ohrievači",
+    "new": "Nová hodnota",
+    "failed": "Zmena nebola potvrdená. Skontroluj aktuálne nastavenie.",
+    "flow": "Teploty zadávaj v °C. Pred zapnutím over prietok vody."
+  },
+  "cs": {
+    "title": "Ovládání ohřívače",
+    "heating": "Povolit ohřev",
+    "alarm": "Alarm ohřevu",
+    "confirm": "Potvrzuji změnu na ohřívači",
+    "new": "Nová hodnota",
+    "failed": "Změna nebyla potvrzena. Zkontrolujte aktuální nastavení.",
+    "flow": "Teploty zadávejte v °C. Před zapnutím ověřte průtok vody."
+  },
+  "en": {
+    "title": "Heater controls",
+    "heating": "Enable heating",
+    "alarm": "Heating alarm",
+    "confirm": "I confirm this change on the heater",
+    "new": "New value",
+    "failed": "Change not confirmed. Check the current setting.",
+    "flow": "Enter temperatures in °C. Check water flow before enabling heating."
+  },
+  "de": {
+    "title": "Heizer steuern",
+    "heating": "Heizung aktivieren",
+    "alarm": "Heizalarm",
+    "confirm": "Ich bestätige die Änderung am Heizer",
+    "new": "Neuer Wert",
+    "failed": "Änderung nicht bestätigt. Aktuellen Wert prüfen.",
+    "flow": "Temperaturen in °C eingeben. Vor dem Einschalten den Wasserdurchfluss prüfen."
+  },
+  "fr": {
+    "title": "Commandes du chauffage",
+    "heating": "Activer le chauffage",
+    "alarm": "Alarme de chauffage",
+    "confirm": "Je confirme ce changement sur le chauffage",
+    "new": "Nouvelle valeur",
+    "failed": "Modification non confirmée. Vérifiez le réglage actuel.",
+    "flow": "Saisissez les températures en °C. Vérifiez le débit avant la mise en marche."
+  },
+  "pl": {
+    "title": "Sterowanie grzałką",
+    "heating": "Włącz grzanie",
+    "alarm": "Alarm grzania",
+    "confirm": "Potwierdzam zmianę na grzałce",
+    "new": "Nowa wartość",
+    "failed": "Nie potwierdzono zmiany. Sprawdź bieżące ustawienie.",
+    "flow": "Podaj temperaturę w °C. Przed włączeniem sprawdź przepływ wody."
+  },
+  "hu": {
+    "title": "Fűtő vezérlése",
+    "heating": "Fűtés engedélyezése",
+    "alarm": "Fűtési riasztás",
+    "confirm": "Megerősítem a módosítást a fűtőn",
+    "new": "Új érték",
+    "failed": "A változtatás nem igazolt. Ellenőrizd az aktuális értéket.",
+    "flow": "A hőmérsékletet °C-ban add meg. Bekapcsolás előtt ellenőrizd a vízáramlást."
+  }
+};
+const heatDomains={
+  heater_day:'number',heater_night:'number',heater_limit:'number',heater_enabled:'switch',
+  heater_mode:'select',heater_start:'time',heater_end:'time',heater_transition:'number',
+  heater_unit:'select',heater_calibration:'number',heater_alarm:'switch',heater_sound:'switch'
+};
+function heatControls(hass,map,data){
+  const controls={};
+  if(!map || hass.connected===false || typeof hass.callService!=='function' ||
+     hass.states[map.heater_mode]?.attributes?.heater_control!==true ||
+     data.water_temperature[0]==null)return controls;
+  for(const [key,type] of Object.entries(heatDomains)){
+    const id=map['set_'+key], s=hass.states[id];
+    if(!id||unavailable(s?.state)||data[key][0]==null)continue;
+    if(['heater_start','heater_end','heater_night','heater_transition'].includes(key) &&
+       data.heater_mode[0]!=='day_night')continue;
+    const {min,max,step,options,unit_of_measurement:unit}=s.attributes||{};
+    if(type==='number'&&(![min,max,step].every(Number.isFinite)||step<=0))continue;
+    if(type==='select'&&(!Array.isArray(options)||!options.includes(s.state)))continue;
+    controls[key]={id,type,value:s.state,min,max,step,unit,options};
+  }
+  return controls;
+}
+function controlMarkup(lang){
+  const t=dictionaries[lang],w=writeText[lang];
+  return `<dialog id="heatPanel" aria-labelledby="heatHeading">
+    <div class="top"><div><div class="eyebrow" id="heatDevice"></div>
+      <strong id="heatHeading">${w.title}</strong></div>
+      <button class="close" id="heatClose" aria-label="${t.cancel}">×</button></div>
+    <div class="drawer">
+      <select id="heatKey" aria-label="${w.title}"></select>
+      <div class="current"><span>${t.current}</span><b id="heatCurrent"></b></div>
+      <label id="heatLabel" for="heatInput">${w.new}</label>
+      <div id="heatField"></div>
+      <div class="tip" id="heatNote">${w.flow}</div>
+      <label id="heatAgree"><input type="checkbox" id="heatAck">${w.confirm}</label>
+      <div id="heatResult" role="status" aria-live="polite"></div>
+      <div class="actions"><button id="heatCancel">${t.cancel}</button>
+      <button id="heatSave" disabled>${t.save}</button></div>
+    </div>
+  </dialog>`;
+}
+
+const heatKeys=Object.keys(heatText.en).slice(0,13);
+const indexedHeaters=new WeakMap();
+function heaters(hass){
+  const registry=hass?.entities;
+  if(!registry)return new Map();
+  if(indexedHeaters.has(registry))return indexedHeaters.get(registry);
+  const devices=new Map();
+  for(const [id,e] of Object.entries(registry)){
+    const k=e.translation_key;
+    if(e.platform!=='aquael_bt'||!e.device_id)continue;
+    const control=k?.startsWith('set_heater_')&&heatDomains[k.slice(4)];
+    if(!control&&!heatKeys.includes(k))continue;
+    if(!id.startsWith(control?control+'.':heatKeys.indexOf(k)>=10?'binary_sensor.':'sensor.'))continue;
+    const map=devices.get(e.device_id)??{};
+    map[k]=Object.hasOwn(map,k)?'':id;
+    devices.set(e.device_id,map);
+  }
+  indexedHeaters.set(registry,devices);
+  return devices;
+}
+function heatMarkup(language){
+  const u=heatText[language];
+  return `<header id="onlyHead" hidden>${lines()}
+    <div class="portrait"><div class="disc">${heatPicture}</div></div>
+    <div class="identity"><div class="brand">AQUAEL <i></i>${icon('bt')} Bluetooth <b id="onlyLed"></b></div>
+    <h1>Flow Heater <b>BT</b></h1><div id="heatAlias"></div></div>
+  </header>
+  <div id="water" hidden>
+    <button id="tempRow" aria-controls="heatDetail" aria-expanded="false">
+      <span class="heatPic">${heatPicture.replaceAll('glass','warmGlass')}</span>
+      <span class="heatCopy"><span class="heatTitle"><span id="heatName"></span><i id="heatOnline"></i></span>
+      <span id="heatMode"></span></span>
+      <span class="thermo"><span class="measure" id="measure"></span><span class="target" id="target"></span></span>
+      <span id="chev">${icon('arrow')}</span>
+    </button>
+    <div id="heatDetail" hidden>
+      <div id="history">
+        <button id="heatHistory">${icon('time')} ${u.history} · 6 h <span>↗</span></button>
+        <div id="heatChart" hidden><svg id="trend" viewBox="0 0 344 84" role="img"></svg><div class="axis"><span id="heatLow"></span><span id="heatHigh"></span></div></div>
+      </div>
+      <div class="heatTiles">${['day','night'].map(k=>`<div>${icon(k)} ${u['heater_'+k]}<b id="value_heater_${k}"></b><span id="heatTime_${k}"></span></div>`).join('')}</div>
+      <div class="settings">${['heater_limit','heater_mode','heater_transition','heater_unit','heater_calibration','heater_alarm','heater_sound'].map(k=>`<div><span>${u[k]}</span><b id="value_${k}"></b></div>`).join('')}</div>
+      <button id="heatControls" hidden>${writeText[language].title}</button>
+      <div id="heatRead" class="readFlag">${icon('lock')} ${u.readonly}</div>
+    </div>
+  </div>`;
+}
+function heatState(hass,c,devices,prefix){
+  const list=heaters(hass), explicit=c.heater_device_id;
+  const auto=list.size===1 && (devices.size<=1 || c.heater_only);
+  const selected=explicit==='none'?null:explicit||(auto?[...list.keys()][0]:null);
+  const map=list.get(selected);
+  const solo=!!c.heater_only||(!c.device_id&&!prefix&&!c.entities&&!devices.size&&!!map);
+  const data={};
+  for(const k of heatKeys){
+    const s=hass.states[map?.[k]];
+    data[k]=[hass.connected!==false&&!unavailable(s?.state)?s.state:null,s?.attributes?.unit_of_measurement];
+  }
+  return {solo,selected,map,data,controls:heatControls(hass,map,data),alias:hass.devices?.[selected]?.name_by_user||''};
+}
+
 function languageFor(value){
   const code=String(value||'sk').toLowerCase().split(/[-_]/)[0];
   return Object.hasOwn(dictionaries,code)?code:'en';
@@ -1175,6 +1523,7 @@ const markup=`
       <button class="controls" aria-haspopup="dialog">${controlButton}</button>
     </header>
     <div role="status" id="warning" hidden></div>
+    ${heatMarkup(language)}
     <button class="controls mobile" aria-haspopup="dialog">${controlButton}</button>
     <main>
       <section class="performance">
@@ -1204,7 +1553,7 @@ const markup=`
       <p id="note"></p>
     </details>
   </div>
-</ha-card>${dialogMarkup}`;
+</ha-card>${dialogMarkup}${controlMarkup(language)}`;
   return {t,markup,groups,labels,waveNames,pretty,choices,formatSetting,restriction,validate};
 }
 const styles=`
@@ -1410,6 +1759,77 @@ dialog::backdrop{background:#010a17a6;backdrop-filter:blur(6px)}
 #nameSave{background:var(--aqua);border:none;color:#082323;font-weight:720}
 #nameError:not(:empty){margin-top:12px;font-size:14px;color:#ffcca7}
 @container(max-width:630px){#alias{font-size:13px;margin-bottom:6px;min-height:26px}}
+#water{border-bottom:1px solid var(--line);background:linear-gradient(112deg,#80412720,#6c453312 40%,#0b172734)}
+#tempRow{display:flex;width:100%;border:0;gap:14px;align-items:center;text-align:left;background:transparent;padding:16px 21px;line-height:1.28;border-radius:0}
+#tempRow:hover:enabled{background:#ffbb7510}
+#tempRow:focus-visible{outline-offset:-3px}
+#tempRow:disabled{opacity:1}
+.heatPic{width:53px;height:53px;display:grid;place-items:center;flex:none;border-radius:50%;background:radial-gradient(circle at 30% 20%,#8558448a,#402e2a99);border:1px solid #ffc38650;box-shadow:0 0 15px #f19a5020}
+.heatPic svg,#onlyHead .disc svg{width:100%;height:100%}
+.heatCopy,.thermo{display:flex;flex-direction:column;gap:5px;min-width:0}
+.heatTitle{font-weight:660;font-size:16px;display:flex;align-items:center;gap:9px;letter-spacing:-.02em}
+#heatOnline,#onlyLed{display:block;width:7px;flex:none;height:7px;border-radius:50%;background:#51f59c;box-shadow:0 0 0 3px #51f59c1f,0 0 10px #51f59c8c}
+#onlyLed{margin-left:8px}
+#heatMode{display:flex;gap:5px;align-items:center;font-size:13px;font-weight:550;color:#ffc17d}
+.thermo{margin-left:auto;text-align:right;white-space:nowrap;gap:1px}
+.measure{font-size:clamp(21px,6.1cqw,28px);font-weight:660;letter-spacing:-.04em}
+.target{font-size:13px;color:#b8cddd;font-weight:500}
+#chev{color:#92b1c6;font-size:14px;margin-left:1px}
+#tempRow[aria-expanded=true] #chev{transform:rotate(180deg)}
+#water.off #chev,#water.off #heatMode svg,#water #heatMode.idle svg{display:none}
+#heatMode.idle{color:#72e6cc}
+#water.off #heatMode{color:#ff979d}
+#water.off #heatOnline,#onlyLed.offline{background:#ff5869;box-shadow:0 0 0 3px #ff58691f,0 0 10px #ff58698c}
+#water.off .heatPic{filter:grayscale(100%);opacity:.69}
+#history{padding:0 22px 19px}
+.axis{font-size:11px}
+#trend{display:block;width:100%;margin-top:8px}
+.solo .heatPic,.solo #chev,.solo #heatOnline{display:none}
+.solo .heatTitle{font-size:17px}
+.solo #onlyHead .disc{background:radial-gradient(circle at 25% 30%,#fff5d5,#e3af85)}
+.solo .measure{font-size:29px}
+.solo #water{border-bottom:0}
+@container(max-width:375px){
+ #tempRow{gap:9px;padding:14px 12px}.heatPic{width:40px;height:40px}.heatTitle{font-size:14px;gap:6px}
+ #heatMode,.target,.stats{font-size:12px}.stats b{font-size:15px}#history{padding:0 14px 16px}
+}
+.axis{display:flex;justify-content:space-between;align-items:center;color:var(--dim);gap:10px;font-size:12px;font-variant-numeric:tabular-nums}
+.shell.solo>header:not(#onlyHead),.shell.solo>#warning,.shell.solo>main,.shell.solo>.controls,.shell.solo>details{display:none!important}
+#onlyHead{background:radial-gradient(ellipse at 0% 40%,#8d503c 0%,transparent 55%),linear-gradient(112deg,#583730,#152c3e)}
+#heatAlias,.heatTitle>span{overflow-wrap:anywhere}
+#heatAlias,.readFlag{font-size:13px;color:var(--dim)}
+#heatDetail{padding:0 20px 16px}
+#history{padding:0 0 12px;border-top:1px solid var(--line)}
+#heatHistory{display:flex;align-items:center;text-align:left;width:100%;padding:12px 0 4px;gap:7px;border:0;background:transparent;color:#ffc38c;font-size:14px}
+#heatHistory span{margin-left:auto}
+.heatTiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(126px,100%),1fr));gap:10px;margin-bottom:12px}
+.heatTiles>div{border-radius:16px;background:#ffb36b10;border:1px solid #ffc68032;padding:12px;color:#ffca91;font-size:13px}
+.heatTiles>div+div{background:#65bdff12;color:#94d8ff;border-color:#76ccfd30}
+.heatTiles b{display:block;font-size:21px;color:var(--ink);margin:6px 0 2px}
+.heatTiles span{font-variant-numeric:tabular-nums}
+.settings>div{display:flex;justify-content:space-between;align-items:center;gap:8px;color:var(--dim);border-bottom:1px solid var(--line);font-size:14px;padding:8px 0}
+.settings b{color:var(--ink);text-align:right;font-weight:600;white-space:nowrap}
+.readFlag{display:flex;gap:6px;align-items:center;margin-top:12px}
+#heatControls,#heatSave{background:linear-gradient(110deg,#ffcc95,#ffac74);color:#322116;border:0;font-weight:720}
+#heatControls{width:100%;margin-top:14px;min-height:44px}
+#heatPanel .eyebrow,#heatLabel{color:#ffca91}
+#heatPanel .current{margin-top:12px}
+#heatPanel select,#heatField input{color-scheme:dark;display:block;font:600 16px system-ui;color:var(--ink);border:1px solid #ffc68055;border-radius:12px;background:#0a1d2c;padding:12px;width:100%;min-width:0;box-sizing:border-box}
+#heatField{margin-top:6px;display:flex;align-items:center;gap:12px}
+#heatField input{flex:1}
+#heatAgree{cursor:pointer;display:flex;align-items:center;gap:10px;font-size:14px;margin-top:16px}
+#heatAck{accent-color:#ffc38c;width:20px;height:20px;flex-shrink:0}
+#heatResult:not(:empty){margin-top:12px;color:#ffca91}
+#heatResult[data-ok=true]{color:var(--aqua)}
+#tempRow .heatCopy{flex:1}
+#heatName{min-width:0}
+#heatMode{white-space:normal}
+#heatMode,#heatName{line-height:1.28}
+#tempRow .target{white-space:normal;max-width:130px}
+#chev{display:flex}
+.solo #chev{display:none}
+@container(max-width:375px){#heatDetail{padding:0 13px 15px}#tempRow .target{max-width:100px}.measure{font-size:20px}}
+
 `;
 // HA derives entity IDs from the installation language, independent of the user profile.
 function findPrefix(hass){
@@ -1443,6 +1863,7 @@ function filters(hass){
   for(const [id,entry] of Object.entries(registry)){
     if(entry.platform!=='aquael_bt'||!entry.device_id)continue;
     const k=entry.translation_key;
+    if(k?.startsWith('set_heater_')||id.startsWith('sensor.')||id.startsWith('binary_sensor.'))continue;
     const device=devices.get(entry.device_id)??{};
     devices.set(entry.device_id,device);
     if(!keys.includes(k)||!id.startsWith(domain(k)+'.'))continue;
@@ -1469,20 +1890,43 @@ class FilterEditor extends HTMLElement{
     const t=dictionaries[languageFor(h.locale?.language||h.language)];
     const list=Array.from(filters(h).keys(),id=>[id,deviceLabel(h,id)]);
     if(c.device_id&&!list.some(([id])=>id===c.device_id))list.push([c.device_id,t.missing]);
-    const signature=JSON.stringify([t.rename,list,c.device_id,c.prefix]);
+    const u=heatText[languageFor(h.locale?.language||h.language)];
+    const heatList=Array.from(heaters(h).keys(),id=>[id,deviceLabel(h,id)]);
+    if(c.heater_device_id&&c.heater_device_id!=='none'&&!heatList.some(([id])=>id===c.heater_device_id))heatList.push([c.heater_device_id,u.offline]);
+    const signature=JSON.stringify([t.rename,list,c,heatList]);
     if(signature===this._signature)return;
     this._signature=signature;
     this.shadowRoot.innerHTML=`<style>
       label{display:grid;gap:8px;font-weight:600}select{font:inherit;color:var(--primary-text-color);background:var(--card-background-color);padding:12px;border-radius:10px;border:1px solid var(--divider-color);min-width:0;width:100%}
       p{font-size:14px;color:var(--secondary-text-color);line-height:1.45}
-    </style><label>${t.filter}<select></select></label><p>${t.prefixTip}</p>`;
+    </style><label>${t.filter}<select></select></label><p>${t.prefixTip}</p>
+      <label>Flow Heater BT<select id="chooseHeat"></select></label><p>${u.tip}</p>`;
     const select=this.shadowRoot.querySelector('select');
     select.add(new Option(c.prefix?'prefix · '+c.prefix:t.autoFilter,''));
     for(const [id,label] of list)select.add(new Option(label,id));
-    select.value=c.device_id||'';
+    if(heatList.length||c.heater_only)select.add(new Option(u.solo,'heater_only'));
+    select.value=c.heater_only?'heater_only':c.device_id||'';
+    const picker=this.shadowRoot.getElementById('chooseHeat');
+    picker.add(new Option(u.auto,''));
+    if(!c.heater_only)picker.add(new Option(u.hide,'none'));
+    for(const [id,label] of heatList)picker.add(new Option(label,id));
+    picker.value=c.heater_device_id||'';
+    picker.onchange=()=>{
+      const config={...this.config};
+      if(picker.value)config.heater_device_id=picker.value;
+      else delete config.heater_device_id;
+      this.dispatchEvent(new CustomEvent('config-changed',{detail:{config},bubbles:true,composed:true}));
+    };
     select.onchange=()=>{
       const config={...this.config};
-      if(select.value){
+      delete config.heater_only;
+      if(select.value==='heater_only'){
+        config.heater_only=true;
+        delete config.device_id;
+        delete config.prefix;
+        delete config.entities;
+        if(config.heater_device_id==='none')delete config.heater_device_id;
+      }else if(select.value){
         config.device_id=select.value;
         delete config.prefix;
         delete config.entities;
@@ -1496,6 +1940,7 @@ class UltraMax extends HTMLElement{
   static getConfigElement(){return document.createElement(TAG+'-editor')}
   static getStubConfig(hass){
     const devices=filters(hass);
+    if(!devices.size && heaters(hass).size===1)return {heater_only:true,heater_device_id:heaters(hass).keys().next().value};
     return devices.size===1?{device_id:devices.keys().next().value}:{prefix:findPrefix(hass)};
   }
   constructor(){
@@ -1505,6 +1950,7 @@ class UltraMax extends HTMLElement{
   setLanguage(language){
     this.el?.panel.close();
     this.el?.renamePanel.close();
+    this.el?.heatPanel.close();
     this.language=language;
     this.ui=localize(language);
     this.editing=null;
@@ -1803,7 +2249,195 @@ class UltraMax extends HTMLElement{
       this.message(result,status);
     }
   }
-  getCardSize(){return 11}
+  updateHeatControls(h){
+    const e=this.el,w=writeText[this.language],u=heatText[this.language],t=this.ui.t;
+    const keys=Object.keys(h.controls), enabled=keys.length>0;
+    this._heater=h;
+    e.heatControls.hidden=!enabled;
+    e.heatRead.hidden=enabled;
+    e.heatAlias.textContent=h.alias||(enabled?w.title:u.readonly);
+    const signature=JSON.stringify([h.selected,h.controls]);
+    if(e.heatPanel.open&&!this._writingHeat&&this._heatSignature!==signature){
+      e.heatSave.disabled=true;
+      e.heatKey.disabled=true;
+      e.heatResult.dataset.ok='false';
+      e.heatResult.textContent=t.stale;
+    }
+    e.heatControls.onclick=()=>{
+      if(!enabled||this._writingHeat)return;
+      e.heatDevice.textContent=h.alias||this._ha.devices?.[h.selected]?.name||'Flow Heater BT';
+      e.heatKey.disabled=false;
+      e.heatKey.replaceChildren(...keys.map(k=>new Option(
+        k==='heater_enabled'?w.heating:k==='heater_alarm'?w.alarm:u[k],k)));
+      this._heatSignature=signature;
+      e.heatClose.onclick=e.heatCancel.onclick=()=>e.heatPanel.close();
+      e.heatPanel.oncancel=ev=>{if(this._writingHeat)ev.preventDefault()};
+      e.heatKey.onchange=()=>this.editHeat();
+      this.editHeat();
+      if(!e.heatPanel.open)e.heatPanel.showModal();
+    };
+  }
+  editHeat(){
+    const e=this.el,k=e.heatKey.value,c=this._heater.controls[k];
+    if(!c||e.heatKey.disabled||this._writingHeat)return;
+    const t=this.ui.t,w=writeText[this.language];
+    const {value,type,id,unit}=c, selected=this._heater.selected;
+    const label=v=>({on:t.enabled,off:t.disabled,fixed:'FIXED',day_night:'D&N'})[v]??
+      (type==='time'?v.slice(0,5):type==='number'?this.ui.pretty(v)+' '+(unit||''):v);
+    e.heatCurrent.textContent=label(value);
+    e.heatResult.textContent='';
+    e.heatAck.checked=false;
+    const choices=type==='switch'?['on','off']:c.options;
+    const input=document.createElement(choices?'select':'input');
+    input.id='heatInput';
+    if(choices)input.replaceChildren(...choices.map(v=>new Option(label(v),v)));
+    else if(type==='time')input.type='time';
+    else Object.assign(input,{type:'number',min:c.min,max:c.max,step:c.step});
+    input.required=true;
+    input.value=type==='time'?value.slice(0,5):value;
+    e.heatField.replaceChildren(input,unit||'');
+    e.heatNote.hidden=!['heater_enabled','heater_day','heater_night','heater_calibration'].includes(k);
+    const target=()=>type==='time'?input.value.slice(0,5)+':00':input.value;
+    const matches=(a,b)=>type==='number'?Number(a)===Number(b):a===b;
+    const review=()=>{
+      e.heatSave.disabled=this._writingHeat||e.heatKey.disabled||!e.heatAck.checked||
+        !input.validity.valid||matches(target(),value);
+    };
+    input.oninput=input.onchange=()=>{
+      if(!e.heatKey.disabled)e.heatResult.textContent='';
+      e.heatAck.checked=false;
+      review();
+    };
+    e.heatAck.onchange=review;
+    review();
+    e.heatSave.onclick=async()=>{
+      review();
+      if(e.heatSave.disabled||!e.heatPanel.open||this._heater.selected!==selected||
+         this._heater.controls[k]?.id!==id||this._ha.connected===false)return;
+      const v=target();
+      const [service,data]=type==='switch'?[v==='on'?'turn_on':'turn_off',{}]:
+        type==='select'?['select_option',{option:v}]:
+        ['set_value',type==='time'?{time:v}:{value:Number(v)}];
+      this._writingHeat=true;
+      for(const b of e.heatPanel.querySelectorAll('button,input,select'))b.disabled=true;
+      e.heatSave.textContent=t.checking;
+      const confirmed=()=>this._heater.selected===selected&&this._heater.controls[k]?.id===id&&
+        matches(this._heater.controls[k].value,v)&&(type==='number'||matches(this._heater.data[k][0],v));
+      let ok=false;
+      try{
+        await this._ha.callService(type,service,data,{entity_id:id});
+        for(let i=0;i<50&&!confirmed();i++)await new Promise(r=>setTimeout(r,100));
+        ok=confirmed();
+      }catch{ok=false}
+      finally{
+        this._writingHeat=false;
+        for(const b of e.heatPanel.querySelectorAll('button,input,select'))b.disabled=false;
+        e.heatSave.textContent=t.save;
+        e.heatSave.disabled=true;
+        e.heatAck.checked=false;
+        if(ok){
+          this._heatSignature=JSON.stringify([selected,this._heater.controls]);
+          const u=heatText[this.language];
+          e.heatKey.replaceChildren(...Object.keys(this._heater.controls).map(key=>new Option(
+            key==='heater_enabled'?w.heating:key==='heater_alarm'?w.alarm:u[key],key)));
+          e.heatKey.value=k;
+          this.editHeat();
+        }else e.heatKey.disabled=true;
+        e.heatResult.dataset.ok=String(ok);
+        e.heatResult.textContent=ok?t.verified+' · '+label(v):w.failed;
+      }
+    };
+  }
+  renderHeat(h){
+    const el=this.el,u=heatText[this.language], t=this.ui.t;
+    const {map,solo,data,alias,selected}=h;
+    const get=k=>data[k][0];
+    const online=!!map && ['water_temperature','heater_enabled','heater_mode'].some(k=>get(k)!=null);
+    const changed=this._heatId!==selected || this._solo!==solo || this._waterId!==map?.water_temperature;
+    if(changed||!online){
+      this._expanded=false;
+      this._historyRequest=null;
+      el.heatChart.hidden=true;
+    }
+    this._solo=solo;
+    this._heatId=selected;
+    this._waterId=map?.water_temperature;
+    const root=this.shadowRoot;
+    root.querySelector('.shell').classList.toggle('solo',solo);
+    el.onlyHead.hidden=!solo;
+    el.water.hidden=!(solo||map||selected);
+    el.water.classList.toggle('off',!online);
+    root.querySelectorAll('.controls').forEach(button=>{
+      button.lastChild.textContent=el.water.hidden?t.controls:t.panel;
+    });
+    el.onlyLed.classList.toggle('offline',!online);
+    this.updateHeatControls(h);
+    el.heatName.textContent=solo?u.water_temperature:alias||'Flow Heater BT';
+    el.heatMode.textContent=!online?u.offline:get('heater_enabled')==='on'?u.heater_enabled:
+        get('heater_enabled')==='off'?u.disabled:t.unknown;
+    el.heatMode.classList.toggle('idle',get('heater_enabled')==='off');
+    el.tempRow.disabled=!online||solo;
+    el.tempRow.onclick=()=>{this._expanded=!this._expanded;this._last=null;this.render()};
+    const open=online&&(solo||this._expanded);
+    el.heatDetail.hidden=!open;
+    el.tempRow.setAttribute('aria-expanded',String(open));
+    const format=k=>{
+      const x=get(k);
+      if(x==null)return '—';
+      if(['on','off'].includes(x))return x==='on'?t.enabled:t.disabled;
+      if(k==='heater_mode')return x==='fixed'?'FIXED':x==='day_night'?'D&N':'—';
+      if(k==='heater_unit')return x;
+      if(n(x)==null)return '—';
+      const unit=data[k][1]||'';
+      return Number(x).toLocaleString(this.language,{minimumFractionDigits:unit.startsWith('°')?1:0,maximumFractionDigits:2})+' '+unit;
+    };
+    el.measure.textContent=online?format('water_temperature'):'—';
+    el.target.textContent=online?(solo?format('heater_mode'):u.water_temperature):'Bluetooth';
+    for(const k of heatKeys)if(el['value_'+k])el['value_'+k].textContent=format(k);
+    const fixed=get('heater_mode')==='fixed';
+    el.heatTime_day.textContent=fixed?'FIXED':hm(get('heater_start'));
+    el.heatTime_night.textContent=fixed?'—':hm(get('heater_end'));
+    el.value_heater_night.parentElement.hidden=fixed;
+    el.value_heater_transition.parentElement.hidden=fixed;
+    el.history.hidden=!this._waterId||get('water_temperature')==null;
+    el.heatHistory.onclick=()=>this.dispatchEvent(new CustomEvent('hass-more-info',
+      {bubbles:true,composed:true,detail:{entityId:this._waterId}}));
+    if(open&&!el.history.hidden)this.loadHeatHistory(this._waterId,data.water_temperature[1]);
+  }
+  async loadHeatHistory(id,unit){
+    const h=this._ha,el=this.el,now=Date.now(),start=now-21600000;
+    if(!h.callWS||!id||!unit)return;
+    const last=this._historyRequest;
+    if(last?.id===id&&last.unit===unit&&last.el===el&&now-last.now<120000)return;
+    const ticket=this._historyRequest={id,unit,now,el};
+    try{
+      const data=await h.callWS({type:'history/history_during_period',entity_ids:[id],
+        start_time:new Date(start).toISOString(),end_time:new Date(now).toISOString(),
+        significant_changes_only:false,minimal_response:false,no_attributes:false});
+      if(ticket!==this._historyRequest)return;
+      const points=(data[id]||[]).map(row=>[Math.max(start,Number(row.lu)*1000),
+        row.a?.unit_of_measurement===unit?n(row.s):null]).filter(([x])=>Number.isFinite(x)&&x<=now);
+      const vals=points.map(p=>p[1]).filter(x=>x!=null);
+      el.heatChart.hidden=true;
+      if(vals.length<1)return;
+      const low=Math.min(...vals),high=Math.max(...vals),span=Math.max(0.5,high-low);
+      const fmt=x=>this.ui.pretty(x)+' '+unit;
+      el.heatLow.textContent='↓ '+fmt(low);
+      el.heatHigh.textContent='↑ '+fmt(high);
+      const x=t=>+(4+(t-start)/21600000*336).toFixed(2);
+      let path='',prev=null;
+      for(const [time,value] of points){
+        if(prev!=null)path+=' H'+x(time);
+        if(value!=null)path+=(prev==null?' M'+x(time)+' ':' V')+(42-(value-(low+high)/2)*68/span).toFixed(2);
+        prev=value;
+      }
+      if(prev!=null)path+=' H340';
+      el.trend.innerHTML=`<path d="M4 10H340 M4 42H340 M4 74H340" stroke="#ffffff22" stroke-dasharray="3 5"/><path stroke="#ffb772" stroke-width="2.4" stroke-linejoin="round" fill="none" d="${path}"/>`;
+      el.trend.setAttribute('aria-label',el.heatLow.textContent+' · '+el.heatHigh.textContent);
+      el.heatChart.hidden=false;
+    }catch{if(ticket===this._historyRequest)el.heatChart.hidden=true}
+  }
+  getCardSize(){return this._solo?8:this._heatId?13:11}
   getGridOptions(){return {columns:12,rows:'auto',min_columns:6}}
   setConfig(config){
     this.config=config;
@@ -1824,12 +2458,13 @@ class UltraMax extends HTMLElement{
     const requested=this.config.language;
     const language=languageFor(requested && requested!=='auto'?requested:
       this._ha.locale?.language || this._ha.language || this._ha.selectedLanguage);
-    if(this.language!==language && !this.busy)this.setLanguage(language);
+    if(this.language!==language && !this.busy && !this._writingHeat)this.setLanguage(language);
     const {t,pretty,waveNames}=this.ui;
     const states=this._ha.states;
     const devices=filters(this._ha);
     const chosen=this.config.device_id;
     const prefix=chosen?'':this.config.prefix||(devices.size>1?'':findPrefix(this._ha));
+    const heat=heatState(this._ha,this.config,devices,prefix);
     const mapped=chosen?devices.get(chosen):null;
     const values={},ids={};
     for(const key of keys){
@@ -1839,7 +2474,7 @@ class UltraMax extends HTMLElement{
       const value=states[id]?.state;
       values[key]=unavailable(value)?null:value;
     }
-    const ready=this._ha.connected!==false && typeof this._ha.callService==='function' &&
+    const ready=!heat.solo && this._ha.connected!==false && typeof this._ha.callService==='function' &&
       new Set(keys.map(k=>this._ha.entities?.[ids[k]]?.device_id).filter(Boolean)).size<=1 &&
       new Set(Object.values(ids)).size===keys.length && keys.every(k=>{
         const id=ids[k], registry=this._ha.entities?.[id];
@@ -1855,13 +2490,18 @@ class UltraMax extends HTMLElement{
       (!source?.translation_key||source.translation_key==='filtration') &&
       ['on','off'].includes(values.filtration);
     const device=this._ha.devices?.[source?.device_id];
-    const signature=JSON.stringify([values,ids,ready,prefix,online,chosen,source?.device_id,
+    const signature=JSON.stringify([heat,values,ids,ready,prefix,online,chosen,source?.device_id,
       device?.name,device?.name_by_user,this._ha.user?.is_admin,this._ha.connected,typeof this._ha.callWS]);
-    if(this._last===signature)return;
+    if(this._last===signature){
+      if(!this.el.heatDetail.hidden&&!this.el.history.hidden)this.loadHeatHistory(this._waterId,heat.data.water_temperature[1]);
+      return;
+    }
     this._last=signature;
     this.ids=ids;
     this.values=values;
     this.ready=ready;
+    this.renderHeat(heat);
+    if(heat.solo){this.el.panel.close();this.el.renamePanel.close();}
     this.renderName();
     if(this.el.panel.open&&!this.busy){
       if(this.editing)this.review();else this.refreshMenu();
@@ -1921,7 +2561,7 @@ class UltraMax extends HTMLElement{
 if(!customElements.get(TAG)){
   customElements.define(TAG+'-editor',FilterEditor);
   customElements.define(TAG,UltraMax);
-  (window.customCards??=[]).push({type:TAG,name:"AquaEL UltraMax BT",description:dictionaries[languageFor(document.documentElement.lang || navigator.language)].description,preview:true});
+  (window.customCards??=[]).push({type:TAG,name:"AquaEL BT",description:"UltraMax BT + Flow Heater BT",preview:true});
 }
 
 export { TAG, names, keys, dictionaries, domain, suffixes, PHOTO };

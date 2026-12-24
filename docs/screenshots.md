@@ -1,8 +1,18 @@
-# The filter card on a narrow dashboard
+# AquaEL BT dashboard
 
 [Installation](../README.md#installation) · [Slovenský návod](INSTALL.sk.md)
 
-These screenshots show a live UltraMax BT 2000 in Home Assistant at a width of 444 pixels. The profile uses Czech and a local filter photo. The card includes a filter illustration by default. Opening these dialogs leaves the settings unchanged.
+| Filter and heater | Temperature and schedule |
+| --- | --- |
+| ![UltraMax BT and Flow Heater BT](screenshots/combined.jpg) | ![Heater settings and six-hour temperature graph](screenshots/heater.jpg) |
+
+### Heater controls
+
+![Confirm a temperature change](screenshots/controls.jpg)
+
+### Filter controls
+
+The filter-only examples use a [local product photo](https://www.aquael.com/products/aquaristics/smart-aquarium/ultramax-bt/). The card includes the illustration shown above.
 
 | Overview | Flow details expanded |
 | --- | --- |

@@ -28,4 +28,25 @@ The first column gives the key under the card’s optional `entities` mapping. U
 
 Each timer has two independent settings. For example, set `time_4` to change the fourth time and `timer_4` to enable it. Editing the time alone leaves the timer switch unchanged.
 
-See [mode-specific limits](../README.md#using-controls) before changing power or period. For pulsed flow, keep the minimum at or below the maximum for both day and night.
+See [mode-specific limits](#filter-controls) before changing power or period. For pulsed flow, keep the minimum at or below the maximum for both day and night.
+
+## Filter controls
+
+Constant flow allows day and night power. Pulsed flow adds minimum power and wave period. Smooth waves lock power and period. Intermittent flow allows the period only. The Bluetooth indicator shows availability independently of the pump switch.
+
+## Flow Heater BT
+
+The heater has 13 read-only entities, including water temperature. Enabling control adds 12 separate entities. Find them under your heater in Home Assistant. The card matches them by device ID.
+
+| Domain | Settings |
+| --- | --- |
+| `switch` | Heating enabled, heating alarm, sound |
+| `number` | Day and night temperature (19–33 °C), power limit (50–500 W in 50 W steps), transition (15–180 min in 15 min steps), calibration (0 or +0.1 °C) |
+| `select` | Mode (`fixed`, `day_night`), display unit (`°C`, `°F`) |
+| `time` | Day start and end, whole minutes within the same day |
+
+Night temperature and schedule require D&N. Allow time for both transitions. Heater setpoints use °C regardless of the display unit. The power limit sets a ceiling on heating power.
+
+## Card options
+
+Use `device_id` and `heater_device_id` from the visual editor. Set `heater_device_id: none` to hide the heater or `heater_only: true` for a standalone heater. A custom `image` must be a local JPEG, PNG or WebP under `/local/`. The card follows your profile language or accepts `language` set to `en`, `sk`, `cs`, `de`, `fr`, `pl` or `hu`.

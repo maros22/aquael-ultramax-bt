@@ -16,8 +16,8 @@ heater_only: true
 ## Ovládanie Flow Heater BT
 
 1. V **Nastavenia → Zariadenia a služby → AquaEL BT** nájdi správny Flow Heater BT. Otvor možnosti tohto ohrievača, zaškrtni **Povoliť zmeny nastavení ohrievača** a odošli. Pri vypnutí tejto možnosti pôvodné senzory zostanú, ovládacie entity môžu byť nedostupné.
-2. Na karte rozbaľ riadok s teplotou vody. Ťukni na **Ovládanie ohrievača**, vyber jednu položku a skontroluj jej aktuálnu hodnotu. Zadaj novú hodnotu, potvrď a stlač **Uložiť**. Počkaj na výsledok overenia. Ak sa nastavenia medzitým zmenili, otvor okno znova. Pri chybe najprv skontroluj aktuálny stav zariadenia.
-3. Zmeny povoľuješ aj pre služby a automatizácie HA. Tie nepoužívajú potvrdzovacie políčko karty. Pred zapnutím kúrenia skontroluj prietok vody. Karta prietok nemeria a priradenie k filtru zobrazuje iba ich spoločné údaje.
+2. Na karte rozbaľ riadok s teplotou vody. Ťukni na **Ovládanie ohrievača**, vyber jednu položku a skontroluj jej aktuálnu hodnotu. Zadaj novú hodnotu a stlač **Uložiť**. Po úspešnom spätnom načítaní sa zobrazí **Uložené**. Ak sa nastavenia medzitým zmenili, otvor okno znova. Pri chybe najprv skontroluj aktuálny stav zariadenia.
+3. Zmeny povoľuješ aj pre služby a automatizácie HA. Pred zapnutím kúrenia skontroluj prietok vody. Karta prietok nemeria a priradenie k filtru zobrazuje iba ich spoločné údaje.
 
 | Ovládanie | Možnosti tejto verzie |
 |---|---|

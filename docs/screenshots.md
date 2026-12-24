@@ -1,4 +1,4 @@
-# AquaEL BT dashboard
+# AquaEL BT dashboard card 1.5.1
 
 [Installation](../README.md#installation) · [Slovenský návod](INSTALL.sk.md)
 
@@ -8,7 +8,9 @@
 
 ### Heater controls
 
-![Confirm a temperature change](screenshots/controls.jpg)
+Choose a value and tap **Save**. The card displays **Saved** after a successful readback. Stopping filtration still requires confirmation.
+
+![Heater controls with the Save button enabled](screenshots/controls.jpg)
 
 ### Filter controls
 

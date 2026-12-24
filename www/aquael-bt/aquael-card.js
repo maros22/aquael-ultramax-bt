@@ -1,4 +1,4 @@
-/** AquaEL UltraMax BT • Lovelace card 1.5.0 • explicit controls and verified updates. */
+/** AquaEL UltraMax BT • Lovelace card 1.5.1 • explicit controls and verified updates. */
 const PHOTO = "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI1MTIiIGhlaWdodD0iNTEyIiB2aWV3Qm94PSIwIDAgNTEyIDUxMiI+CjxkZWZzPgo8bGluZWFyR3JhZGllbnQgaWQ9InNoZWxsIiB4MT0iMCIgeDI9IjEiIHkxPSIwIiB5Mj0iMCI+PHN0b3Agc3RvcC1jb2xvcj0iIzExMzA0YSIvPjxzdG9wIG9mZnNldD0iLjIiIHN0b3AtY29sb3I9IiMyOTUyNmEiLz48c3RvcCBvZmZzZXQ9Ii40NCIgc3RvcC1jb2xvcj0iIzE0Mzg0ZSIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzA4MWMzMCIvPjwvbGluZWFyR3JhZGllbnQ+CjxsaW5lYXJHcmFkaWVudCBpZD0idGVhbCIgeDE9IjAiIHgyPSIxIiB5MT0iMCIgeTI9IjEiPjxzdG9wIHN0b3AtY29sb3I9IiM5OGY5ZGIiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMwZGI5YzgiLz48L2xpbmVhckdyYWRpZW50Pgo8bGluZWFyR3JhZGllbnQgaWQ9InNlYSIgeDE9IjAiIHgyPSIuOCIgeTE9IjAiIHkyPSIxIj48c3RvcCBzdG9wLWNvbG9yPSIjZTBmZmY2Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjNjNkNWRjIi8+PC9saW5lYXJHcmFkaWVudD4KPC9kZWZzPgo8Y2lyY2xlIGN4PSIyNTYiIGN5PSIyNTYiIHI9IjI0OCIgZmlsbD0idXJsKCNzZWEpIi8+CjxlbGxpcHNlIGN4PSIyNTYiIGN5PSI0MzkiIHJ4PSIxMTkiIHJ5PSIxMyIgZmlsbD0iIzE4NDU1YSIgb3BhY2l0eT0iLjE4Ii8+CjxnIHN0cm9rZT0iIzBjMjUzYSIgc3Ryb2tlLXdpZHRoPSIyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTk3IDE0M1Y5NlExOTcgNjkgMTY4IDY5aC0zM20xODAgNzRWOTZRMzE1IDY5IDM0NCA2OWgzMyIvPjwvZz4KPHBhdGggZD0iTTE0NyA2OWgtMTVtMjMzIDBoMTUiIHN0cm9rZT0iIzIyNjA3NiIgc3Ryb2tlLXdpZHRoPSIzNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CjxnIGZpbGw9IiMxMzJkNDEiPjxyZWN0IHg9IjE2NiIgeT0iOTUiIHdpZHRoPSI2MCIgaGVpZ2h0PSI0MiIgcng9IjkiLz48cmVjdCB4PSIyODYiIHk9Ijk1IiB3aWR0aD0iNjAiIGhlaWdodD0iNDIiIHJ4PSI5Ii8+PC9nPgo8cGF0aCBkPSJNMTY5IDExMGg1NG02NiAwaDU0IiBzdHJva2U9IiMzMWRhY2EiIHN0cm9rZS13aWR0aD0iMTAiLz4KPHBhdGggZD0iTTEyMiAxNzhoMjY4bC0xOSAyMjhjLTEgMjYtNDAgMzMtMTE1IDMzcy0xMTQtNy0xMTUtMzN6IiBmaWxsPSJ1cmwoI3NoZWxsKSIvPgo8cGF0aCBkPSJNMTQ4IDIxOWwxMyAxNzdtMjAzLTE3Ny0xMyAxNzciIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzcyOTZhYiIgc3Ryb2tlLXdpZHRoPSI3IiBzdHJva2UtbGluZWNhcD0icm91bmQiIG9wYWNpdHk9Ii40Ii8+CjxyZWN0IHg9IjEwNyIgeT0iMTI1IiB3aWR0aD0iMjk4IiBoZWlnaHQ9IjgwIiByeD0iMzEiIGZpbGw9IiMwYjIzMzgiLz4KPHJlY3QgeD0iMTE5IiB5PSIxMzMiIHdpZHRoPSIyNzQiIGhlaWdodD0iNDIiIHJ4PSIyMCIgZmlsbD0iIzMxNTk3NiIvPgo8cGF0aCBkPSJNMTE0IDE5MGgyODQiIHN0cm9rZT0iIzJhY2NiZCIgc3Ryb2tlLXdpZHRoPSI3Ii8+CjxyZWN0IHg9IjIxOCIgeT0iMTM4IiB3aWR0aD0iNzYiIGhlaWdodD0iMjgiIHJ4PSIxNCIgZmlsbD0iIzA3MWYzNCIvPgo8Y2lyY2xlIGN4PSIyNTYiIGN5PSIxNTIiIHI9IjciIGZpbGw9IiM3OGZmY2UiLz4KPGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ1cmwoI3RlYWwpIiBzdHJva2Utd2lkdGg9IjE1IiBzdHJva2UtbGluZWNhcD0icm91bmQiPgo8cGF0aCBkPSJNMTg5IDI5MnEzMS0yOSA2NyAwdDY3IDBtLTEzNCA0MHEzMS0yOSA2NyAwdDY3IDAiLz4KPC9nPjwvc3ZnPgo=";
 const TAG = "aquael-ultramax-card";
 const names = {
@@ -139,7 +139,6 @@ const dictionaries = {
     "stale": "Stav sa zmenil alebo sa prerušilo spojenie. Otvor nastavenie znova.",
     "checking": "Overujem…",
     "waiting": "Čakám na spätné načítanie z filtra.",
-    "verified": "Overené",
     "failed": "Zmenu sa nepodarilo overiť. Pred ďalším pokusom skontroluj aktuálny stav filtra.",
     "rejected": "Príkaz nebol potvrdený. Skontroluj stav filtra a povolenie ovládania v HA.",
     "missing": "Údaje filtra sú nedostupné. Skontroluj spojenie Bluetooth a entity.",
@@ -259,7 +258,6 @@ const dictionaries = {
     "stale": "State changed or connection lost. Reopen this setting.",
     "checking": "Checking…",
     "waiting": "Waiting for the filter to report its settings.",
-    "verified": "Verified",
     "failed": "Change not verified. Check the current filter state before retrying.",
     "rejected": "Command not confirmed. Check the filter and control permissions in HA.",
     "missing": "Filter data unavailable. Check Bluetooth and the entities.",
@@ -379,7 +377,6 @@ const dictionaries = {
     "stale": "Stav se změnil nebo se přerušilo spojení. Otevři nastavení znovu.",
     "checking": "Ověřuji…",
     "waiting": "Čekám na načtení nastavení z filtru.",
-    "verified": "Ověřeno",
     "failed": "Změnu se nepodařilo ověřit. Před dalším pokusem zkontroluj stav filtru.",
     "rejected": "Příkaz nebyl potvrzen. Zkontroluj stav filtru a povolení ovládání v HA.",
     "missing": "Údaje filtru nejsou dostupné. Zkontroluj připojení Bluetooth a entity.",
@@ -499,7 +496,6 @@ const dictionaries = {
     "stale": "Status geändert oder Verbindung unterbrochen. Öffne die Einstellung erneut.",
     "checking": "Prüfung läuft…",
     "waiting": "Warte auf die Rückmeldung des Filters.",
-    "verified": "Bestätigt",
     "failed": "Änderung nicht bestätigt. Prüfe vor dem nächsten Versuch den Filterstatus.",
     "rejected": "Befehl nicht bestätigt. Prüfe Filterstatus und Berechtigungen in HA.",
     "missing": "Filterdaten nicht verfügbar. Prüfe Bluetooth-Verbindung und Entitäten.",
@@ -619,7 +615,6 @@ const dictionaries = {
     "stale": "L’état a changé ou la connexion a été perdue. Rouvrez ce réglage.",
     "checking": "Vérification…",
     "waiting": "En attente des réglages renvoyés par le filtre.",
-    "verified": "Vérifié",
     "failed": "Modification non confirmée. Vérifiez l’état du filtre avant de réessayer.",
     "rejected": "Commande non confirmée. Vérifiez le filtre et les droits de commande dans HA.",
     "missing": "Données du filtre indisponibles. Vérifiez le Bluetooth et les entités.",
@@ -739,7 +734,6 @@ const dictionaries = {
     "stale": "Stan się zmienił lub połączenie zostało przerwane. Otwórz ustawienie ponownie.",
     "checking": "Sprawdzanie…",
     "waiting": "Oczekiwanie na odczyt ustawień z filtra.",
-    "verified": "Potwierdzono",
     "failed": "Nie potwierdzono zmiany. Przed kolejną próbą sprawdź stan filtra.",
     "rejected": "Nie potwierdzono polecenia. Sprawdź filtr i uprawnienia do sterowania w HA.",
     "missing": "Dane filtra są niedostępne. Sprawdź połączenie Bluetooth i encje.",
@@ -859,7 +853,6 @@ const dictionaries = {
     "stale": "Az állapot megváltozott vagy a kapcsolat megszakadt. Nyisd meg újra a beállítást.",
     "checking": "Ellenőrzés…",
     "waiting": "Várakozás a szűrő beállításainak visszaolvasására.",
-    "verified": "Ellenőrizve",
     "failed": "A módosítást nem sikerült ellenőrizni. Újabb próbálkozás előtt ellenőrizd a szűrő állapotát.",
     "rejected": "A parancs nincs visszaigazolva. Ellenőrizd a szűrőt és a vezérlési jogosultságot a HA-ban.",
     "missing": "A szűrő adatai nem érhetők el. Ellenőrizd a Bluetooth-kapcsolatot és az entitásokat.",
@@ -1258,7 +1251,6 @@ const writeText={
     "title": "Ovládanie ohrievača",
     "heating": "Povoliť kúrenie",
     "alarm": "Alarm kúrenia",
-    "confirm": "Potvrdzujem zmenu na ohrievači",
     "new": "Nová hodnota",
     "failed": "Zmena nebola potvrdená. Skontroluj aktuálne nastavenie.",
     "flow": "Teploty zadávaj v °C. Pred zapnutím over prietok vody."
@@ -1267,7 +1259,6 @@ const writeText={
     "title": "Ovládání ohřívače",
     "heating": "Povolit ohřev",
     "alarm": "Alarm ohřevu",
-    "confirm": "Potvrzuji změnu na ohřívači",
     "new": "Nová hodnota",
     "failed": "Změna nebyla potvrzena. Zkontrolujte aktuální nastavení.",
     "flow": "Teploty zadávejte v °C. Před zapnutím ověřte průtok vody."
@@ -1276,7 +1267,6 @@ const writeText={
     "title": "Heater controls",
     "heating": "Enable heating",
     "alarm": "Heating alarm",
-    "confirm": "I confirm this change on the heater",
     "new": "New value",
     "failed": "Change not confirmed. Check the current setting.",
     "flow": "Enter temperatures in °C. Check water flow before enabling heating."
@@ -1285,7 +1275,6 @@ const writeText={
     "title": "Heizer steuern",
     "heating": "Heizung aktivieren",
     "alarm": "Heizalarm",
-    "confirm": "Ich bestätige die Änderung am Heizer",
     "new": "Neuer Wert",
     "failed": "Änderung nicht bestätigt. Aktuellen Wert prüfen.",
     "flow": "Temperaturen in °C eingeben. Vor dem Einschalten den Wasserdurchfluss prüfen."
@@ -1294,7 +1283,6 @@ const writeText={
     "title": "Commandes du chauffage",
     "heating": "Activer le chauffage",
     "alarm": "Alarme de chauffage",
-    "confirm": "Je confirme ce changement sur le chauffage",
     "new": "Nouvelle valeur",
     "failed": "Modification non confirmée. Vérifiez le réglage actuel.",
     "flow": "Saisissez les températures en °C. Vérifiez le débit avant la mise en marche."
@@ -1303,7 +1291,6 @@ const writeText={
     "title": "Sterowanie grzałką",
     "heating": "Włącz grzanie",
     "alarm": "Alarm grzania",
-    "confirm": "Potwierdzam zmianę na grzałce",
     "new": "Nowa wartość",
     "failed": "Nie potwierdzono zmiany. Sprawdź bieżące ustawienie.",
     "flow": "Podaj temperaturę w °C. Przed włączeniem sprawdź przepływ wody."
@@ -1312,7 +1299,6 @@ const writeText={
     "title": "Fűtő vezérlése",
     "heating": "Fűtés engedélyezése",
     "alarm": "Fűtési riasztás",
-    "confirm": "Megerősítem a módosítást a fűtőn",
     "new": "Új érték",
     "failed": "A változtatás nem igazolt. Ellenőrizd az aktuális értéket.",
     "flow": "A hőmérsékletet °C-ban add meg. Bekapcsolás előtt ellenőrizd a vízáramlást."
@@ -1352,7 +1338,6 @@ function controlMarkup(lang){
       <label id="heatLabel" for="heatInput">${w.new}</label>
       <div id="heatField"></div>
       <div class="tip" id="heatNote">${w.flow}</div>
-      <label id="heatAgree"><input type="checkbox" id="heatAck">${w.confirm}</label>
       <div id="heatResult" role="status" aria-live="polite"></div>
       <div class="actions"><button id="heatCancel">${t.cancel}</button>
       <button id="heatSave" disabled>${t.save}</button></div>
@@ -1817,8 +1802,6 @@ dialog::backdrop{background:#010a17a6;backdrop-filter:blur(6px)}
 #heatPanel select,#heatField input{color-scheme:dark;display:block;font:600 16px system-ui;color:var(--ink);border:1px solid #ffc68055;border-radius:12px;background:#0a1d2c;padding:12px;width:100%;min-width:0;box-sizing:border-box}
 #heatField{margin-top:6px;display:flex;align-items:center;gap:12px}
 #heatField input{flex:1}
-#heatAgree{cursor:pointer;display:flex;align-items:center;gap:10px;font-size:14px;margin-top:16px}
-#heatAck{accent-color:#ffc38c;width:20px;height:20px;flex-shrink:0}
 #heatResult:not(:empty){margin-top:12px;color:#ffca91}
 #heatResult[data-ok=true]{color:var(--aqua)}
 #tempRow .heatCopy{flex:1}
@@ -2234,7 +2217,7 @@ class UltraMax extends HTMLElement{
         await new Promise(resolve=>setTimeout(resolve,100));
       }
       if(this.ready&&this.ids[k]===id&&equivalent(k,x,this.values[k])){
-        result=t.verified+' · '+this.titleFor(k)+' · '+formatSetting(k,this.values[k]);
+        result=t.saved+' · '+this.titleFor(k)+' · '+formatSetting(k,this.values[k]);
       }else{
         status='warn';
         result=t.failed;
@@ -2286,7 +2269,6 @@ class UltraMax extends HTMLElement{
       (type==='time'?v.slice(0,5):type==='number'?this.ui.pretty(v)+' '+(unit||''):v);
     e.heatCurrent.textContent=label(value);
     e.heatResult.textContent='';
-    e.heatAck.checked=false;
     const choices=type==='switch'?['on','off']:c.options;
     const input=document.createElement(choices?'select':'input');
     input.id='heatInput';
@@ -2300,15 +2282,13 @@ class UltraMax extends HTMLElement{
     const target=()=>type==='time'?input.value.slice(0,5)+':00':input.value;
     const matches=(a,b)=>type==='number'?Number(a)===Number(b):a===b;
     const review=()=>{
-      e.heatSave.disabled=this._writingHeat||e.heatKey.disabled||!e.heatAck.checked||
+      e.heatSave.disabled=this._writingHeat||e.heatKey.disabled||
         !input.validity.valid||matches(target(),value);
     };
     input.oninput=input.onchange=()=>{
       if(!e.heatKey.disabled)e.heatResult.textContent='';
-      e.heatAck.checked=false;
       review();
     };
-    e.heatAck.onchange=review;
     review();
     e.heatSave.onclick=async()=>{
       review();
@@ -2334,7 +2314,6 @@ class UltraMax extends HTMLElement{
         for(const b of e.heatPanel.querySelectorAll('button,input,select'))b.disabled=false;
         e.heatSave.textContent=t.save;
         e.heatSave.disabled=true;
-        e.heatAck.checked=false;
         if(ok){
           this._heatSignature=JSON.stringify([selected,this._heater.controls]);
           const u=heatText[this.language];
@@ -2344,7 +2323,7 @@ class UltraMax extends HTMLElement{
           this.editHeat();
         }else e.heatKey.disabled=true;
         e.heatResult.dataset.ok=String(ok);
-        e.heatResult.textContent=ok?t.verified+' · '+label(v):w.failed;
+        e.heatResult.textContent=ok?t.saved+' · '+label(v):w.failed;
       }
     };
   }

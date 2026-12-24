@@ -51,7 +51,7 @@ with ZipFile(out) as z, tempfile.TemporaryDirectory() as tmp:
 print(out.name, len(files))
 
 card = Path("www/aquael-bt/aquael-card.js")
-card_version = "1.5.1"
+card_version = "1.5.2"
 assert f"card {card_version} " in (ROOT / card).read_text(encoding="utf-8").splitlines()[0]
 with ZipFile(ROOT / "dist" / f"aquael-card-{card_version}.zip", "w", compression=ZIP_DEFLATED) as z:
     z.write(ROOT / card, card.as_posix())

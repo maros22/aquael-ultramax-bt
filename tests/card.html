@@ -346,6 +346,9 @@ if(params.has('tests')){
     combo.setConfig({device_id:'left',heater_device_id:'h1',language:'cs',compact:true});
     const cs=combo.el;
     cs.heatControls.click();
+    log('temperature hint only',!cs.heatNote.hidden&&cs.heatNote.textContent==='Teploty zadávejte v °C.');
+    cs.heatKey.value='heater_enabled';cs.heatKey.onchange();
+    log('no hint for heating switch',cs.heatNote.hidden&&cs.heatSave.disabled&&sentHeat.length===1);
     cs.heatKey.value='heater_unit';
     cs.heatKey.onchange();
     const unitField=cs.heatField.firstChild;

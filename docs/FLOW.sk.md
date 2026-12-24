@@ -17,7 +17,7 @@ heater_only: true
 
 1. V **Nastavenia → Zariadenia a služby → AquaEL BT** nájdi správny Flow Heater BT. Otvor možnosti tohto ohrievača, zaškrtni **Povoliť zmeny nastavení ohrievača** a odošli. Pri vypnutí tejto možnosti pôvodné senzory zostanú, ovládacie entity môžu byť nedostupné.
 2. Na karte rozbaľ riadok s teplotou vody. Ťukni na **Ovládanie ohrievača**, vyber jednu položku a skontroluj jej aktuálnu hodnotu. Zadaj novú hodnotu a stlač **Uložiť**. Po úspešnom spätnom načítaní sa zobrazí **Uložené**. Ak sa nastavenia medzitým zmenili, otvor okno znova. Pri chybe najprv skontroluj aktuálny stav zariadenia.
-3. Zmeny povoľuješ aj pre služby a automatizácie HA. Pred zapnutím kúrenia skontroluj prietok vody. Karta prietok nemeria a priradenie k filtru zobrazuje iba ich spoločné údaje.
+3. Zmeny povoľuješ aj pre služby a automatizácie HA. Pri zastavení prietoku sa podľa [výrobcu](https://www.aquael.com/products/aquaristics/smart-aquarium/flow-heater-bt/) ohrievač automaticky vypne. Karta prietok nemeria.
 
 | Ovládanie | Možnosti tejto verzie |
 |---|---|

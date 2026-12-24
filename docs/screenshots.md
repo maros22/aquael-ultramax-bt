@@ -1,4 +1,4 @@
-# AquaEL BT dashboard card 1.5.1
+# AquaEL BT dashboard card 1.5.2
 
 [Installation](../README.md#installation) · [Slovenský návod](INSTALL.sk.md)
 

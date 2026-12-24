@@ -248,6 +248,101 @@ if(params.has('tests')){
       log('rename '+lang,!!card.el.nameInput.placeholder&&!!card.el.aliasText.textContent&&!!card.ui.t.nameHint&&card.el.nameSave.textContent===card.ui.t.save);
     }
     card.setConfig({});update();
+    const heaterStates={water_temperature:['24.06','°C'],heater_day:['24','°C'],heater_night:['23','°C'],heater_limit:['50','W'],heater_mode:['day_night'],heater_start:['08:00:00'],heater_end:['21:00:00'],heater_transition:['45','min'],heater_unit:['°C'],heater_calibration:['0.0','°C'],heater_enabled:['on'],heater_alarm:['off'],heater_sound:['off']};
+    const heated={...pair,entities:{...pair.entities},states:{...pair.states},devices:{...pair.devices},locale:{language:'sk'}};
+    const heatCalls=[];
+    heated.callService=()=>heatCalls.push('service');
+    heated.callWS=async m=>{
+      heatCalls.push(m.type);
+      return {[m.entity_ids[0]]:[{lu:Date.now()/1000-3600,s:'24.2',a:{unit_of_measurement:'°C'}},{lu:Date.now()/1000-1500,s:'24.06',a:{unit_of_measurement:'°C'}}]};
+    };
+    function addHeater(id){
+      heated.entities={...heated.entities};
+      heated.devices[id]={name:'Flow Heater BT'};
+      for(const [k,[state,unit_of_measurement]] of Object.entries(heaterStates)){
+        const eid=(['heater_enabled','heater_alarm','heater_sound'].includes(k)?'binary_sensor.':'sensor.')+id+'_'+k;
+        heated.entities[eid]={device_id:id,translation_key:k,platform:'aquael_bt'};
+        heated.states[eid]={state,attributes:{unit_of_measurement}};
+      }
+    }
+    const combo=document.createElement(TAG);
+    combo.style.cssText='max-width:385px;margin:auto';
+    document.body.prepend(combo);
+    combo.setConfig({device_id:'left',compact:true,language:'sk'});combo.hass=heated;
+    const h=combo.el;
+    log('no heater hidden',h.water.hidden);
+    addHeater('h1');combo.hass=heated;
+    log('two filters ambiguous',h.water.hidden);
+    heated.entities=Object.fromEntries(Object.entries(heated.entities).filter(([id,e])=>e.device_id!=='right'));
+    combo.hass=heated;
+    log('auto attach',!h.water.hidden&&h.measure.textContent.includes('24,06')&&combo.ready);
+    h.tempRow.click();await Promise.resolve();
+    log('read only details',!h.heatDetail.hidden&&h.heatTime_day.textContent==='08:00'&&!h.heatChart.hidden&&heatCalls.join()==='history/history_during_period');
+    for(const id of Object.keys(heated.entities))if(heated.entities[id].device_id==='h1')heated.states[id]={state:'unavailable'};
+    combo.hass=heated;
+    log('heater outage',!h.water.hidden&&h.water.classList.contains('off')&&h.measure.textContent==='—'&&combo.ready);
+    addHeater('h1');addHeater('h2');combo.hass=heated;
+    log('two heaters ambiguous',h.water.hidden);
+    combo.setConfig({heater_only:true,heater_device_id:'h2',language:'sk'});
+    log('solo',!combo.ready&&!h.onlyHead.hidden&&!h.water.hidden&&combo._heatId==='h2');
+    combo.setConfig({device_id:'left',heater_device_id:'none',language:'sk'});
+    log('hide option',h.water.hidden&&combo.ready);
+    for(const lang of Object.keys(dictionaries)){
+      combo.setConfig({device_id:'left',heater_device_id:'h1',language:lang,compact:true});
+      log('heater '+lang,!!combo.el.heatMode.textContent&&combo.el.heatMode.textContent!=='undefined');
+    }
+    combo.setConfig({device_id:'left',heater_device_id:'h1',language:'sk',compact:true});
+    combo.el.tempRow.click();
+    log('no heater services',heatCalls.every(c=>c==='history/history_during_period'));
+    const panel=combo.el, sentHeat=[];
+    log('locked by default',panel.heatControls.hidden);
+    function control(device,key,type,state,attributes={}){
+      const id=type+'.'+device+'_set_'+key;
+      heated.entities={...heated.entities,[id]:{device_id:device,translation_key:'set_'+key,platform:'aquael_bt'}};
+      heated.states[id]={state,attributes};
+    }
+    for(const device of ['h1','h2']){
+      control(device,'heater_unit','select','°C',{options:['°F','°C']});
+      control(device,'heater_day','number','24.0',{min:19,max:33,step:0.1,unit_of_measurement:'°C'});
+      control(device,'heater_enabled','switch','on');
+      control(device,'heater_start','time','08:00:00');
+      heated.states['sensor.'+device+'_heater_mode'].attributes.heater_control=true;
+    }
+    heated.callService=async(type,service,data,target)=>{
+      sentHeat.push([type,service,data,target.entity_id]);
+      heated.states[target.entity_id].state=data.option;
+      heated.states['sensor.h1_heater_unit'].state=data.option;
+      combo.hass=heated;
+    };
+    combo.hass=heated;
+    log('controls scoped',!panel.heatControls.hidden&&panel.heatRead.hidden&&combo.ready);
+    panel.heatControls.click();
+    log('four actions',panel.heatKey.options.length===4&&panel.heatSave.disabled);
+    const pick=(k,v)=>{
+      panel.heatKey.value=k;
+      panel.heatKey.onchange();
+      const f=panel.heatField.firstChild;
+      f.value=v;f.oninput();
+    };
+    pick('heater_day','35');panel.heatAck.click();
+    log('reject out of range',panel.heatSave.disabled);
+    pick('heater_unit','°F');
+    log('requires confirmation',panel.heatSave.disabled&&!sentHeat.length);
+    panel.heatAck.click();panel.heatSave.click();panel.heatSave.click();
+    await new Promise(resolve=>setTimeout(resolve,30));
+    log('one unit change',JSON.stringify(sentHeat)===JSON.stringify([['select','select_option',{option:'°F'},'select.h1_set_heater_unit']]));
+    log('confirmed only selected',panel.heatResult.dataset.ok==='true'&&heated.states['sensor.h2_heater_unit'].state==='°C');
+    panel.heatField.firstChild.value='°C';
+    panel.heatField.firstChild.oninput();
+    log('old verification cleared',!panel.heatResult.textContent&&panel.heatSave.disabled);
+    pick('heater_enabled','off');panel.heatAck.click();
+    heated.states['number.h1_set_heater_day'].state='23.9';combo.hass=heated;
+    log('stale heater rejected',panel.heatSave.disabled&&sentHeat.length===1);
+    panel.heatClose.click();
+    heated.connected=false;combo.hass=heated;
+    log('disconnected heater',panel.heatControls.hidden);
+    heated.connected=true;combo.hass=heated;
+    panel.tempRow.click();
     result.textContent+=' • DONE';
   }catch(e){result.textContent+=' FAIL '+String(e)+' '+e.stack}
 }

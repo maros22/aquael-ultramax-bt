@@ -1,23 +1,24 @@
 {
-  "title": "AquaEL UltraMax BT",
+  "title": "AquaEL BT",
   "config": {
-    "flow_title": "UltraMax BT {address}",
+    "flow_title": "{model} {address}",
     "step": {
       "user": {
-        "title": "AquaEL UltraMax BT",
-        "description": "Select a filter or type its Bluetooth address. Setup reads settings only. Disconnect the phone app first.",
+        "title": "AquaEL BT",
+        "description": "Select a device or enter its Bluetooth address. Disconnect the phone app first.",
         "data": {
           "address": "Bluetooth address"
         }
       },
       "bluetooth_confirm": {
-        "title": "Add UltraMax BT",
-        "description": "Connect to {address} and read settings? No settings will be written."
+        "title": "Add {model}",
+        "description": "Read settings from {model} ({address})? No settings will be changed."
       }
     },
     "abort": {
-      "already_configured": "This filter is already configured.",
-      "already_in_progress": "Setup is in progress."
+      "already_configured": "Device already configured.",
+      "already_in_progress": "Setup is in progress.",
+      "incompatible": "Unexpected GATT profile or settings."
     },
     "error": {
       "cannot_connect": "Disconnect the app and check the active Bluetooth adapter or proxy.",
@@ -33,7 +34,17 @@
         "data": {
           "allow_control": "Allow changes to filter settings"
         }
+      },
+      "heater": {
+        "title": "Heater controls",
+        "description": "The card and automations can change temperatures, power and mode and turn heating off. Enabling access sends no commands.",
+        "data": {
+          "allow_heater_control": "Allow changes to heater settings"
+        }
       }
+    },
+    "abort": {
+      "read_only": "Read only"
     }
   },
   "entity": {
@@ -55,6 +66,15 @@
       },
       "timer_4": {
         "name": "Feeding timer 4"
+      },
+      "set_heater_enabled": {
+        "name": "Enable heating"
+      },
+      "set_heater_sound": {
+        "name": "Sound signals"
+      },
+      "set_heater_alarm": {
+        "name": "Heating alarm"
       }
     },
     "time": {
@@ -75,6 +95,12 @@
       },
       "time_4": {
         "name": "Feeding time 4"
+      },
+      "set_heater_start": {
+        "name": "Set · Day start"
+      },
+      "set_heater_end": {
+        "name": "Set · Day end"
       }
     },
     "number": {
@@ -98,6 +124,21 @@
       },
       "feeding_power": {
         "name": "Feeding power"
+      },
+      "set_heater_day": {
+        "name": "Set · Day temperature"
+      },
+      "set_heater_night": {
+        "name": "Set · Night temperature"
+      },
+      "set_heater_limit": {
+        "name": "Set · Maximum power"
+      },
+      "set_heater_transition": {
+        "name": "Set · Transition"
+      },
+      "set_heater_calibration": {
+        "name": "Set · Calibration"
       }
     },
     "select": {
@@ -116,6 +157,63 @@
           "fixed": "FIXED – constant",
           "day_night": "D&N – day and night"
         }
+      },
+      "set_heater_mode": {
+        "name": "Set · Mode",
+        "state": {
+          "fixed": "Fixed temperature",
+          "day_night": "Day and night"
+        }
+      },
+      "set_heater_unit": {
+        "name": "Set · Heater unit"
+      }
+    },
+    "sensor": {
+      "water_temperature": {
+        "name": "Water temperature"
+      },
+      "heater_day": {
+        "name": "Day temperature"
+      },
+      "heater_night": {
+        "name": "Night temperature"
+      },
+      "heater_limit": {
+        "name": "Maximum power"
+      },
+      "heater_mode": {
+        "name": "Mode",
+        "state": {
+          "fixed": "Fixed temperature",
+          "day_night": "Day and night"
+        }
+      },
+      "heater_start": {
+        "name": "Day start"
+      },
+      "heater_end": {
+        "name": "Day end"
+      },
+      "heater_transition": {
+        "name": "Transition"
+      },
+      "heater_unit": {
+        "name": "Heater unit"
+      },
+      "heater_calibration": {
+        "name": "Calibration"
+      }
+    },
+    "binary_sensor": {
+      "heater_enabled": {
+        "name": "Heating enabled"
+      },
+      "heater_alarm": {
+        "name": "Heating alarm enabled"
+      },
+      "heater_sound": {
+        "name": "Sound signals"
       }
     }
   },
@@ -131,6 +229,12 @@
     },
     "unverified": {
       "message": "The command was not verified. Check the refreshed settings before retrying."
+    },
+    "heater_invalid": {
+      "message": "Check the range, mode and transition times."
+    },
+    "heater_unavailable": {
+      "message": "Could not verify the heater settings. Read them again before retrying."
     }
   }
 }

@@ -1,18 +1,23 @@
-"""UltraMax BT switch entities."""
+"""AquaEL BT switch entities."""
 
 from homeassistant.components.switch import SwitchEntity
 
-from .entity import AquaEntity
+from . import is_heater
+from .entity import ControlEntity
+from .heater_control import BINARY
 from .protocol import SWITCHES
 
 PARALLEL_UPDATES = 0
 
 
 async def async_setup_entry(hass, entry, async_add_entities):
-    async_add_entities(AquaSwitch(entry.runtime_data, key) for key in SWITCHES)
+    async_add_entities(
+        AquaSwitch(entry.runtime_data, key)
+        for key in (BINARY if is_heater(entry) else SWITCHES)
+    )
 
 
-class AquaSwitch(AquaEntity, SwitchEntity):
+class AquaSwitch(ControlEntity, SwitchEntity):
     @property
     def is_on(self):
         return self.setting

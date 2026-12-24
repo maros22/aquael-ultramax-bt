@@ -1,6 +1,6 @@
 {
   "domain": "aquael_bt",
-  "name": "AquaEL UltraMax BT",
+  "name": "AquaEL BT",
   "bluetooth": [
     {
       "local_name": "ULTRAMAX BT*",
@@ -17,6 +17,22 @@
     {
       "service_uuid": "19b30000-98b5-11ed-a8fc-0242ac120002",
       "connectable": true
+    },
+    {
+      "local_name": "Flow Heater BT*",
+      "connectable": true
+    },
+    {
+      "local_name": "FLOW HEATER BT*",
+      "connectable": true
+    },
+    {
+      "service_uuid": "b3a10000-8df0-11ee-b9d1-0242ac120002",
+      "connectable": true
+    },
+    {
+      "service_data_uuid": "0000a0b7-0000-1000-8000-00805f9b34fb",
+      "connectable": true
     }
   ],
   "codeowners": [
@@ -30,6 +46,6 @@
   "integration_type": "device",
   "iot_class": "local_polling",
   "requirements": [],
-  "version": "0.3.0",
+  "version": "0.5.0",
   "issue_tracker": "https://github.com/maros22/aquael-ultramax-bt/issues"
 }

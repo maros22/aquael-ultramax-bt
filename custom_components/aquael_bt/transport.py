@@ -14,10 +14,9 @@ class Rejected(Exception):
     """Operation refused or write not verified."""
 
 
-class Filter:
-    def __init__(self, connect, enabled=lambda: False):
+class Reader:
+    def __init__(self, connect):
         self.connect = connect
-        self.enabled = enabled
         self.closed = False
         self.lock = asyncio.Lock()
 
@@ -27,24 +26,10 @@ class Filter:
             raise Offline()
         client = await asyncio.wait_for(self.connect(), 25)
         try:
-            for g, uuid in SERVICES.items():
-                service = client.services.get_service(uuid)
-                if service is None or any(
-                    service.get_characteristic(UUID[k]) is None
-                    for k in (g, *TARGETS[g])
-                ):
-                    raise InvalidFrame(g)
             yield client
         finally:
             with suppress(Exception):
                 await asyncio.wait_for(client.disconnect(), 6)
-
-    async def snapshot(self, client):
-        result = {}
-        for g in FIELDS:
-            payload = await asyncio.wait_for(client.read_gatt_char(UUID[g]), 10)
-            result.update(decode(g, payload))
-        return result
 
     async def _read(self):
         for attempt in range(2):
@@ -66,6 +51,29 @@ class Filter:
         self.closed = True
         async with self.lock:
             pass
+
+
+class Filter(Reader):
+    def __init__(self, connect, enabled=lambda: False):
+        super().__init__(connect)
+        self.enabled = enabled
+
+    @staticmethod
+    def validate(client):
+        for g, uuid in SERVICES.items():
+            service = client.services.get_service(uuid)
+            if service is None or any(
+                service.get_characteristic(UUID[k]) is None for k in (g, *TARGETS[g])
+            ):
+                raise InvalidFrame(g)
+
+    async def snapshot(self, client):
+        self.validate(client)
+        result = {}
+        for g in FIELDS:
+            payload = await asyncio.wait_for(client.read_gatt_char(UUID[g]), 10)
+            result.update(decode(g, payload))
+        return result
 
     def guard(self):
         if self.closed or not self.enabled():
